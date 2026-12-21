@@ -118,6 +118,21 @@ async function readFeed(url) {
   });
 }
 
+const ENGLISH_WORDS = new Set(
+  'the of and to is are for with on that this how why you your it be an from can we what when not by at as or but has have its our more about into'.split(' '),
+);
+
+function isEnglish(title, summary = '') {
+  const text = `${title} ${summary}`;
+  const letters = text.match(/\p{Letter}/gu) ?? [];
+  const latin = text.match(/\p{Script=Latin}/gu) ?? [];
+  if (letters.length && latin.length / letters.length < 0.9) return false;
+
+  const words = text.toLowerCase().match(/\p{Letter}+/gu) ?? [];
+  if (words.length < 12) return true; // too short to judge
+  return words.filter((word) => ENGLISH_WORDS.has(word)).length / words.length >= 0.12;
+}
+
 const stories = [];
 for (const topic of TOPICS) {
   const params = new URLSearchParams({
@@ -143,6 +158,8 @@ for (const topic of TOPICS) {
     const url = hit.url || `https://news.ycombinator.com/item?id=${hit.objectID}`;
     if (added >= topic.max || seen.has(url)) continue;
     seen.add(url);
+    const page = await preview(url);
+    if (!isEnglish(hit.title, page.summary)) continue;
     stories.push({
       title: hit.title,
       url,
@@ -151,7 +168,7 @@ for (const topic of TOPICS) {
       points: hit.points,
       rank: added,
       comments: `https://news.ycombinator.com/item?id=${hit.objectID}`,
-      ...(await preview(url)),
+      ...page,
     });
     added++;
   }
@@ -175,6 +192,8 @@ for (const feed of FEEDS) {
     const page = isReddit ? {} : await preview(item.url);
     const feedSummary = isReddit || !item.summary ? undefined
       : item.summary.length > 280 ? `${item.summary.slice(0, 277)}...` : item.summary;
+    const summary = page.summary ?? feedSummary;
+    if (!isEnglish(item.title, summary)) continue;
     stories.push({
       title: item.title,
       url: item.url,
@@ -182,7 +201,7 @@ for (const feed of FEEDS) {
       section: feed.name,
       rank: added,
       image: page.image,
-      summary: page.summary ?? feedSummary,
+      summary,
     });
     added++;
   }
