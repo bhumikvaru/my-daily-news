@@ -4,13 +4,13 @@
     {
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "url": "https://github.com/the-shop/mitnc",
-      "why_read": "Claude · 2121 points on Hacker News",
+      "why_read": "Claude · 2122 points on Hacker News",
       "section": "Claude",
-      "points": 2121,
+      "points": 2122,
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=50966598",
       "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC - the-shop/mitnc",
-      "image": "https://opengraph.githubassets.com/72c8fe92f93a6f682e8b87d79156e0d9dfeb421030508bf1117853597f6d45c6/the-shop/mitnc"
+      "image": "https://opengraph.githubassets.com/50383ba8269ad15f5744740da34adad631ee45f3f08908655cf7f73c12933ee5/the-shop/mitnc"
     },
     {
       "title": "I don't want your Claude output",
@@ -44,9 +44,9 @@
     {
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
       "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "why_read": "Claude · 548 points on Hacker News",
+      "why_read": "Claude · 549 points on Hacker News",
       "section": "Claude",
-      "points": 548,
+      "points": 549,
       "rank": 4,
       "comments": "https://news.ycombinator.com/item?id=50984048",
       "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
@@ -55,9 +55,9 @@
     {
       "title": "Expanding our safeguards on AI research",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "why_read": "AI · 815 points on Hacker News",
+      "why_read": "AI · 816 points on Hacker News",
       "section": "AI",
-      "points": 815,
+      "points": 816,
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=50960304",
       "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
