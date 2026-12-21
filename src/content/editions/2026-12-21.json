@@ -2,9 +2,64 @@
   "date": "2026-12-21",
   "stories": [
     {
-      "title": "My first story",
-      "url": "https://example.com",
-      "why_read": "Because I wrote this newspaper myself."
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "why_read": "Claude · 2117 points on Hacker News"
+    },
+    {
+      "title": "I don't want your Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "why_read": "Claude · 1916 points on Hacker News"
+    },
+    {
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "why_read": "Claude · 973 points on Hacker News"
+    },
+    {
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "why_read": "Claude · 675 points on Hacker News"
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "why_read": "Claude · 545 points on Hacker News"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "why_read": "AI · 814 points on Hacker News"
+    },
+    {
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "why_read": "AI · 691 points on Hacker News"
+    },
+    {
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "why_read": "AI · 631 points on Hacker News"
+    },
+    {
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "why_read": "AI · 627 points on Hacker News"
+    },
+    {
+      "title": "Are radiologists out of a job? I tested 8 AI models to find out",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "why_read": "AI · 578 points on Hacker News"
+    },
+    {
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "why_read": "System design · 434 points on Hacker News"
+    },
+    {
+      "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
+      "url": "https://kybersql.com/whitepaper",
+      "why_read": "System design · 65 points on Hacker News"
     }
   ]
 }
