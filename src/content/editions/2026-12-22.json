@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-22",
+  "stories": [
+    {
+      "title": "My first story",
+      "url": "https://example.com",
+      "why_read": "Because I wrote this newspaper myself."
+    }
+  ]
+}
