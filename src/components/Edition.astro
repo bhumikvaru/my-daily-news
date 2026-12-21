@@ -1,0 +1,63 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+import Story from './Story.astro';
+
+const { edition, title } = Astro.props;
+
+const days = (await getCollection('editions')).map((e) => e.data.date).sort();
+const index = days.indexOf(edition.date);
+
+const sectionOf = (story) => story.section ?? story.why_read.split(' · ')[0];
+const byPoints = [...edition.stories].sort((a, b) => (b.points ?? 0) - (a.points ?? 0));
+const names = [...new Set(edition.stories.map(sectionOf))];
+const tabs = [
+  { name: 'All', stories: byPoints },
+  ...names.map((name) => ({ name, stories: byPoints.filter((s) => sectionOf(s) === name) })),
+];
+
+// Lead with the biggest story that has a picture
+const arrange = (stories) => {
+  const lead = stories.find((s) => s.image) ?? stories[0];
+  const others = stories.filter((s) => s !== lead);
+  return { lead, wire: others.slice(0, 3), rest: others.slice(3) };
+};
+---
+<Layout title={title} date={edition.date} prevDay={days[index - 1]} nextDay={days[index + 1]} count={edition.stories.length}>
+  <nav class="tabs">
+    {tabs.map((tab, i) => <button class={i === 0 ? 'active' : ''} data-tab={tab.name}>{tab.name}</button>)}
+  </nav>
+
+  {tabs.map((tab, i) => {
+    const { lead, wire, rest } = arrange(tab.stories);
+    return (
+      <section data-panel={tab.name} hidden={i !== 0}>
+        <div class="front">
+          <div class="lead-column">
+            <p class="column-title">• Lead story</p>
+            <Story story={lead} variant="lead" />
+          </div>
+          {wire.length > 0 && (
+            <div class="wire-column">
+              <p class="column-title">The wire</p>
+              {wire.map((story, n) => <Story story={story} variant="wire" number={n + 1} />)}
+            </div>
+          )}
+        </div>
+        <div class="rest">{rest.map((story) => <Story story={story} />)}</div>
+      </section>
+    );
+  })}
+</Layout>
+
+<script>
+  const buttons = document.querySelectorAll<HTMLButtonElement>('[data-tab]');
+  buttons.forEach((button) => {
+    button.addEventListener('click', () => {
+      buttons.forEach((b) => b.classList.toggle('active', b === button));
+      document.querySelectorAll<HTMLElement>('[data-panel]').forEach((panel) => {
+        panel.hidden = panel.dataset.panel !== button.dataset.tab;
+      });
+    });
+  });
+</script>

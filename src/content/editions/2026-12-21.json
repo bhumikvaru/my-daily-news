@@ -4,62 +4,114 @@
     {
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "url": "https://github.com/the-shop/mitnc",
-      "why_read": "Claude · 2117 points on Hacker News"
+      "why_read": "Claude · 2120 points on Hacker News",
+      "section": "Claude",
+      "points": 2120,
+      "comments": "https://news.ycombinator.com/item?id=50966598",
+      "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC - the-shop/mitnc",
+      "image": "https://opengraph.githubassets.com/f916c7e750b2e1a30ac9305bf401c838431adb91140c769ea52a942dcc395084/the-shop/mitnc"
     },
     {
       "title": "I don't want your Claude output",
       "url": "https://news.ycombinator.com/item?id=50927814",
-      "why_read": "Claude · 1916 points on Hacker News"
+      "why_read": "Claude · 1916 points on Hacker News",
+      "section": "Claude",
+      "points": 1916,
+      "comments": "https://news.ycombinator.com/item?id=50927814"
     },
     {
       "title": "Don't pay Claude API rates",
       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "why_read": "Claude · 973 points on Hacker News"
+      "why_read": "Claude · 976 points on Hacker News",
+      "section": "Claude",
+      "points": 976,
+      "comments": "https://news.ycombinator.com/item?id=50971112"
     },
     {
       "title": "Claude Conjectures",
       "url": "https://www.anthropic.com/conjectures",
-      "why_read": "Claude · 675 points on Hacker News"
+      "why_read": "Claude · 675 points on Hacker News",
+      "section": "Claude",
+      "points": 675,
+      "comments": "https://news.ycombinator.com/item?id=50938868",
+      "summary": "An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them.",
+      "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
     },
     {
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
       "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "why_read": "Claude · 545 points on Hacker News"
+      "why_read": "Claude · 546 points on Hacker News",
+      "section": "Claude",
+      "points": 546,
+      "comments": "https://news.ycombinator.com/item?id=50984048",
+      "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080"
     },
     {
       "title": "Expanding our safeguards on AI research",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "why_read": "AI · 814 points on Hacker News"
+      "why_read": "AI · 815 points on Hacker News",
+      "section": "AI",
+      "points": 815,
+      "comments": "https://news.ycombinator.com/item?id=50960304",
+      "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
     },
     {
       "title": "Ask HN: How do you deal with AI anxiety?",
       "url": "https://news.ycombinator.com/item?id=50890747",
-      "why_read": "AI · 691 points on Hacker News"
+      "why_read": "AI · 691 points on Hacker News",
+      "section": "AI",
+      "points": 691,
+      "comments": "https://news.ycombinator.com/item?id=50890747"
     },
     {
       "title": "AI undermines decades of research on effective problem solving",
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "why_read": "AI · 631 points on Hacker News"
+      "why_read": "AI · 631 points on Hacker News",
+      "section": "AI",
+      "points": 631,
+      "comments": "https://news.ycombinator.com/item?id=50921804",
+      "summary": "Problem-solving research from biology, art, & industrial design contradicts our current AI trajectory",
+      "image": "https://www.fast.ai/posts/2026-12-09-problem-finding/still-life-triptych.jpg"
     },
     {
       "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
       "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "why_read": "AI · 627 points on Hacker News"
+      "why_read": "AI · 627 points on Hacker News",
+      "section": "AI",
+      "points": 627,
+      "comments": "https://news.ycombinator.com/item?id=50921426"
     },
     {
       "title": "Are radiologists out of a job? I tested 8 AI models to find out",
       "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-      "why_read": "AI · 578 points on Hacker News"
+      "why_read": "AI · 578 points on Hacker News",
+      "section": "AI",
+      "points": 578,
+      "comments": "https://news.ycombinator.com/item?id=50917761",
+      "summary": "Frontier AI catches 90% of limb fractures on X-ray, yet on 70 full Chest and Abdominal CTs even the strongest model wrote only 13/70 reports without a major error on sampled slices (rising to 8/70–20/70 across the three flagships with full native 3D volumes).",
+      "image": "https://radaibench.org/og-card.png"
     },
     {
       "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
       "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-      "why_read": "System design · 434 points on Hacker News"
+      "why_read": "System design · 434 points on Hacker News",
+      "section": "System design",
+      "points": 434,
+      "comments": "https://news.ycombinator.com/item?id=50923985",
+      "summary": "What happened in the December 14 incident affecting Redis development systems, what we verified about software releases, and guidance for customers.",
+      "image": "https://cdn.sanity.io/images/sy1jschh/production/bda4a9c6461b0d88c3f1e02386debdc8627e0725-1200x628.png?w=1200&h=630&fit=crop"
     },
     {
       "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
       "url": "https://kybersql.com/whitepaper",
-      "why_read": "System design · 65 points on Hacker News"
+      "why_read": "System design · 65 points on Hacker News",
+      "section": "System design",
+      "points": 65,
+      "comments": "https://news.ycombinator.com/item?id=50907117",
+      "summary": "Designing a Postgres extension with index-range invalidation, in-process logical decoding, and executor-backed single-row updates.",
+      "image": "https://kybersql.com/og/whitepaper.png?a03051fa8a9b95ea"
     }
   ]
 }

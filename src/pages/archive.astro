@@ -1,0 +1,17 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+
+const editions = await getCollection('editions');
+editions.sort((a, b) => b.data.date.localeCompare(a.data.date));
+---
+<Layout title="My Paper: Archive">
+  <ul class="archive">
+    {editions.map((edition) => (
+      <li>
+        <a href={`/${edition.data.date}`}>{edition.data.date}</a>
+        <span>{edition.data.stories.length} stories</span>
+      </li>
+    ))}
+  </ul>
+</Layout>

@@ -1,25 +1,15 @@
-
 ---
-import Layout from '../layouts/Layout.astro';
-import {getCollection} from 'astro:content'
-export async function getStaticPaths(){
-    const editions = await getCollection('editions');
-    return editions.map((edition) => ({
-        params: {day: edition.data.date},
-        props: {edition: edition.data}
-    }))
+import { getCollection } from 'astro:content';
+import Edition from '../components/Edition.astro';
+
+export async function getStaticPaths() {
+  const editions = await getCollection('editions');
+  return editions.map((edition) => ({
+    params: { day: edition.data.date },
+    props: { edition: edition.data },
+  }));
 }
-const {edition} = Astro.props;
+
+const { edition } = Astro.props;
 ---
-
-
-<Layout title={`My Paper: ${edition.date}`}>
-  <a href="/">← All editions</a>
-  <p>{edition.date}</p>
-  {edition.stories.map((story) => (
-    <article>
-      <h2><a href={story.url}>{story.title}</a></h2>
-      <p>{story.why_read}</p>
-    </article>
-  ))}
-</Layout>
+<Edition edition={edition} title={`My Paper: ${edition.date}`} />

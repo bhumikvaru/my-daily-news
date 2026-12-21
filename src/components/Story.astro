@@ -1,0 +1,21 @@
+---
+const { story, variant = 'plain', number } = Astro.props;
+const domain = new URL(story.url).hostname.replace(/^www\./, '');
+const showImage = story.image?.startsWith('https://') && variant !== 'wire';
+---
+<article class={`story story-${variant}`}>
+  {number && <span class="number">{String(number).padStart(2, '0')}</span>}
+  <div>
+    <span class="kicker">{story.section ?? story.why_read.split(' · ')[0]}</span>
+    <h2><a href={story.url} target="_blank" rel="noopener noreferrer">{story.title}</a></h2>
+    {showImage && (
+      <figure><img src={story.image} alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.remove()" /></figure>
+    )}
+    {story.summary && <p class="summary">{story.summary}</p>}
+    <p class="byline">
+      <em>{domain}</em>
+      {story.points && <span> · {story.points} points</span>}
+      {story.comments && <span> · <a class="discuss" href={story.comments} target="_blank" rel="noopener noreferrer">Discuss</a></span>}
+    </p>
+  </div>
+</article>
