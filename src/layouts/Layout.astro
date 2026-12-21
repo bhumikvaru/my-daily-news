@@ -2,6 +2,7 @@
 import '../styles/global.css';
 
 const { title, date, prevDay, nextDay, count } = Astro.props;
+const CURATOR = 'Bhumik'; // your name, as readers see it
 const label = date && new Date(`${date}T00:00:00`).toLocaleDateString('en-US', {
   weekday: 'long', year: 'numeric', month: 'long', day: 'numeric',
 });
@@ -26,9 +27,10 @@ const label = date && new Date(`${date}T00:00:00`).toLocaleDateString('en-US', {
           <span>{count && `${count} stories`}</span>
         </div>
         <h1><a href="/">My Paper</a></h1>
-        <p class="tagline">An Engineering Newspaper · AI, Claude and System Design</p>
+        <p class="tagline">An Engineering Newspaper · Curated by <strong>{CURATOR}</strong></p>
       </header>
       <main><slot /></main>
+      <footer class="colophon">My Paper · Curated by {CURATOR}</footer>
     </div>
   </body>
 </html>
