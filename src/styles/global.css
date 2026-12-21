@@ -134,3 +134,6 @@ figure img { display: block; width: 100%; max-height: 340px; object-fit: contain
   font-size: 0.8rem;
   font-style: italic;
 }
+
+.reason { margin: 0 0 8px; font-size: 0.8rem; color: var(--accent); }
+.score { display: block; color: var(--muted); font-size: 0.72rem; }

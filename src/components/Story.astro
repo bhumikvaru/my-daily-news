@@ -12,6 +12,9 @@ const showImage = story.image?.startsWith('https://') && variant !== 'wire';
       <figure><img src={story.image} alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.remove()" /></figure>
     )}
     {story.summary && <p class="summary">{story.summary}</p>}
+    {story.reason && (
+      <p class="reason"><strong>Why read:</strong> {story.reason} <span class="score">Useful {story.usefulness}/10 · Relevant {story.relevance}/10</span></p>
+    )}
     <p class="byline">
       <em>{domain}</em>
       {story.points && <span> · {story.points} points</span>}

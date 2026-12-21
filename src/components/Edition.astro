@@ -14,14 +14,18 @@ const ordered = [...edition.stories].sort(
   (a, b) => (a.rank ?? 0) - (b.rank ?? 0) || (b.points ?? 0) - (a.points ?? 0),
 );
 const names = [...new Set(edition.stories.map(sectionOf))];
+// Claude's top picks, best first. Empty if AI ranking did not run.
+const picks = edition.stories.filter((s) => s.pick).sort((a, b) => a.pick - b.pick);
 const tabs = [
+  ...(picks.length ? [{ name: 'For you', stories: picks }] : []),
   { name: 'All', stories: ordered },
   ...names.map((name) => ({ name, stories: ordered.filter((s) => sectionOf(s) === name) })),
 ];
 
 // Lead with the biggest story that has a picture
-const arrange = (stories) => {
-  const lead = stories.find((s) => s.image) ?? stories[0];
+const arrange = (stories, name) => {
+  // "For you" is always led by the best-scored story
+  const lead = name === 'For you' ? stories[0] : (stories.find((s) => s.image) ?? stories[0]);
   const others = stories.filter((s) => s !== lead);
   return { lead, wire: others.slice(0, 3), rest: others.slice(3) };
 };
@@ -32,7 +36,7 @@ const arrange = (stories) => {
   </nav>
 
   {tabs.map((tab, i) => {
-    const { lead, wire, rest } = arrange(tab.stories);
+    const { lead, wire, rest } = arrange(tab.stories, tab.name);
     return (
       <section data-panel={tab.name} hidden={i !== 0}>
         <div class="front">

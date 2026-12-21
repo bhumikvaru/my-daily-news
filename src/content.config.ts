@@ -15,6 +15,10 @@ const editions = defineCollection({
       comments: z.string().optional(),
       summary: z.string().optional(),
       image: z.string().optional(),
+      usefulness: z.number().optional(),
+      relevance: z.number().optional(),
+      reason: z.string().optional(),
+      pick: z.number().optional(),
     })),
   }),
 });

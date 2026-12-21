@@ -10,7 +10,10 @@
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=50966598",
       "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC - the-shop/mitnc",
-      "image": "https://opengraph.githubassets.com/50383ba8269ad15f5744740da34adad631ee45f3f08908655cf7f73c12933ee5/the-shop/mitnc"
+      "image": "https://opengraph.githubassets.com/50383ba8269ad15f5744740da34adad631ee45f3f08908655cf7f73c12933ee5/the-shop/mitnc",
+      "usefulness": 2,
+      "relevance": 2,
+      "reason": "A license variant barring Anthropic; a curiosity with little to apply at work."
     },
     {
       "title": "I don't want your Claude output",
@@ -19,7 +22,10 @@
       "section": "Claude",
       "points": 1916,
       "rank": 1,
-      "comments": "https://news.ycombinator.com/item?id=50927814"
+      "comments": "https://news.ycombinator.com/item?id=50927814",
+      "usefulness": 3,
+      "relevance": 3,
+      "reason": "Title suggests opinion on sharing AI output; possibly an etiquette takeaway."
     },
     {
       "title": "Don't pay Claude API rates",
@@ -28,7 +34,10 @@
       "section": "Claude",
       "points": 977,
       "rank": 2,
-      "comments": "https://news.ycombinator.com/item?id=50971112"
+      "comments": "https://news.ycombinator.com/item?id=50971112",
+      "usefulness": 4,
+      "relevance": 4,
+      "reason": "Might show ways to cut Claude API costs; title gives no detail."
     },
     {
       "title": "Claude Conjectures",
@@ -39,7 +48,10 @@
       "rank": 3,
       "comments": "https://news.ycombinator.com/item?id=50938868",
       "summary": "An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them.",
-      "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
+      "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
+      "usefulness": 2,
+      "relevance": 2,
+      "reason": "Biology research ideas and grants; little for engineering work."
     },
     {
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
@@ -50,7 +62,10 @@
       "rank": 4,
       "comments": "https://news.ycombinator.com/item?id=50984048",
       "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080"
+      "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
+      "usefulness": 2,
+      "relevance": 3,
+      "reason": "Learn of a Claude policy limit on pretraining; little to apply."
     },
     {
       "title": "Expanding our safeguards on AI research",
@@ -61,7 +76,10 @@
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=50960304",
       "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "usefulness": 3,
+      "relevance": 3,
+      "reason": "Explains why Anthropic restricts pretraining research on Claude; mostly policy announcement."
     },
     {
       "title": "Ask HN: How do you deal with AI anxiety?",
@@ -70,7 +88,10 @@
       "section": "AI",
       "points": 691,
       "rank": 1,
-      "comments": "https://news.ycombinator.com/item?id=50890747"
+      "comments": "https://news.ycombinator.com/item?id=50890747",
+      "usefulness": 2,
+      "relevance": 2,
+      "reason": "Community discussion on coping with AI anxiety; not technical."
     },
     {
       "title": "AI undermines decades of research on effective problem solving",
@@ -81,7 +102,10 @@
       "rank": 2,
       "comments": "https://news.ycombinator.com/item?id=50921804",
       "summary": "Problem-solving research from biology, art, & industrial design contradicts our current AI trajectory",
-      "image": "https://www.fast.ai/posts/2026-12-09-problem-finding/still-life-triptych.jpg"
+      "image": "https://www.fast.ai/posts/2026-12-09-problem-finding/still-life-triptych.jpg",
+      "usefulness": 2,
+      "relevance": 2,
+      "reason": "Argument that AI conflicts with problem-solving research; mostly opinion."
     },
     {
       "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
@@ -90,7 +114,10 @@
       "section": "AI",
       "points": 627,
       "rank": 3,
-      "comments": "https://news.ycombinator.com/item?id=50921426"
+      "comments": "https://news.ycombinator.com/item?id=50921426",
+      "usefulness": 1,
+      "relevance": 1,
+      "reason": "Regulatory settlement news with nothing to apply to engineering."
     },
     {
       "title": "Are radiologists out of a job? I tested 8 AI models to find out",
@@ -101,7 +128,10 @@
       "rank": 4,
       "comments": "https://news.ycombinator.com/item?id=50917761",
       "summary": "Frontier AI catches 90% of limb fractures on X-ray, yet on 70 full Chest and Abdominal CTs even the strongest model wrote only 13/70 reports without a major error on sampled slices (rising to 8/70–20/70 across the three flagships with full native 3D volumes).",
-      "image": "https://radaibench.org/og-card.png"
+      "image": "https://radaibench.org/og-card.png",
+      "usefulness": 4,
+      "relevance": 3,
+      "reason": "Concrete test of model limits on medical scans; useful evaluation perspective."
     },
     {
       "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
@@ -112,7 +142,11 @@
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=50923985",
       "summary": "What happened in the December 14 incident affecting Redis development systems, what we verified about software releases, and guidance for customers.",
-      "image": "https://cdn.sanity.io/images/sy1jschh/production/bda4a9c6461b0d88c3f1e02386debdc8627e0725-1200x628.png?w=1200&h=630&fit=crop"
+      "image": "https://cdn.sanity.io/images/sy1jschh/production/bda4a9c6461b0d88c3f1e02386debdc8627e0725-1200x628.png?w=1200&h=630&fit=crop",
+      "usefulness": 6,
+      "relevance": 7,
+      "reason": "Real breach details, release verification and customer guidance, relevant if you use Redis.",
+      "pick": 12
     },
     {
       "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
@@ -123,7 +157,11 @@
       "rank": 1,
       "comments": "https://news.ycombinator.com/item?id=50907117",
       "summary": "Designing a Postgres extension with index-range invalidation, in-process logical decoding, and executor-backed single-row updates.",
-      "image": "https://kybersql.com/og/whitepaper.png?a03051fa8a9b95ea"
+      "image": "https://kybersql.com/og/whitepaper.png?a03051fa8a9b95ea",
+      "usefulness": 7,
+      "relevance": 7,
+      "reason": "Design of live queries in Postgres: invalidation, logical decoding and row updates.",
+      "pick": 10
     },
     {
       "title": "Keycloak authentication bypass/account takeover vulnerability",
@@ -132,7 +170,11 @@
       "section": "Security",
       "points": 475,
       "rank": 0,
-      "comments": "https://news.ycombinator.com/item?id=50942394"
+      "comments": "https://news.ycombinator.com/item?id=50942394",
+      "usefulness": 7,
+      "relevance": 8,
+      "reason": "Authentication bypass in Keycloak; check whether your deployment needs patching.",
+      "pick": 6
     },
     {
       "title": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
@@ -143,7 +185,11 @@
       "rank": 1,
       "comments": "https://news.ycombinator.com/item?id=50940790",
       "summary": "Node.js® is a free, open-source, cross-platform JavaScript runtime environment that lets developers create servers, web apps, command line tools and scripts.",
-      "image": "https://nodejs.org/en/next-data/og/vulnerability/Node.js%20%E2%80%94%20Node.js%2026.15.1%20fixes%20a%20critical%20vulnerability%20in%20JSON.parse"
+      "image": "https://nodejs.org/en/next-data/og/vulnerability/Node.js%20%E2%80%94%20Node.js%2026.15.1%20fixes%20a%20critical%20vulnerability%20in%20JSON.parse",
+      "usefulness": 8,
+      "relevance": 8,
+      "reason": "Critical Node.js JSON.parse flaw with a fixed release; check your versions.",
+      "pick": 4
     },
     {
       "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
@@ -153,7 +199,10 @@
       "points": 84,
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=50943885",
-      "summary": "User guide for the @lukstei/dsh-plugins workspace suite and utilities for DeepSeek Harness."
+      "summary": "User guide for the @lukstei/dsh-plugins workspace suite and utilities for DeepSeek Harness.",
+      "usefulness": 5,
+      "relevance": 6,
+      "reason": "Harness plugin ideas like handoff and YAML workflows, specific to DeepSeek Harness."
     },
     {
       "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
@@ -162,7 +211,10 @@
       "section": "Harness",
       "points": 116,
       "rank": 0,
-      "comments": "https://news.ycombinator.com/item?id=50916885"
+      "comments": "https://news.ycombinator.com/item?id=50916885",
+      "usefulness": 3,
+      "relevance": 4,
+      "reason": "Benchmark gain for a new model on coding agents; limited practical detail."
     },
     {
       "title": "Google releases an open-source tool that reduces coding agent token usage",
@@ -173,7 +225,11 @@
       "rank": 1,
       "comments": "https://news.ycombinator.com/item?id=50967147",
       "summary": "SpannerCG is an open-source code-graph indexer and MCP tool for Spanner that allows AI coding agents to use fewer tokens and make fewer tool calls.",
-      "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/cloud_databases_channel_hero_option1_2436x.max-2500x2500.png"
+      "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/cloud_databases_channel_hero_option1_2436x.max-2500x2500.png",
+      "usefulness": 6,
+      "relevance": 7,
+      "reason": "Code-graph MCP tool to cut agent tokens and tool calls, built for Spanner.",
+      "pick": 13
     },
     {
       "title": "My AI Shared a Link to a Page That Didn’t Exist. I Now Check One Thing.",
@@ -181,7 +237,10 @@
       "why_read": "Claude · from medium.com",
       "section": "Claude",
       "rank": 0,
-      "summary": "At twenty past seven one morning, my neighbours were being sent to a page that did not exist. My AI had sent them there, in my name."
+      "summary": "At twenty past seven one morning, my neighbours were being sent to a page that did not exist. My AI had sent them there, in my name.",
+      "usefulness": 4,
+      "relevance": 3,
+      "reason": "One check to run on AI-shared links before trusting them."
     },
     {
       "title": "How I Would Set Up Claude in a $1M Business",
@@ -189,7 +248,10 @@
       "why_read": "Claude · from medium.com",
       "section": "Claude",
       "rank": 1,
-      "summary": "An owner told me she was already behind. Claude read her inbox and found 17 quotes nobody had followed up, worth $186,000."
+      "summary": "An owner told me she was already behind. Claude read her inbox and found 17 quotes nobody had followed up, worth $186,000.",
+      "usefulness": 3,
+      "relevance": 2,
+      "reason": "Business-owner Claude setup, including follow-ups from email; not engineering focused."
     },
     {
       "title": "How to Create a $27 Digital Product with Claude in 2027 (and Actually Sell It)",
@@ -197,7 +259,10 @@
       "why_read": "Claude · from medium.com",
       "section": "Claude",
       "rank": 2,
-      "summary": "I sold 50+ products before it was even finished. Here is the whole playbook."
+      "summary": "I sold 50+ products before it was even finished. Here is the whole playbook.",
+      "usefulness": 2,
+      "relevance": 1,
+      "reason": "Money-making playbook for selling digital products, which you want less of."
     },
     {
       "title": "The Web Component (Datasette Advent Day 20)",
@@ -206,7 +271,10 @@
       "section": "AI",
       "rank": 0,
       "image": "https://img.youtube.com/vi/-UymVrp2UnA/maxresdefault.jpg",
-      "summary": "Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on …"
+      "summary": "Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on …",
+      "usefulness": 5,
+      "relevance": 4,
+      "reason": "How Datasette Lite runs in-browser with Pyodide and self-hosting it as a component."
     },
     {
       "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
@@ -215,7 +283,10 @@
       "section": "AI",
       "rank": 1,
       "image": "https://img.youtube.com/vi/g3VUzwIihqU/maxresdefault.jpg",
-      "summary": "A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. …"
+      "summary": "A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. …",
+      "usefulness": 6,
+      "relevance": 5,
+      "reason": "Behind-the-scenes site architecture, including transcript pages built with Claude Code."
     },
     {
       "title": "Quoting Maciej Cegłowski",
@@ -223,7 +294,10 @@
       "why_read": "AI · from simonwillison.net",
       "section": "AI",
       "rank": 2,
-      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or …"
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or …",
+      "usefulness": 3,
+      "relevance": 4,
+      "reason": "Observation on how hands-on coding assistant users see AI differently."
     },
     {
       "title": "Fastify vs Express: Beyond Benchmark Numbers",
@@ -231,7 +305,10 @@
       "why_read": "System design · from medium.com",
       "section": "System design",
       "rank": 0,
-      "summary": "Most Fastify vs Express posts open with the same chart: Fastify handling several times more requests per second. I had seen that chart…"
+      "summary": "Most Fastify vs Express posts open with the same chart: Fastify handling several times more requests per second. I had seen that chart…",
+      "usefulness": 6,
+      "relevance": 6,
+      "reason": "Framework trade-offs beyond throughput charts, useful when choosing Node servers."
     },
     {
       "title": "Background Jobs: The Work Your Application Shouldn’t Make Users Wait For",
@@ -239,7 +316,10 @@
       "why_read": "System design · from am-soft.medium.com",
       "section": "System design",
       "rank": 1,
-      "summary": "Not every operation in an application needs to happen while a user is waiting for a response."
+      "summary": "Not every operation in an application needs to happen while a user is waiting for a response.",
+      "usefulness": 5,
+      "relevance": 6,
+      "reason": "Introduction to moving slow work into background jobs; possibly basic."
     },
     {
       "title": "Six Months Later, Nobody Could Explain the Most Important Decision He Made.",
@@ -247,7 +327,10 @@
       "why_read": "System design · from medium.com",
       "section": "System design",
       "rank": 2,
-      "summary": "An architecture document can preserve the final diagram while losing the alternatives, constraints, and business compromises that made the…"
+      "summary": "An architecture document can preserve the final diagram while losing the alternatives, constraints, and business compromises that made the…",
+      "usefulness": 6,
+      "relevance": 6,
+      "reason": "Why architecture docs should record alternatives, constraints and compromises behind decisions."
     },
     {
       "title": "EP237: Top AI Lab Model Families",
@@ -256,7 +339,10 @@
       "section": "System design",
       "rank": 0,
       "image": "https://substackcdn.com/image/fetch/$s_!9V7f!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23d067f7-c459-4425-9604-94c19b699991_1198x1536.jpeg",
-      "summary": "Every top AI lab now offers a family of models, and most of them go beyond text."
+      "summary": "Every top AI lab now offers a family of models, and most of them go beyond text.",
+      "usefulness": 3,
+      "relevance": 3,
+      "reason": "Overview of AI labs' model families; limited engineering application."
     },
     {
       "title": "FanOut and FanIn: Two Shapes of Distribution",
@@ -265,7 +351,11 @@
       "section": "System design",
       "rank": 1,
       "image": "https://substackcdn.com/image/fetch/$s_!ad_a!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4749:0!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F747f9a22-feec-467c-b2da-7ba4be7b6a4f_2650x3068.png",
-      "summary": "In this article, we’re going to look at these patterns in more detail."
+      "summary": "In this article, we’re going to look at these patterns in more detail.",
+      "usefulness": 6,
+      "relevance": 7,
+      "reason": "Explains fan-out and fan-in distribution patterns for system design.",
+      "pick": 14
     },
     {
       "title": "How Uber Evaluates A Million Agentic Skill Calls Every Month",
@@ -274,21 +364,31 @@
       "section": "System design",
       "rank": 2,
       "image": "https://substackcdn.com/image/fetch/$s_!K64W!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F699bd26f-37e3-498c-982e-b66fe5d0deeb_2804x1626.png",
-      "summary": "In this article, we’ll look at how Uber improved AI agent skills."
+      "summary": "In this article, we’ll look at how Uber improved AI agent skills.",
+      "usefulness": 7,
+      "relevance": 8,
+      "reason": "Real example of how Uber evaluates and improves agent skills at scale.",
+      "pick": 7
     },
     {
       "title": "Generative Recommendation at Netflix with Semantic IDs",
       "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4",
       "why_read": "System design · from netflixtechblog.com",
       "section": "System design",
-      "rank": 0
+      "rank": 0,
+      "usefulness": 4,
+      "relevance": 4,
+      "reason": "Netflix's recommendation approach using Semantic IDs; specialised ML system design."
     },
     {
       "title": "Isolating, observing and controlling AI agents",
       "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7",
       "why_read": "System design · from netflixtechblog.com",
       "section": "System design",
-      "rank": 1
+      "rank": 1,
+      "usefulness": 5,
+      "relevance": 6,
+      "reason": "Likely approaches to sandboxing and observing AI agents; title gives little detail."
     },
     {
       "title": "Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong",
@@ -297,7 +397,11 @@
       "section": "System design",
       "rank": 0,
       "image": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/68e6d6dab0f1962695135365_2024_10_DiscordBlog_DevandEngineers-1.png",
-      "summary": "Not all traffic is equal. Here's how Discord tags every request with a tier and uses tier-aware circuit breakers to shed typing events before chat ever feels it."
+      "summary": "Not all traffic is equal. Here's how Discord tags every request with a tier and uses tier-aware circuit breakers to shed typing events before chat ever feels it.",
+      "usefulness": 9,
+      "relevance": 9,
+      "reason": "Discord's request tiers and circuit breakers: a real load-shedding design you can adapt.",
+      "pick": 1
     },
     {
       "title": "Enforcing causally-ordered message delivery on the sender’s side",
@@ -305,7 +409,10 @@
       "why_read": "System design · from decomposition.al",
       "section": "System design",
       "rank": 1,
-      "summary": "Comments"
+      "summary": "Comments",
+      "usefulness": 5,
+      "relevance": 5,
+      "reason": "Sender-side technique for causally ordered message delivery; fairly specialised."
     },
     {
       "title": "What damage can you do with response header injection?",
@@ -314,7 +421,11 @@
       "section": "Security",
       "rank": 0,
       "image": "https://portswigger.net/cms/images/90/af/0ba2-twittercard-response-header-injection-twitter.png",
-      "summary": "A response header injection is often written off as a low-impact bug. In this post I'll show how a single injected header can silently exfiltrate secrets, poison the browser cache, fix sessions, plant"
+      "summary": "A response header injection is often written off as a low-impact bug. In this post I'll show how a single injected header can silently exfiltrate secrets, poison the browser cache, fix sessions, plant",
+      "usefulness": 9,
+      "relevance": 9,
+      "reason": "Shows header injection impacts like secret exfiltration and cache poisoning, informing your defences.",
+      "pick": 2
     },
     {
       "title": "Adding custom CodeQL queries to Code Scanning",
@@ -323,7 +434,11 @@
       "section": "Security",
       "rank": 0,
       "image": "https://blog.github.com/media/blog/adding-custom-codeql-queries-to-code-scanning/header.png",
-      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries."
+      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries.",
+      "usefulness": 7,
+      "relevance": 7,
+      "reason": "How to add custom CodeQL queries to Code Scanning at work.",
+      "pick": 11
     },
     {
       "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
@@ -332,7 +447,10 @@
       "section": "Security",
       "rank": 1,
       "image": "https://blog.github.com/media/blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/header.png",
-      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable."
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.",
+      "usefulness": 4,
+      "relevance": 4,
+      "reason": "Copilot Q&A on model picking, review tuning, automations and cost control."
     },
     {
       "title": "Why Patched Vulnerabilities Stay Open for Weeks (and What Speeds Up Pentest Retests)",
@@ -340,7 +458,10 @@
       "why_read": "Security · from medium.com",
       "section": "Security",
       "rank": 0,
-      "summary": "A patched vulnerability is not the same thing as a verified fix."
+      "summary": "A patched vulnerability is not the same thing as a verified fix.",
+      "usefulness": 6,
+      "relevance": 6,
+      "reason": "Why patches need verification and how to speed up pentest retests."
     },
     {
       "title": "Facebook Privilege Escalation: $8K Ads Manager Roles",
@@ -348,7 +469,11 @@
       "why_read": "Security · from masimshahzad.medium.com",
       "section": "Security",
       "rank": 1,
-      "summary": "How an Analyst on a shared ad account could call the add-user endpoint and grant Admin rights."
+      "summary": "How an Analyst on a shared ad account could call the add-user endpoint and grant Admin rights.",
+      "usefulness": 7,
+      "relevance": 8,
+      "reason": "Real authorization flaw on an add-user endpoint; check your own role checks.",
+      "pick": 8
     },
     {
       "title": "Borrowed Harnesses",
@@ -356,7 +481,11 @@
       "why_read": "Harness · from medium.com",
       "section": "Harness",
       "rank": 0,
-      "summary": "The third part of the series on agent harnesses: taking apart open-source harnesses before you build your own."
+      "summary": "The third part of the series on agent harnesses: taking apart open-source harnesses before you build your own.",
+      "usefulness": 7,
+      "relevance": 9,
+      "reason": "Dissects open-source agent harnesses to guide building your own.",
+      "pick": 5
     },
     {
       "title": "The Harness Becomes the Product, Day 312",
@@ -364,7 +493,10 @@
       "why_read": "Harness · from medium.com",
       "section": "Harness",
       "rank": 1,
-      "summary": "December 21, 2026, day 312 of this series. Google put two very different releases on the board at once: a parametric model of the human…"
+      "summary": "December 21, 2026, day 312 of this series. Google put two very different releases on the board at once: a parametric model of the human…",
+      "usefulness": 2,
+      "relevance": 4,
+      "reason": "Daily series commentary on Google releases; little clear takeaway."
     },
     {
       "title": "A Tool Timeout Is Not a Failed Action",
@@ -372,7 +504,11 @@
       "why_read": "Harness · from medium.com",
       "section": "Harness",
       "rank": 2,
-      "summary": "Engineering replay-safe agent harnesses with durable operation journals, idempotent tools, and recovery after ambiguous failures."
+      "summary": "Engineering replay-safe agent harnesses with durable operation journals, idempotent tools, and recovery after ambiguous failures.",
+      "usefulness": 9,
+      "relevance": 9,
+      "reason": "Replay-safe harness design: operation journals, idempotent tools and recovery from timeouts.",
+      "pick": 3
     },
     {
       "title": "How to use evals to make GitHub Copilot more effective",
@@ -381,7 +517,11 @@
       "section": "Dev experience",
       "rank": 0,
       "image": "https://blog.github.com/media/blog/how-to-use-evals-to-make-github-copilot-more-effective/header.png",
-      "summary": "This step-by-step guide will help you make and improve the skills you use every day."
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day.",
+      "usefulness": 7,
+      "relevance": 8,
+      "reason": "Step-by-step evals to test and improve the agent skills you use daily.",
+      "pick": 9
     },
     {
       "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
@@ -390,7 +530,10 @@
       "section": "Dev experience",
       "rank": 1,
       "image": "https://blog.github.com/media/blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/header.jpg",
-      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1."
+      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.",
+      "usefulness": 2,
+      "relevance": 3,
+      "reason": "Vendor energy-efficiency claim for Copilot Fusion; little to apply."
     },
     {
       "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
@@ -399,7 +542,10 @@
       "section": "Dev experience",
       "rank": 0,
       "image": "https://substackcdn.com/image/fetch/$s_!LdJM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fea9485d9-05a9-42ae-a412-d5a21e36b82a_1844x930.png",
-      "summary": "Inside Microsoft’s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp’s biggest-ever outage & security incident, and more"
+      "summary": "Inside Microsoft’s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp’s biggest-ever outage & security incident, and more",
+      "usefulness": 4,
+      "relevance": 4,
+      "reason": "Roundup on major Outlook and HashiCorp outages, mixed with industry news."
     },
     {
       "title": "Building AI agents with Angie Jones",
@@ -408,7 +554,11 @@
       "section": "Dev experience",
       "rank": 1,
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/ASQOSHacnS8",
-      "summary": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own."
+      "summary": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "usefulness": 6,
+      "relevance": 7,
+      "reason": "Why AI adoption barely sped shipping, plus building and securing your own agents.",
+      "pick": 15
     },
     {
       "title": "Owning the story and outsourcing visuals to AI",
@@ -416,7 +566,10 @@
       "why_read": "Dev experience · from martinfowler.com",
       "section": "Dev experience",
       "rank": 0,
-      "summary": "AI can generate your slides and videos, but it does best after you've nailed your narrative. Writing your narrative as a speech or script gives AI a tight specification to design against — the same way a voiceover or piece-to-camera constrains AI-generated motion graphics. One..."
+      "summary": "AI can generate your slides and videos, but it does best after you've nailed your narrative. Writing your narrative as a speech or script gives AI a tight specification to design against — the same way a voiceover or piece-to-camera constrains AI-generated motion graphics. One...",
+      "usefulness": 4,
+      "relevance": 3,
+      "reason": "Write your narrative script first to get better AI-generated slides and videos."
     },
     {
       "title": "Fragments: December 15",
@@ -424,7 +577,10 @@
       "why_read": "Dev experience · from martinfowler.com",
       "section": "Dev experience",
       "rank": 1,
-      "summary": "Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t heard enough Indian perspectives on the rise of agentic engineering . India is a..."
+      "summary": "Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t heard enough Indian perspectives on the rise of agentic engineering . India is a...",
+      "usefulness": 3,
+      "relevance": 4,
+      "reason": "Retreat reflections on agentic engineering in India; mostly perspective."
     },
     {
       "title": "How Can You Understand Your Work Better in the Age of AI?",
@@ -432,7 +588,10 @@
       "why_read": "Dev experience · from medium.com",
       "section": "Dev experience",
       "rank": 0,
-      "summary": "AI speeds up coding. See how diagrams help you understand how parts of a system fit together and test your assumptions before you start."
+      "summary": "AI speeds up coding. See how diagrams help you understand how parts of a system fit together and test your assumptions before you start.",
+      "usefulness": 5,
+      "relevance": 6,
+      "reason": "Use diagrams to understand system parts and test assumptions before coding."
     },
     {
       "title": "How to Build an Internal Developer Platform with Backstage in 6 Steps",
@@ -440,7 +599,10 @@
       "why_read": "Dev experience · from medium.com",
       "section": "Dev experience",
       "rank": 1,
-      "summary": "Catalog, templates, and TechDocs in one portal — a practical Backstage setup your developers will actually use."
+      "summary": "Catalog, templates, and TechDocs in one portal — a practical Backstage setup your developers will actually use.",
+      "usefulness": 6,
+      "relevance": 6,
+      "reason": "Six-step Backstage setup with catalog, templates and TechDocs for developer experience."
     }
   ]
 }
