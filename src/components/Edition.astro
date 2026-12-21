@@ -9,11 +9,14 @@ const days = (await getCollection('editions')).map((e) => e.data.date).sort();
 const index = days.indexOf(edition.date);
 
 const sectionOf = (story) => story.section ?? story.why_read.split(' · ')[0];
-const byPoints = [...edition.stories].sort((a, b) => (b.points ?? 0) - (a.points ?? 0));
+// Every source's first pick comes before any source's second pick
+const ordered = [...edition.stories].sort(
+  (a, b) => (a.rank ?? 0) - (b.rank ?? 0) || (b.points ?? 0) - (a.points ?? 0),
+);
 const names = [...new Set(edition.stories.map(sectionOf))];
 const tabs = [
-  { name: 'All', stories: byPoints },
-  ...names.map((name) => ({ name, stories: byPoints.filter((s) => sectionOf(s) === name) })),
+  { name: 'All', stories: ordered },
+  ...names.map((name) => ({ name, stories: ordered.filter((s) => sectionOf(s) === name) })),
 ];
 
 // Lead with the biggest story that has a picture

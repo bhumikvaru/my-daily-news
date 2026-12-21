@@ -10,6 +10,32 @@ const TOPICS = [
   { name: 'System design', query: 'database', minPoints: 20, max: 3 },
   { name: 'System design', query: 'distributed system', minPoints: 20, max: 3 },
   { name: 'System design', query: 'Postgres', minPoints: 20, max: 3 },
+  { name: 'Security', query: 'vulnerability', minPoints: 50, max: 3 },
+  { name: 'Security', query: 'supply chain', minPoints: 30, max: 2 },
+  { name: 'Harness', query: 'harness', minPoints: 20, max: 3 },
+  { name: 'Harness', query: 'coding agent', minPoints: 20, max: 3 },
+  { name: 'Dev experience', query: 'developer tools', minPoints: 20, max: 2 },
+  { name: 'Dev experience', query: 'developer experience', minPoints: 10, max: 2 },
+];
+
+// RSS/Atom feeds: add or remove lines here
+const FEEDS = [
+  { name: 'Claude', url: 'https://medium.com/feed/tag/claude-ai', max: 3 },
+  { name: 'AI', url: 'https://simonwillison.net/atom/everything/', max: 3 },
+  { name: 'Claude', url: 'https://www.reddit.com/r/ClaudeAI+ClaudeCode/top/.rss?t=day', max: 3 },
+  { name: 'AI', url: 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day', max: 3 },
+  { name: 'System design', url: 'https://medium.com/feed/tag/system-design', max: 3 },
+  { name: 'System design', url: 'https://blog.bytebytego.com/feed', max: 3 },
+  { name: 'System design', url: 'https://netflixtechblog.com/feed', max: 2 },
+  { name: 'System design', url: 'https://lobste.rs/t/distributed.rss', max: 3 },
+  { name: 'Security', url: 'https://portswigger.net/research/rss', max: 2 },
+  { name: 'Security', url: 'https://github.blog/security/feed/', max: 2 },
+  { name: 'Security', url: 'https://medium.com/feed/tag/application-security', max: 2 },
+  { name: 'Harness', url: 'https://medium.com/feed/tag/agent-harness', max: 3 },
+  { name: 'Dev experience', url: 'https://github.blog/developer-skills/feed/', max: 2 },
+  { name: 'Dev experience', url: 'https://newsletter.pragmaticengineer.com/feed', max: 2 },
+  { name: 'Dev experience', url: 'https://martinfowler.com/feed.atom', max: 2 },
+  { name: 'Dev experience', url: 'https://medium.com/feed/tag/developer-experience', max: 2 },
 ];
 
 const today = new Date().toLocaleDateString('en-CA', { timeZone: TIME_ZONE }); // YYYY-MM-DD
@@ -59,6 +85,39 @@ async function preview(url) {
   }
 }
 
+// A small reader for the two common feed formats, RSS (<item>) and Atom (<entry>)
+function field(xml, tag) {
+  const match = xml.match(new RegExp(`<${tag}(?:\\s[^>]*)?>([\\s\\S]*?)</${tag}>`, 'i'));
+  return match ? match[1].replace(/^\s*<!\[CDATA\[|\]\]>\s*$/g, '').trim() : '';
+}
+
+function plainText(html) {
+  return decode(decode(html).replace(/<[^>]*>/g, ' '))
+    .replace(/Continue reading on .*$/, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+async function readFeed(url) {
+  const res = await fetch(url, {
+    headers: { 'user-agent': 'my-paper-reader/1.0' },
+    signal: AbortSignal.timeout(15000),
+  });
+  if (!res.ok) throw new Error(`status ${res.status}`);
+  const xml = await res.text();
+  const items = xml.match(/<(item|entry)[\s>][\s\S]*?<\/\1>/g) ?? [];
+  return items.map((item) => {
+    const atomLink = item.match(/<link[^>]*rel=["']alternate["'][^>]*>/) ?? item.match(/<link[^>]*href=[^>]*>/);
+    const link = decode(field(item, 'link') || atomLink?.[0].match(/href=["']([^"']+)["']/)?.[1] || '');
+    return {
+      title: plainText(field(item, 'title')),
+      url: link.replace(/\?source=rss.*$/, ''), // Medium adds tracking to links
+      date: Date.parse(field(item, 'pubDate') || field(item, 'published') || field(item, 'updated')),
+      summary: plainText(field(item, 'description') || field(item, 'summary') || field(item, 'content')),
+    };
+  });
+}
+
 const stories = [];
 for (const topic of TOPICS) {
   const params = new URLSearchParams({
@@ -70,9 +129,14 @@ for (const topic of TOPICS) {
     queryType: 'prefixNone', // match whole words only
     typoTolerance: 'false',
   });
-  const res = await fetch(`https://hn.algolia.com/api/v1/search?${params}`);
-  if (!res.ok) throw new Error(`Fetch failed: ${res.status}`);
-  const { hits } = await res.json();
+  let hits = [];
+  try {
+    const res = await fetch(`https://hn.algolia.com/api/v1/search?${params}`);
+    if (!res.ok) throw new Error(`status ${res.status}`);
+    ({ hits } = await res.json());
+  } catch (error) {
+    console.warn(`Skipped Hacker News "${topic.query}": ${error.message}`);
+  }
 
   let added = 0;
   for (const hit of hits.sort((a, b) => b.points - a.points)) {
@@ -85,11 +149,44 @@ for (const topic of TOPICS) {
       why_read: `${topic.name} · ${hit.points} points on Hacker News`,
       section: topic.name,
       points: hit.points,
+      rank: added,
       comments: `https://news.ycombinator.com/item?id=${hit.objectID}`,
       ...(await preview(url)),
     });
     added++;
   }
+}
+
+for (const feed of FEEDS) {
+  let items = [];
+  try {
+    items = await readFeed(feed.url);
+  } catch (error) {
+    console.warn(`Skipped ${feed.url}: ${error.message}`);
+  }
+
+  let added = 0;
+  for (const item of items) {
+    if (added >= feed.max) break;
+    const recent = item.date > since * 1000;
+    if (!recent || !item.title || !item.url.startsWith('https://') || seen.has(item.url)) continue;
+    seen.add(item.url);
+    const isReddit = item.url.startsWith('https://www.reddit.com');
+    const page = isReddit ? {} : await preview(item.url);
+    const feedSummary = isReddit || !item.summary ? undefined
+      : item.summary.length > 280 ? `${item.summary.slice(0, 277)}...` : item.summary;
+    stories.push({
+      title: item.title,
+      url: item.url,
+      why_read: `${feed.name} · from ${new URL(item.url).hostname.replace(/^www\./, '')}`,
+      section: feed.name,
+      rank: added,
+      image: page.image,
+      summary: page.summary ?? feedSummary,
+    });
+    added++;
+  }
+  console.log(`${added} from ${feed.url}`);
 }
 
 if (stories.length === 0) {

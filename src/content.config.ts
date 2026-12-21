@@ -11,6 +11,7 @@ const editions = defineCollection({
       why_read: z.string(),
       section: z.string().optional(),
       points: z.number().optional(),
+      rank: z.number().optional(),
       comments: z.string().optional(),
       summary: z.string().optional(),
       image: z.string().optional(),
