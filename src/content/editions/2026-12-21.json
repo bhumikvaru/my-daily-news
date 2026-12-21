@@ -2,12 +2,23 @@
   "date": "2026-12-21",
   "stories": [
     {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "why_read": "Claude · 2122 points on Hacker News",
+      "section": "Claude",
+      "points": 2122,
+      "rank": 0,
+      "comments": "https://news.ycombinator.com/item?id=50966598",
+      "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC - the-shop/mitnc",
+      "image": "https://opengraph.githubassets.com/50383ba8269ad15f5744740da34adad631ee45f3f08908655cf7f73c12933ee5/the-shop/mitnc"
+    },
+    {
       "title": "I don't want your Claude output",
       "url": "https://news.ycombinator.com/item?id=50927814",
       "why_read": "Claude · 1916 points on Hacker News",
       "section": "Claude",
       "points": 1916,
-      "rank": 0,
+      "rank": 1,
       "comments": "https://news.ycombinator.com/item?id=50927814"
     },
     {
@@ -16,7 +27,7 @@
       "why_read": "Claude · 977 points on Hacker News",
       "section": "Claude",
       "points": 977,
-      "rank": 1,
+      "rank": 2,
       "comments": "https://news.ycombinator.com/item?id=50971112"
     },
     {
@@ -25,7 +36,7 @@
       "why_read": "Claude · 675 points on Hacker News",
       "section": "Claude",
       "points": 675,
-      "rank": 2,
+      "rank": 3,
       "comments": "https://news.ycombinator.com/item?id=50938868",
       "summary": "An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them.",
       "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
@@ -36,21 +47,10 @@
       "why_read": "Claude · 549 points on Hacker News",
       "section": "Claude",
       "points": 549,
-      "rank": 3,
+      "rank": 4,
       "comments": "https://news.ycombinator.com/item?id=50984048",
       "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
       "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080"
-    },
-    {
-      "title": "Cancel Claude and Keep AI Research Open",
-      "url": "https://dumpclaude.com/",
-      "why_read": "Claude · 283 points on Hacker News",
-      "section": "Claude",
-      "points": 283,
-      "rank": 4,
-      "comments": "https://news.ycombinator.com/item?id=50970379",
-      "summary": "See why we oppose Anthropic’s limits on AI research. Follow the sources, cancel your Claude subscription, and add a self-reported cancellation to the ledger.",
-      "image": "https://dumpclaude.com/assets/share.png"
     },
     {
       "title": "Expanding our safeguards on AI research",
@@ -135,6 +135,17 @@
       "comments": "https://news.ycombinator.com/item?id=50942394"
     },
     {
+      "title": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+      "why_read": "Security · 58 points on Hacker News",
+      "section": "Security",
+      "points": 58,
+      "rank": 1,
+      "comments": "https://news.ycombinator.com/item?id=50940790",
+      "summary": "Node.js® is a free, open-source, cross-platform JavaScript runtime environment that lets developers create servers, web apps, command line tools and scripts.",
+      "image": "https://nodejs.org/en/next-data/og/vulnerability/Node.js%20%E2%80%94%20Node.js%2026.15.1%20fixes%20a%20critical%20vulnerability%20in%20JSON.parse"
+    },
+    {
       "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
       "url": "https://lukstei.com/dsh-plugins/",
       "why_read": "Harness · 84 points on Hacker News",
@@ -173,20 +184,20 @@
       "summary": "At twenty past seven one morning, my neighbours were being sent to a page that did not exist. My AI had sent them there, in my name."
     },
     {
+      "title": "How I Would Set Up Claude in a $1M Business",
+      "url": "https://medium.com/@JoshDubowsky/how-i-would-set-up-claude-in-a-1m-business-bfe28f67e409",
+      "why_read": "Claude · from medium.com",
+      "section": "Claude",
+      "rank": 1,
+      "summary": "An owner told me she was already behind. Claude read her inbox and found 17 quotes nobody had followed up, worth $186,000."
+    },
+    {
       "title": "How to Create a $27 Digital Product with Claude in 2027 (and Actually Sell It)",
       "url": "https://medium.com/@AnnaSabino/how-to-create-a-27-digital-product-with-claude-in-2027-and-actually-sell-it-c936e9b000dd",
       "why_read": "Claude · from medium.com",
       "section": "Claude",
-      "rank": 1,
-      "summary": "I sold 50+ products before it was even finished. Here is the whole playbook."
-    },
-    {
-      "title": "Free vs Paid AI Plans: What You Actually Get for 20 Dollars a Month",
-      "url": "https://medium.com/@darlinbaje/free-vs-paid-ai-plans-what-you-actually-get-for-20-dollars-a-month-ec6025d415c8",
-      "why_read": "Claude · from medium.com",
-      "section": "Claude",
       "rank": 2,
-      "summary": "Prices were checked on 12 December 2026, in US dollars per month. They change often, so check the official page on the day you pay."
+      "summary": "I sold 50+ products before it was even finished. Here is the whole playbook."
     },
     {
       "title": "The Web Component (Datasette Advent Day 20)",
@@ -207,13 +218,12 @@
       "summary": "A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. …"
     },
     {
-      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
       "why_read": "AI · from simonwillison.net",
       "section": "AI",
       "rank": 2,
-      "image": "https://img.youtube.com/vi/oFLKMW2BvLA/maxresdefault.jpg",
-      "summary": "Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata …"
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or …"
     },
     {
       "title": "Fastify vs Express: Beyond Benchmark Numbers",

@@ -119,7 +119,11 @@ async function readFeed(url) {
 }
 
 const ENGLISH_WORDS = new Set(
-  'the of and to is are for with on that this how why you your it be an from can we what when not by at as or but has have its our more about into'.split(' '),
+  'a in the of and to is are for with on that this how why you your it be an from can we what when not by at as or but has have its our more about into'.split(' '),
+);
+
+const FOREIGN_WORDS = new Set(
+  'el la los las del que y es para con por una un como más le les des est et pour dans avec une sur qui der das und ist für nicht ein eine zu von auf não uma com em dos il che di della per sono yang dan untuk dengan ini itu dari và của là các một những không ve bir için bu het een voor niet jest nie się'.split(' '),
 );
 
 function isEnglish(title, summary = '') {
@@ -128,9 +132,11 @@ function isEnglish(title, summary = '') {
   const latin = text.match(/\p{Script=Latin}/gu) ?? [];
   if (letters.length && latin.length / letters.length < 0.9) return false;
 
+  // Technical English often has few common words, so only reject clear signs of another language
   const words = text.toLowerCase().match(/\p{Letter}+/gu) ?? [];
-  if (words.length < 12) return true; // too short to judge
-  return words.filter((word) => ENGLISH_WORDS.has(word)).length / words.length >= 0.12;
+  const english = words.filter((word) => ENGLISH_WORDS.has(word)).length;
+  const foreign = words.filter((word) => FOREIGN_WORDS.has(word)).length;
+  return foreign < 2 || foreign <= english;
 }
 
 const stories = [];
