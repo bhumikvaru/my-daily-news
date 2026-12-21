@@ -1,0 +1,22 @@
+name: Daily edition
+on:
+  schedule:
+    - cron: '30 1 * * *'   # 01:30 UTC = 7:00 AM India time
+  workflow_dispatch:        # adds a manual "Run workflow" button
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: node scripts/fetch.mjs
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/content/editions
+          git diff --cached --quiet || git commit -m "Add daily edition"
+          git push
