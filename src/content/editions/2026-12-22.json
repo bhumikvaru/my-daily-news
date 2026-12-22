@@ -4,14 +4,28 @@
     {
       "title": "Claude sabotaged latest Strata release?",
       "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
-      "why_read": "Claude · 397 points on Hacker News",
+      "why_read": "Claude · 403 points on Hacker News",
       "section": "Claude",
-      "points": 397,
+      "points": 403,
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=50994725",
-      "usefulness": 2,
-      "relevance": 3,
-      "reason": "An unverified-sounding question about Claude and a Strata release; no summary shows what you'd learn."
+      "usefulness": 3,
+      "relevance": 4,
+      "reason": "Possibly an incident involving Claude and a Strata release; title alone gives no detail."
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "why_read": "Claude · 360 points on Hacker News",
+      "section": "Claude",
+      "points": 360,
+      "rank": 1,
+      "comments": "https://news.ycombinator.com/item?id=50999634",
+      "summary": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be …",
+      "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
+      "usefulness": 5,
+      "relevance": 6,
+      "reason": "News of new Claude 5.6 models, pricing, and possible usage restrictions."
     },
     {
       "title": "Cancel Claude and Keep AI Research Open",
@@ -19,13 +33,27 @@
       "why_read": "Claude · 289 points on Hacker News",
       "section": "Claude",
       "points": 289,
-      "rank": 1,
+      "rank": 2,
       "comments": "https://news.ycombinator.com/item?id=50970379",
       "summary": "See why we oppose Anthropic’s limits on AI research. Follow the sources, cancel your Claude subscription, and add a self-reported cancellation to the ledger.",
       "image": "https://dumpclaude.com/assets/share.png",
       "usefulness": 1,
       "relevance": 2,
-      "reason": "Campaign urging subscription cancellation over Anthropic's research limits; advocacy with little to apply."
+      "reason": "A cancellation campaign against Anthropic's limits, with little to apply."
+    },
+    {
+      "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "why_read": "Claude · 262 points on Hacker News",
+      "section": "Claude",
+      "points": 262,
+      "rank": 3,
+      "comments": "https://news.ycombinator.com/item?id=51002442",
+      "summary": "Not cool Claude, I'm just trying to audit the security of my own website",
+      "image": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp",
+      "usefulness": 4,
+      "relevance": 6,
+      "reason": "A first-hand account of Claude refusing an XSS audit without Defense Access."
     },
     {
       "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
@@ -33,51 +61,24 @@
       "why_read": "Claude · 179 points on Hacker News",
       "section": "Claude",
       "points": 179,
-      "rank": 2,
+      "rank": 4,
       "comments": "https://news.ycombinator.com/item?id=50924467",
       "usefulness": 2,
       "relevance": 2,
-      "reason": "Mathematics theorem results involving Claude; little connection to daily engineering work."
-    },
-    {
-      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
-      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
-      "why_read": "Claude · 175 points on Hacker News",
-      "section": "Claude",
-      "points": 175,
-      "rank": 3,
-      "comments": "https://news.ycombinator.com/item?id=50995436",
-      "usefulness": 6,
-      "relevance": 6,
-      "reason": "Primary source on new Claude models' behaviour and limits, useful if you work with Claude Code.",
-      "pick": 12
-    },
-    {
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "why_read": "Claude · 113 points on Hacker News",
-      "section": "Claude",
-      "points": 113,
-      "rank": 4,
-      "comments": "https://news.ycombinator.com/item?id=50999634",
-      "summary": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be …",
-      "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
-      "usefulness": 4,
-      "relevance": 5,
-      "reason": "News of the new Claude models and pricing, with a hint about usage restrictions."
+      "reason": "Mathematics results involving Claude, with no evident engineering application."
     },
     {
       "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
       "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "why_read": "AI · 597 points on Hacker News",
+      "why_read": "AI · 599 points on Hacker News",
       "section": "AI",
-      "points": 597,
+      "points": 599,
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=50983657",
       "summary": "Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
       "usefulness": 2,
       "relevance": 3,
-      "reason": "Commentary on Anthropic's guardrail plans using law and cryptography; little to apply this week."
+      "reason": "Commentary on Anthropic and legally enforced AI guardrails; little practical content indicated."
     },
     {
       "title": "Allstate has been attacked almost continuously by AI tools",
@@ -89,7 +90,7 @@
       "comments": "https://news.ycombinator.com/item?id=50921788",
       "usefulness": 4,
       "relevance": 5,
-      "reason": "Account of sustained AI-driven attacks on Allstate; possible defensive context, details unknown."
+      "reason": "Report of near-continuous AI-driven attacks on Allstate; defensive detail unclear."
     },
     {
       "title": "Lies, damned lies, and AI benchmarks",
@@ -101,10 +102,10 @@
       "comments": "https://news.ycombinator.com/item?id=50948647",
       "summary": "Don’t use somebody else’s score to choose a model.",
       "image": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png",
-      "usefulness": 7,
-      "relevance": 7,
-      "reason": "Advice against choosing models by others' benchmark scores; helps you evaluate models yourself.",
-      "pick": 8
+      "usefulness": 6,
+      "relevance": 6,
+      "reason": "Argument for not choosing models based on others' benchmark scores.",
+      "pick": 14
     },
     {
       "title": "AI attack tools are making margin calls on tech debt",
@@ -114,9 +115,9 @@
       "points": 525,
       "rank": 3,
       "comments": "https://news.ycombinator.com/item?id=50914441",
-      "usefulness": 5,
+      "usefulness": 4,
       "relevance": 6,
-      "reason": "Connects AI attack tools to technical debt, possibly helping you argue for security fixes."
+      "reason": "Links AI attack tools to the cost of tech debt."
     },
     {
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
@@ -128,9 +129,9 @@
       "comments": "https://news.ycombinator.com/item?id=50927560",
       "summary": "A playground for life's big questions, with history's wisest minds. Ask anything, free.",
       "image": "https://wisdomtable.ai/og-image-v2.png",
-      "usefulness": 1,
-      "relevance": 1,
-      "reason": "A life-questions chat playground; nothing for engineering work."
+      "usefulness": 2,
+      "relevance": 2,
+      "reason": "A personal AI playground for life questions, not engineering."
     },
     {
       "title": "My Thoughts on the Rust Rewrite of Postgres",
@@ -142,43 +143,43 @@
       "comments": "https://news.ycombinator.com/item?id=50981108",
       "summary": "The Rustification of SoftwareIt's been over 10 years since the 1.0 release of Rust, and nearly as long since the \"you should rewrite it in Rust\" meme started making the rounds. Over the last...",
       "image": "https://phaven-prod.s3.amazonaws.com/files/profile_pic/asset/3225254/CPVVavnABqLU1MxyDTloGdGCLVk/large_profile.png",
-      "usefulness": 4,
-      "relevance": 5,
-      "reason": "Perspective on rewriting Postgres in Rust and software rewrites; mostly opinion."
+      "usefulness": 5,
+      "relevance": 6,
+      "reason": "Perspective on rewriting Postgres in Rust, likely touching system trade-offs."
+    },
+    {
+      "title": "A 5-Part Content System for Selling Digital Products",
+      "url": "https://medium.com/@AIIncomeMachine/a-5-part-content-system-for-selling-digital-products-4592dca7590b",
+      "why_read": "Claude · from medium.com",
+      "section": "Claude",
+      "rank": 0,
+      "summary": "Stop asking every post to make a sale. Give each piece of content a job in helping customers make a confident decision.",
+      "usefulness": 1,
+      "relevance": 1,
+      "reason": "Content marketing advice for selling digital products."
     },
     {
       "title": "Claude Opus 5.6 and Sonnet 5.6: A Big Step Forward for 3D Artists",
       "url": "https://medium.com/@divaschhetry/claude-opus-5-6-and-sonnet-5-6-a-big-step-forward-for-3d-artists-0db8f38f1687",
       "why_read": "Claude · from medium.com",
       "section": "Claude",
-      "rank": 0,
+      "rank": 1,
       "summary": "What Anthropic’s latest visual demos and the first wave of creator experiments tell me about 3D modeling, animation and Unreal Engine…",
       "usefulness": 2,
       "relevance": 2,
-      "reason": "Impressions of 3D art demos with new models; outside your engineering interests."
+      "reason": "Claude demos for 3D artists, outside your engineering interests."
     },
     {
       "title": "I Tried Claude Code Skills for 30 Days: Free Guide",
       "url": "https://gattugohel.medium.com/i-tried-claude-code-skills-for-30-days-free-guide-1047e7ebdcda",
       "why_read": "Claude · from gattugohel.medium.com",
       "section": "Claude",
-      "rank": 1,
+      "rank": 2,
       "summary": "How a simple folder of Markdown files stopped me from repeating the same coding instructions every single morning.",
       "usefulness": 6,
       "relevance": 7,
-      "reason": "How Markdown skill folders cut repeated instructions in Claude Code; likely introductory.",
-      "pick": 10
-    },
-    {
-      "title": "Why Your Digital Product Isn’t Selling (Check These 3 “Boring” Numbers First)",
-      "url": "https://medium.com/@AnnaSabino/why-your-digital-product-isnt-selling-check-these-3-boring-numbers-first-06d0fca330dc",
-      "why_read": "Claude · from medium.com",
-      "section": "Claude",
-      "rank": 2,
-      "summary": "I check them every week before I lower a price or launch a new digital product. Here’s what to aim for and what to fix first.",
-      "usefulness": 1,
-      "relevance": 1,
-      "reason": "Digital product sales advice, close to the money-making content you want less of."
+      "reason": "Using Markdown Claude Code Skills to stop repeating coding instructions.",
+      "pick": 11
     },
     {
       "title": "Quoting Artificial Analysis",
@@ -189,7 +190,7 @@
       "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per …",
       "usefulness": 3,
       "relevance": 4,
-      "reason": "Quoted benchmark ranking and cost claim for new Claude models; little practical detail."
+      "reason": "Benchmark ranking and cost claim for the new Claude models."
     },
     {
       "title": "Datasette Files (Datasette Advent Day 21)",
@@ -201,7 +202,7 @@
       "summary": "datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like …",
       "usefulness": 5,
       "relevance": 4,
-      "reason": "A Datasette file-storage plugin with BLOB, filesystem or object storage options."
+      "reason": "A Datasette plugin for file storage in BLOBs, filesystem, or object storage."
     },
     {
       "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
@@ -213,41 +214,43 @@
       "summary": "Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata …",
       "usefulness": 4,
       "relevance": 3,
-      "reason": "Two Datasette plugins for importing data from URLs and searching open data portals."
+      "reason": "Two Datasette plugins for importing and searching open data."
     },
     {
-      "title": "Your AI Agent Is a Distributed System. Treat It Like One.",
-      "url": "https://medium.com/@avi.tomar1405/your-ai-agent-is-a-distributed-system-treat-it-like-one-f9cc07a4239f",
+      "title": "Every Time My PDFs Got Bigger, a Different Part of the System Broke",
+      "url": "https://medium.com/@abdelruhman.abas/every-time-my-pdfs-got-bigger-a-different-part-of-the-system-broke-ba9bd7d7cbc6",
       "why_read": "System design · from medium.com",
       "section": "System design",
       "rank": 0,
-      "summary": "What retries, leases, duplicate effects, and uncertain outcomes teach us about dependable agent workflows.",
+      "summary": "Upload limits, hidden memory copies, and why a large file is never just one problem",
       "usefulness": 8,
-      "relevance": 9,
-      "reason": "Applies retries, leases and duplicate-effect handling to building dependable agent workflows.",
-      "pick": 2
+      "relevance": 8,
+      "reason": "Real example of large files breaking upload limits, memory and other system parts.",
+      "pick": 4
     },
     {
-      "title": "Figma Specs and the Design Handoff Test",
-      "url": "https://medium.com/@uxdesignerpro/figma-specs-and-the-design-handoff-test-362b52e7f2f2",
+      "title": "Load Balancing Series, Part 2: Inside the Load Balancer, Layer 4 vs Layer 7",
+      "url": "https://medium.com/@abineshsiva1998/load-balancing-series-part-2-inside-the-load-balancer-layer-4-vs-layer-7-20255ee82417",
       "why_read": "System design · from medium.com",
       "section": "System design",
       "rank": 1,
-      "summary": "What happens when Product changes a rule after Engineering starts building?",
-      "usefulness": 4,
-      "relevance": 4,
-      "reason": "Looks at handling product rule changes mid-build during design handoff."
+      "summary": "What the load balancer actually does with each packet and each request",
+      "usefulness": 7,
+      "relevance": 7,
+      "reason": "Explains what layer 4 and layer 7 load balancers do with traffic.",
+      "pick": 9
     },
     {
-      "title": "We Lint Our Design Systems. Why Not the Words in Them?",
-      "url": "https://www.designsystemscollective.com/we-lint-our-design-systems-why-not-the-words-in-them-d90145afebb3",
-      "why_read": "System design · from designsystemscollective.com",
+      "title": "1,000 Requests. One Database Query: The Underrated Power of Request Coalescing",
+      "url": "https://medium.com/the-intellectual-edge/1-000-requests-one-database-query-the-underrated-power-of-request-coalescing-4844c8cfc056",
+      "why_read": "System design · from medium.com",
       "section": "System design",
       "rank": 2,
-      "summary": "Meet Vincent, a small open-source tool that spots generic writing in German and English.",
-      "usefulness": 5,
-      "relevance": 5,
-      "reason": "Introduces Vincent, an open-source linter for generic writing in German and English."
+      "summary": "An overlooked software engineering pattern that can reduce backend load without upgrading your infrastructure.",
+      "usefulness": 8,
+      "relevance": 8,
+      "reason": "Request coalescing, a pattern for cutting backend load without new infrastructure.",
+      "pick": 5
     },
     {
       "title": "Inside Microsoft’s AI Agent Platform",
@@ -257,9 +260,9 @@
       "rank": 0,
       "image": "https://substackcdn.com/image/fetch/$s_!vb1n!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5276:0.0533!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a93e77c-657f-4d94-861c-b286e07dab41_1509x2048.png",
       "summary": "Stop attackers from exploiting your AI apps (Sponsored)",
-      "usefulness": 4,
-      "relevance": 5,
-      "reason": "Look at Microsoft's agent platform, though the summary shows only a sponsored security line."
+      "usefulness": 5,
+      "relevance": 6,
+      "reason": "Look at Microsoft's AI agent platform; summary shows only a sponsor line."
     },
     {
       "title": "Building a Real-Time Ads Entity Graph",
@@ -268,9 +271,9 @@
       "section": "System design",
       "rank": 0,
       "usefulness": 6,
-      "relevance": 7,
-      "reason": "A real system design example: building a real-time entity graph for ads.",
-      "pick": 11
+      "relevance": 6,
+      "reason": "Design of a real-time entity graph for ads.",
+      "pick": 15
     },
     {
       "title": "How Netflix Sees Inside GenAI Requests",
@@ -278,10 +281,23 @@
       "why_read": "System design · from netflixtechblog.com",
       "section": "System design",
       "rank": 1,
+      "usefulness": 6,
+      "relevance": 7,
+      "reason": "How Netflix gets visibility into GenAI requests.",
+      "pick": 12
+    },
+    {
+      "title": "rammux: Why We Wrote Our Own TCP Multiplexer",
+      "url": "https://metalbear.com/blog/rammux/",
+      "why_read": "System design · from metalbear.com",
+      "section": "System design",
+      "rank": 0,
+      "image": "https://metalbear.com/blog/rammux/blog-thumbnail.png",
+      "summary": "mirrord carries every flow of a session over one TCP connection through the Kubernetes API server. Here's why we wrote rammux, a stream multiplexer where the sender divides the bandwidth, and how it compares with hyper's HTTP/2 and yamux.",
       "usefulness": 7,
       "relevance": 8,
-      "reason": "Real-world example of how Netflix observes GenAI requests.",
-      "pick": 4
+      "reason": "Why a custom TCP multiplexer was built, compared with HTTP/2 and yamux.",
+      "pick": 7
     },
     {
       "title": "Highlights from Git 2.98",
@@ -293,8 +309,8 @@
       "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.",
       "usefulness": 7,
       "relevance": 7,
-      "reason": "Git 2.98 performance improvements for large repositories and what's coming toward Git 3.0.",
-      "pick": 9
+      "reason": "Git 2.98 performance changes for large repositories and Git 3.0 preparation.",
+      "pick": 10
     },
     {
       "title": "These are the Copilot skills GitHub employees use every day",
@@ -304,34 +320,34 @@
       "rank": 1,
       "image": "https://blog.github.com/media/blog/these-are-the-copilot-skills-github-employees-use-every-day/header.png",
       "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.",
-      "usefulness": 7,
+      "usefulness": 8,
       "relevance": 8,
-      "reason": "Real coding-agent skills and automations, plus how to build your own.",
-      "pick": 5
+      "reason": "GitHub employees' Copilot skills and automations, plus how to build your own.",
+      "pick": 6
     },
     {
-      "title": "The OAuth Callback Checked the Prefix. It Didn't Check Where the Hostname Ended.",
-      "url": "https://medium.com/penetration-testing-hub/the-oauth-callback-checked-the-prefix-it-didnt-check-where-the-hostname-ended-4d8ea0559dba",
-      "why_read": "Security · from medium.com",
+      "title": "Uber Account Takeover: $10K Reset Token Leak",
+      "url": "https://masimshahzad.medium.com/uber-account-takeover-10k-reset-token-leak-7f071b6e1162",
+      "why_read": "Security · from masimshahzad.medium.com",
       "section": "Security",
       "rank": 0,
-      "summary": "Valid prefix. Wrong domain. 302 Found.",
+      "summary": "How a password reset response that carried the reset token let anyone with a user’s email take over the account.",
       "usefulness": 9,
       "relevance": 9,
-      "reason": "Concrete OAuth redirect validation bug: prefix checks that miss hostname boundaries. Check yours.",
+      "reason": "A real reset-token leak enabling account takeover; check your reset flow.",
       "pick": 1
     },
     {
-      "title": "One Authorization Flaw. Multiple Organizations at Risk. My Contribution to CVE-2026–155592.",
-      "url": "https://medium.com/@sushant.bhardwaj.9th.c/one-authorization-flaw-multiple-organizations-at-risk-my-contribution-to-cve-2026-155592-4db81dd43c4f",
-      "why_read": "Security · from medium.com",
+      "title": "Shopify Store Takeover: $15K Email Race Condition",
+      "url": "https://masimshahzad.medium.com/shopify-store-takeover-15k-email-race-condition-046f5295d44a",
+      "why_read": "Security · from masimshahzad.medium.com",
       "section": "Security",
       "rank": 1,
-      "summary": "How security research into ZITADEL revealed a critical cross-organization authorization vulnerability — and what this milestone means in…",
-      "usefulness": 7,
-      "relevance": 8,
-      "reason": "Research into a critical cross-organization authorization flaw in ZITADEL.",
-      "pick": 6
+      "summary": "How a race between changing and confirming a partner email unlocked collaborator access to stores, and why the first fix was not the last.",
+      "usefulness": 9,
+      "relevance": 9,
+      "reason": "A real race condition in email confirmation, including why the first fix failed.",
+      "pick": 2
     },
     {
       "title": "Shopping Agents Failed 43% of the Time — While Micron Sold Out 2027 HBM & SpaceX Locked In $51.3B",
@@ -342,7 +358,7 @@
       "summary": "Retail assistants drove 400% order growth at Trip.com and handled every inbound call at CarMax, yet autonomous checkout agents flopped on…",
       "usefulness": 2,
       "relevance": 2,
-      "reason": "Mixes shopping-agent failure figures with market news; little to apply."
+      "reason": "Business news roundup on shopping agents and chips."
     },
     {
       "title": "How to Build an Agent Harness Without Burning Your Token Budget",
@@ -353,7 +369,7 @@
       "summary": "Why most AI token bills come from the harness rather than the model, and six practical gates that cut waste while boosting reliability.",
       "usefulness": 8,
       "relevance": 9,
-      "reason": "Six practical gates for cutting harness token waste while improving reliability.",
+      "reason": "Six gates for cutting agent harness token waste and improving reliability.",
       "pick": 3
     },
     {
@@ -365,8 +381,8 @@
       "summary": "Where a bare shell wins and where presets still carry the work",
       "usefulness": 7,
       "relevance": 8,
-      "reason": "Compares minimal and guided harnesses across model sizes, showing when presets help.",
-      "pick": 7
+      "reason": "Compares minimal and guided agent harnesses, and where each wins.",
+      "pick": 8
     },
     {
       "title": "One dev, a new language, three months: the story of Exact",
@@ -376,9 +392,9 @@
       "rank": 0,
       "image": "https://substackcdn.com/image/fetch/$s_!UyNH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b58eb99-2787-4881-b293-e8859d03985a_885x852.png",
       "summary": "The creator of Expo built a new “AI-native” language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in just 3 months.",
-      "usefulness": 5,
-      "relevance": 6,
-      "reason": "Story of one developer building a language and framework in three months with AI."
+      "usefulness": 4,
+      "relevance": 5,
+      "reason": "How Expo's creator built an AI-native language and framework in three months."
     },
     {
       "title": "Fragments: December 21",
@@ -389,29 +405,30 @@
       "summary": "Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh. In one conversation about AI my interlocutor observed that the limit on how fast you can make a car go is its brakes. That brought to mind a rare thing for me - a sporting...",
       "usefulness": 4,
       "relevance": 5,
-      "reason": "Retreat notes on AI and software development; reflective, with limited direct application."
+      "reason": "Retreat notes on AI and the future of software development."
+    },
+    {
+      "title": "A New Hire’s First Two Weeks Reveal How Healthy Your Codebase Really Is",
+      "url": "https://medium.com/@mark.w.1987/a-new-hires-first-two-weeks-reveal-how-healthy-your-codebase-really-is-651237b8bf35",
+      "why_read": "Dev experience · from medium.com",
+      "section": "Dev experience",
+      "rank": 0,
+      "summary": "If I want to know whether a codebase is healthy, I do not start with uptime dashboards. I watch what happens when a new engineer joins and…",
+      "usefulness": 6,
+      "relevance": 7,
+      "reason": "Using new-hire onboarding to judge codebase health.",
+      "pick": 13
     },
     {
       "title": "Why Developer Tools Should Grow With You — From Solo Builder to 500-Person Organization",
       "url": "https://medium.com/@shadrach.abdul/why-developer-tools-should-grow-with-you-from-solo-builder-to-500-person-organization-eb127cf20a1f",
       "why_read": "Dev experience · from medium.com",
       "section": "Dev experience",
-      "rank": 0,
+      "rank": 1,
       "summary": "Too many infrastructure tools force an ugly choice: simple tools that break when your company grows, or bloated enterprise software that…",
       "usefulness": 3,
       "relevance": 4,
-      "reason": "Argument that developer tools should scale with organizations; possibly promotional."
-    },
-    {
-      "title": "2026: Exploring Agentic AI Beyond the Hype",
-      "url": "https://medium.com/@ayubarslaan/2026-exploring-agentic-ai-beyond-the-hype-0c3ee4e59e34",
-      "why_read": "Dev experience · from medium.com",
-      "section": "Dev experience",
-      "rank": 1,
-      "summary": "Reflections on hackathons, developer accessibility, and the realities of building with AI.",
-      "usefulness": 2,
-      "relevance": 3,
-      "reason": "Personal reflections on hackathons and agentic AI; little concrete to apply."
+      "reason": "Argument about developer tools scaling with organisation size."
     }
   ]
 }
