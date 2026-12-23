@@ -29,8 +29,12 @@ Their taste:
 ${fs.readFileSync('taste.md', 'utf8')}
 
 Score every story from 1 to 10 on:
-- usefulness: can the reader apply or learn something concrete?
-- relevance: how well does it match their taste?
+- usefulness: can the reader apply or learn something concrete in their tech job?
+- relevance: how well does it apply for software engineers in their day to day work?
+- impact: what kind of impact does learning  from create
+- ground-breaking: Amount of buzz that it has created in the tech community
+- productivity: what kind of productivity gain it would lead to.
+
 Give a reason of at most 20 words saying what they would get from reading it.
 Base it only on the title and summary, and do not invent details.
 
