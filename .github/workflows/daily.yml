@@ -1,10 +1,16 @@
 name: Daily edition
 on:
   schedule:
-    - cron: '30 1 * * *'   # 01:30 UTC = 7:00 AM India time
+    # GitHub often starts scheduled runs hours late (6+ hours on 22 Dec), and
+    # :00/:30 are the busiest minutes. Run early, at odd minutes, with a backup,
+    # so the edition is ready before 7:00 AM India time.
+    - cron: '47 21 * * *'  # 21:47 UTC = 3:17 AM India time
+    - cron: '13 23 * * *'  # 23:13 UTC = 4:43 AM India time (backup)
   workflow_dispatch:        # adds a manual "Run workflow" button
 permissions:
   contents: write
+concurrency:
+  group: daily-edition      # if two runs overlap, the second waits instead of clashing on push
 jobs:
   fetch:
     runs-on: ubuntu-latest
