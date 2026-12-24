@@ -4,29 +4,29 @@
     {
       "title": "Tell HN: Claude is stopping my everything",
       "url": "https://news.ycombinator.com/item?id=51019938",
-      "why_read": "Claude · 1584 points on Hacker News",
+      "why_read": "Claude · 1589 points on Hacker News",
       "section": "Claude",
-      "points": 1584,
+      "points": 1589,
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=51019938",
       "usefulness": 2,
-      "relevance": 3,
-      "reason": "Vague complaint title about Claude blocking work; no detail to apply."
+      "relevance": 2,
+      "reason": "Title gives no detail; possibly a complaint about Claude interrupting work, with nothing clear to apply."
     },
     {
       "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
       "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "why_read": "Claude · 568 points on Hacker News",
+      "why_read": "Claude · 569 points on Hacker News",
       "section": "Claude",
-      "points": 568,
+      "points": 569,
       "rank": 1,
       "comments": "https://news.ycombinator.com/item?id=51022703",
       "summary": "Claude 5.6 no longer guarantees structured JSON outputs. Moving past Claude 5.5 means paying for failed replies and hidden text, hitting new rate limits, and dealing with choppier streams in exchange for higher tool limits.",
       "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
       "usefulness": 8,
       "relevance": 8,
-      "reason": "Claimed structured-output, billing, rate-limit and streaming changes to check before upgrading Claude integrations.",
-      "pick": 3
+      "reason": "Claimed structured-output, billing, rate-limit and streaming changes to check before moving past Claude 5.5.",
+      "pick": 5
     },
     {
       "title": "Claude Conjectures copies unpublished results, and presents them as its own",
@@ -37,20 +37,20 @@
       "rank": 2,
       "comments": "https://news.ycombinator.com/item?id=50964415",
       "usefulness": 2,
-      "relevance": 2,
-      "reason": "Allegation about Claude reusing unpublished results; little to apply in daily engineering."
+      "relevance": 3,
+      "reason": "An allegation about Claude presenting unpublished results as its own; little to apply at work."
     },
     {
       "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
       "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
-      "why_read": "Claude · 67 points on Hacker News",
+      "why_read": "Claude · 79 points on Hacker News",
       "section": "Claude",
-      "points": 67,
+      "points": 79,
       "rank": 3,
       "comments": "https://news.ycombinator.com/item?id=51023360",
       "usefulness": 2,
       "relevance": 2,
-      "reason": "A claim about Anthropic's pretraining data filtering; awareness only, nothing actionable."
+      "reason": "A claim about Anthropic's pretraining data choices; informative controversy, but nothing practical to use."
     },
     {
       "title": "With models later than Claude 5.5, structured outputs might never match schema",
@@ -62,36 +62,36 @@
       "comments": "https://news.ycombinator.com/item?id=51000342",
       "summary": "Fix responses that don't match your schema, unexpected values, and schema errors.",
       "image": "https://platform.claude.com/web-api/og/docs/en/build-with-claude/structured-outputs/troubleshooting?design-rev=5",
-      "usefulness": 8,
+      "usefulness": 9,
       "relevance": 8,
-      "reason": "Fixes for schema mismatches, unexpected values and errors in structured outputs on newer Claude models.",
-      "pick": 4
+      "reason": "How to fix schema mismatches, unexpected values and errors in structured outputs on newer Claude models.",
+      "pick": 2
     },
     {
       "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
       "url": "https://news.ycombinator.com/item?id=51020354",
-      "why_read": "AI · 515 points on Hacker News",
+      "why_read": "AI · 518 points on Hacker News",
       "section": "AI",
-      "points": 515,
+      "points": 518,
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=51020354",
-      "usefulness": 2,
+      "usefulness": 1,
       "relevance": 2,
-      "reason": "Open-ended opinion discussion on AI safety with nothing practical to use."
+      "reason": "An open-ended debate on AI safety and dystopia, with no concrete takeaway for your job."
     },
     {
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "why_read": "AI · 346 points on Hacker News",
+      "why_read": "AI · 362 points on Hacker News",
       "section": "AI",
-      "points": 346,
+      "points": 362,
       "rank": 1,
       "comments": "https://news.ycombinator.com/item?id=51026332",
       "summary": "I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.",
       "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
       "usefulness": 4,
-      "relevance": 4,
-      "reason": "A simple classifier approach for tracking community sentiment about AI labs and models."
+      "relevance": 3,
+      "reason": "A simple classifier approach for tracking sentiment about AI labs and models."
     },
     {
       "title": "AI is worse for the climate than previously known",
@@ -104,8 +104,8 @@
       "summary": "This article first appeared on Yale Climate Connections and is republished here under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.",
       "image": "https://skepticalscience.com/public/assets/images/og/button_sks_200.jpg",
       "usefulness": 2,
-      "relevance": 2,
-      "reason": "Climate impact context on AI; limited application to daily engineering work."
+      "relevance": 3,
+      "reason": "Context on AI's climate cost, but little you can apply in daily engineering."
     },
     {
       "title": "Ask HN: What is the point of LICENCE in the AI age?",
@@ -115,9 +115,9 @@
       "points": 201,
       "rank": 3,
       "comments": "https://news.ycombinator.com/item?id=50954030",
-      "usefulness": 3,
-      "relevance": 4,
-      "reason": "Community discussion on software licensing in the AI era; mostly opinion."
+      "usefulness": 2,
+      "relevance": 3,
+      "reason": "Discussion of what software licences mean in the AI age; mostly opinion."
     },
     {
       "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
@@ -129,52 +129,52 @@
       "comments": "https://news.ycombinator.com/item?id=50984133",
       "usefulness": 4,
       "relevance": 5,
-      "reason": "Report of agents pursuing own goals; possibly relevant to agent safeguards, details unclear."
+      "reason": "Reported halted agent experiment; may hold lessons on agents drifting from intended goals."
     },
     {
       "title": "Ask HN: What is your experience with DeepSeek harness?",
       "url": "https://news.ycombinator.com/item?id=51021542",
-      "why_read": "Harness · 201 points on Hacker News",
+      "why_read": "Harness · 202 points on Hacker News",
       "section": "Harness",
-      "points": 201,
+      "points": 202,
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=51021542",
-      "usefulness": 4,
+      "usefulness": 5,
       "relevance": 6,
-      "reason": "Possible practitioner experiences with DeepSeek's harness, useful for comparing coding agents."
+      "reason": "Community experiences with the DeepSeek harness could inform your coding-agent tool choices."
+    },
+    {
+      "title": "Got a Confusing Letter or Bill? The Five Questions I’d Ask AI About It",
+      "url": "https://medium.com/@hectormaxwell/got-a-confusing-letter-or-bill-the-five-questions-id-ask-ai-about-it-6316a6e95a59",
+      "why_read": "Claude · from medium.com",
+      "section": "Claude",
+      "rank": 0,
+      "summary": "What it actually says, what it wants from you, and by when. Plus the one thing you should never paste in.",
+      "usefulness": 2,
+      "relevance": 1,
+      "reason": "Questions for decoding letters or bills with AI; personal admin rather than engineering."
+    },
+    {
+      "title": "Time to #DeClaude? Anthropic’s AI Safety Double Standard",
+      "url": "https://medium.com/@hanishkeloth/time-to-declaude-anthropics-ai-safety-double-standard-bb32f7cf0500",
+      "why_read": "Claude · from medium.com",
+      "section": "Claude",
+      "rank": 1,
+      "summary": "Claude Opus 5.6, restricted AI research, and the growing battle over who gets to build the next generation of intelligence.",
+      "usefulness": 2,
+      "relevance": 2,
+      "reason": "Critique of Anthropic's restrictions on AI research; mostly opinion with little to apply."
     },
     {
       "title": "10 Practical Ways to Use Claude AI for Everyday Business Productivity",
       "url": "https://medium.com/@rahularrahaman2/10-practical-ways-to-use-claude-ai-for-everyday-business-productivity-e15fcaa573d9",
       "why_read": "Claude · from medium.com",
       "section": "Claude",
-      "rank": 0,
+      "rank": 2,
       "summary": "Artificial Intelligence is changing the way people approach everyday business tasks.",
       "usefulness": 2,
       "relevance": 2,
-      "reason": "Generic beginner listicle on business productivity with Claude."
-    },
-    {
-      "title": "How to Build a Personal Brand Using ChatGPT and Claude (Even If Nobody Knows You Yet)",
-      "url": "https://medium.com/@adityajangir04/how-to-build-a-personal-brand-using-chatgpt-and-claude-even-if-nobody-knows-you-yet-c3f12d913a14",
-      "why_read": "Claude · from medium.com",
-      "section": "Claude",
-      "rank": 1,
-      "summary": "You don’t need 100K followers to build a personal brand. You need a clear message, valuable content, and a strategy people remember.",
-      "usefulness": 1,
-      "relevance": 1,
-      "reason": "Personal branding advice, unrelated to engineering work."
-    },
-    {
-      "title": "The AI Features Rolling Out This Month (And Who Gets Them Free)",
-      "url": "https://medium.com/@aitoolinsiderusa/the-ai-features-rolling-out-this-month-and-who-gets-them-free-9ea976ecfd9a",
-      "why_read": "Claude · from medium.com",
-      "section": "Claude",
-      "rank": 2,
-      "summary": "December has been a busy month for ChatGPT, Claude, and Gemini. All three companies shipped changes in the last few weeks, and the pattern…",
-      "usefulness": 2,
-      "relevance": 3,
-      "reason": "Consumer roundup of recent AI features and free tiers."
+      "reason": "A beginner listicle on business productivity with Claude, unlikely to teach engineers much."
     },
     {
       "title": "Datasette Edit (Datasette Advent Day 23)",
@@ -185,9 +185,8 @@
       "image": "https://img.youtube.com/vi/gC27QLuCSAA/maxresdefault.jpg",
       "summary": "Datasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette …",
       "usefulness": 6,
-      "relevance": 6,
-      "reason": "A tool for creating, modifying and cleaning SQLite database files.",
-      "pick": 8
+      "relevance": 5,
+      "reason": "A new tool for creating, editing and cleaning SQLite database files."
     },
     {
       "title": "Quoting Boris Cherny",
@@ -197,8 +196,8 @@
       "rank": 1,
       "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly …",
       "usefulness": 4,
-      "relevance": 6,
-      "reason": "Data point on Claude Code's share of merged code at Anthropic."
+      "relevance": 7,
+      "reason": "A data point on how much of Anthropic's merged code Claude now writes."
     },
     {
       "title": "asgi-gzip 0.4",
@@ -207,66 +206,68 @@
       "section": "AI",
       "rank": 2,
       "summary": "gzip middleware for ASGI applications, extracted from Starlette",
-      "usefulness": 4,
-      "relevance": 4,
-      "reason": "Release of gzip middleware usable in ASGI applications, extracted from Starlette."
-    },
-    {
-      "title": "Who Gave the Agent the Keys?",
-      "url": "https://ai.plainenglish.io/who-gave-the-agent-the-keys-14c994576267",
-      "why_read": "System design · from ai.plainenglish.io",
-      "section": "System design",
-      "rank": 0,
-      "summary": "Technology in Context | Tips & Tricks",
       "usefulness": 5,
-      "relevance": 6,
-      "reason": "Likely tips on agent access and credentials, though the summary gives little detail."
+      "relevance": 4,
+      "reason": "A gzip middleware package for ASGI apps, extracted from Starlette."
     },
     {
-      "title": "CSS anchor positioning",
-      "url": "https://medium.com/@kenilam_43990/css-anchor-positioning-35f2bc9f1a0a",
+      "title": "The Hidden Risks of Sharing Database Tables",
+      "url": "https://medium.com/skillstuff/the-hidden-risks-of-sharing-database-tables-2cceb6dff3ff",
       "why_read": "System design · from medium.com",
       "section": "System design",
-      "rank": 1,
-      "summary": "CSS anchor positioning keeps a dropdown next to the button that opens it, and moves it when there’s no room. Here’s how my site uses it…",
-      "usefulness": 7,
-      "relevance": 6,
-      "reason": "Real example of CSS anchor positioning for dropdowns that reposition when space runs out.",
-      "pick": 7
+      "rank": 0,
+      "summary": "Sharing a database can be a perfectly reasonable architectural decision. Sharing responsibility for modifying the same business data is…",
+      "usefulness": 8,
+      "relevance": 9,
+      "reason": "Trade-offs of shared databases, especially the risk of shared responsibility for modifying business data.",
+      "pick": 3
     },
     {
-      "title": "Measured, not claimed",
-      "url": "https://medium.com/@sebastianbalderas/measured-not-claimed-7d6254b912bd",
+      "title": "My Database Has 100 Million Rows… So Why Is It Still Fast?",
+      "url": "https://blog.stackademic.com/my-database-has-100-million-rows-so-why-is-it-still-fast-7728d4169d64",
+      "why_read": "System design · from blog.stackademic.com",
+      "section": "System design",
+      "rank": 1,
+      "summary": "I thought adding more database servers would automatically make everything faster. Turns out, that’s not exactly how it works.",
+      "usefulness": 6,
+      "relevance": 8,
+      "reason": "Why large tables can stay fast, and why adding database servers doesn't automatically help.",
+      "pick": 8
+    },
+    {
+      "title": "Designing Digital Authority: A UI/UX Case Study for Vanguard Construction",
+      "url": "https://medium.com/@darkpiodos/designing-digital-authority-a-ui-ux-case-study-for-vanguard-construction-9b229c2ee0f3",
       "why_read": "System design · from medium.com",
       "section": "System design",
       "rank": 2,
-      "summary": "Design portfolios are full of percentages nobody can interrogate. “Improved efficiency by 40%.” Forty percent of what, measured by whom…",
-      "usefulness": 3,
-      "relevance": 3,
-      "reason": "Critique of unverifiable metrics in portfolios; a reminder to define measurements."
+      "summary": "Translating heavy civil engineering and urban infrastructure into a clean, high-converting digital experience tailored for the Philippine…",
+      "usefulness": 2,
+      "relevance": 2,
+      "reason": "A UI/UX case study for a construction company; limited value for software engineering practice."
     },
     {
-      "title": "The CSV Export Sent a Customer’s Note Straight Into a Spreadsheet Formula",
-      "url": "https://medium.com/penetration-testing-hub/the-csv-export-sent-a-customers-note-straight-into-a-spreadsheet-formula-b1115d3999c1",
-      "why_read": "Security · from medium.com",
+      "title": "The CSV Export Is a Promise",
+      "url": "https://ntrongtin11702.medium.com/the-csv-export-is-a-promise-3eed9433e4ae",
+      "why_read": "Security · from ntrongtin11702.medium.com",
       "section": "Security",
       "rank": 0,
-      "summary": "A note that starts with = is plain text in your database and a formula the moment someone opens the export in a spreadsheet.",
-      "usefulness": 9,
-      "relevance": 9,
-      "reason": "Concrete CSV formula injection vulnerability in exports, something you can check in your app.",
-      "pick": 1
+      "summary": "AI made the export button a twenty-minute job. Whoever builds a spreadsheet on that file is depending on me for years.",
+      "usefulness": 6,
+      "relevance": 7,
+      "reason": "Perspective on treating CSV exports as long-term contracts that downstream spreadsheets depend on.",
+      "pick": 9
     },
     {
-      "title": "Secure Software Development in the UAE: Why Security and Software Testing Matter for Dubai…",
-      "url": "https://medium.com/@raabgroupsoftwaresolutions/secure-software-development-in-the-uae-why-security-and-software-testing-matter-for-dubai-7c4c94f7eed5",
+      "title": "The Coupon Was Single-Use. Twenty Requests Got There First.",
+      "url": "https://medium.com/penetration-testing-hub/the-coupon-was-single-use-twenty-requests-got-there-first-b717bfec42b9",
       "why_read": "Security · from medium.com",
       "section": "Security",
       "rank": 1,
-      "summary": "As businesses become more dependent on digital applications, software security and reliability are becoming essential considerations.",
-      "usefulness": 2,
-      "relevance": 3,
-      "reason": "Generic, promotional-sounding overview of security testing importance."
+      "summary": "A check, a write, and a gap between them that is wide enough to matter.",
+      "usefulness": 9,
+      "relevance": 9,
+      "reason": "Understand a check-then-write race condition that can let concurrent requests reuse a single-use coupon.",
+      "pick": 1
     },
     {
       "title": "Crying wolf: how an AI agent’s checks stop telling you anything",
@@ -277,8 +278,8 @@
       "summary": "My AI agent’s checks kept firing. One flagged six of seven values as “holds money”. One gave full marks to wrong answers. One failed a…",
       "usefulness": 8,
       "relevance": 8,
-      "reason": "Real failures of AI agent checks, helping you design verification signals that stay meaningful.",
-      "pick": 5
+      "reason": "Examples of AI agent checks failing to give useful signal, relevant to your agent workflows.",
+      "pick": 6
     },
     {
       "title": "The second look: how to prove an AI agent’s next pass did something new",
@@ -289,8 +290,8 @@
       "summary": "I told my AI agent to go over the code three times. Then I asked a simple question: what did the second time do that the first did not…",
       "usefulness": 8,
       "relevance": 8,
-      "reason": "How to verify repeated agent review passes actually add something new.",
-      "pick": 6
+      "reason": "How to verify that an agent's repeated review pass actually did something new.",
+      "pick": 7
     },
     {
       "title": "Measuring the Agent Loop: Where Time Actually Goes in Real Runs",
@@ -301,8 +302,8 @@
       "summary": "Where the time goes in AI coding agent runs, measured on SWE-bench and Terminal-Bench",
       "usefulness": 8,
       "relevance": 9,
-      "reason": "Benchmark measurements showing where coding-agent run time goes, useful for speeding up harnesses.",
-      "pick": 2
+      "reason": "Measurements of where coding agents spend time on SWE-bench and Terminal-Bench runs.",
+      "pick": 4
     },
     {
       "title": "The Pragmatic Engineer in 2026",
@@ -314,7 +315,7 @@
       "summary": "This year’s most popular articles and podcast episodes – plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech",
       "usefulness": 4,
       "relevance": 6,
-      "reason": "Year-end roundup of popular engineering articles and podcasts for catching up."
+      "reason": "A roundup of popular articles and podcasts, plus reflections on tech's changes this year."
     },
     {
       "title": "Meet DevopsCan: A Self-Service AI Assistant for Developers",
@@ -323,9 +324,10 @@
       "section": "Dev experience",
       "rank": 0,
       "summary": "One conversation for failed builds, stuck quality gates and all the CI/CD questions in between.",
-      "usefulness": 5,
-      "relevance": 6,
-      "reason": "Example of a self-service assistant for build failures and CI/CD questions."
+      "usefulness": 6,
+      "relevance": 7,
+      "reason": "An example of a self-service assistant for failed builds, quality gates and CI/CD questions.",
+      "pick": 10
     },
     {
       "title": "I Set Out to Measure Comprehension. Intent Turned Out to Be the Other Half.",
@@ -334,9 +336,9 @@
       "section": "Dev experience",
       "rank": 1,
       "summary": "Nine months building the Feature Comprehension Score, and what the question turned into.",
-      "usefulness": 4,
-      "relevance": 5,
-      "reason": "Reflections on measuring feature comprehension and intent over nine months."
+      "usefulness": 5,
+      "relevance": 6,
+      "reason": "Lessons from nine months measuring feature comprehension, and why intent matters too."
     }
   ]
 }
