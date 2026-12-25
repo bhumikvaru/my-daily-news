@@ -4,14 +4,14 @@
     {
       "title": "Tell HN: You can't use Claude to improve your SaaS security",
       "url": "https://news.ycombinator.com/item?id=51028412",
-      "why_read": "Claude · 59 points on Hacker News",
+      "why_read": "Claude · 60 points on Hacker News",
       "section": "Claude",
-      "points": 59,
+      "points": 60,
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=51028412",
       "usefulness": 3,
       "relevance": 5,
-      "reason": "Flags a possible limit on using Claude for security hardening; the title alone gives no detail."
+      "reason": "Possibly a warning about Claude's limits for SaaS security work; the title gives no detail."
     },
     {
       "title": "Claude Sabotaged Latest Strata Release",
@@ -22,8 +22,8 @@
       "rank": 1,
       "comments": "https://news.ycombinator.com/item?id=50973966",
       "usefulness": 3,
-      "relevance": 4,
-      "reason": "Possibly a cautionary tale about Claude in release work, though the title gives no specifics."
+      "relevance": 5,
+      "reason": "Possibly an account of a coding agent disrupting a release; no details given."
     },
     {
       "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
@@ -35,7 +35,7 @@
       "comments": "https://news.ycombinator.com/item?id=51034514",
       "usefulness": 1,
       "relevance": 2,
-      "reason": "News on Anthropic patent filings over biology conjectures; little to apply in software work."
+      "reason": "News of patent filings on biological conjectures, with little to apply in software work."
     },
     {
       "title": "Updating Claude's Constitution",
@@ -47,9 +47,9 @@
       "comments": "https://news.ycombinator.com/item?id=50994192",
       "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
       "image": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
-      "usefulness": 3,
-      "relevance": 4,
-      "reason": "Learn what behaviour Anthropic now aims for in Claude; limited hands-on application."
+      "usefulness": 2,
+      "relevance": 3,
+      "reason": "Learn that Claude's guiding behaviour document changed; limited practical engineering application."
     },
     {
       "title": "What Claude 3D Builds produces",
@@ -62,36 +62,36 @@
       "summary": "How Claude 3D Builds works: what its STEP and 3MF exports contain, what Try it and the stress test compute, file formats, plans and limits.",
       "image": "https://compilecad.com/og/claude-3d-builds",
       "usefulness": 3,
-      "relevance": 3,
-      "reason": "Explains Claude 3D Builds exports, stress tests and limits; mainly useful for 3D modelling."
-    },
-    {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "why_read": "AI · 1081 points on Hacker News",
-      "section": "AI",
-      "points": 1081,
-      "rank": 0,
-      "comments": "https://news.ycombinator.com/item?id=51036170",
-      "summary": "In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist.",
-      "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
-      "usefulness": 2,
-      "relevance": 3,
-      "reason": "Industry strategy news on Nvidia building frontier models and renting chips; nothing to apply."
+      "relevance": 2,
+      "reason": "Explains 3D export formats and limits, mainly useful if you do 3D modelling."
     },
     {
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "why_read": "AI · 998 points on Hacker News",
+      "why_read": "AI · 1118 points on Hacker News",
       "section": "AI",
-      "points": 998,
-      "rank": 1,
+      "points": 1118,
+      "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=51027595",
       "summary": "“We’re in coalition-building mode,” one advocate said.",
       "image": "https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg?rect=0,398,5602,2941&w=1200&h=630&q=75&auto=format",
       "usefulness": 2,
       "relevance": 3,
-      "reason": "Policy news on open-source AI advocates organising in Washington; little engineering application."
+      "reason": "Policy context on open-source AI advocacy, with nothing technical to apply."
+    },
+    {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "why_read": "AI · 1106 points on Hacker News",
+      "section": "AI",
+      "points": 1106,
+      "rank": 1,
+      "comments": "https://news.ycombinator.com/item?id=51036170",
+      "summary": "In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist.",
+      "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
+      "usefulness": 2,
+      "relevance": 3,
+      "reason": "Nvidia's strategy on models and chip rental; industry news rather than technique."
     },
     {
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
@@ -103,10 +103,10 @@
       "comments": "https://news.ycombinator.com/item?id=51028083",
       "summary": "Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.",
       "image": "https://e2b.dev/api/og?title=Firecracker%20vs.%20gVisor%20for%20AI%20Agent%20Sandboxes",
-      "usefulness": 9,
-      "relevance": 9,
-      "reason": "Compare sandbox isolation, compatibility, security disclosures and GPU support before choosing one for agents.",
-      "pick": 1
+      "usefulness": 8,
+      "relevance": 8,
+      "reason": "Compare sandbox isolation, compatibility, security and GPU trade-offs before choosing one for agents.",
+      "pick": 3
     },
     {
       "title": "The great AI freakout is coming",
@@ -120,7 +120,7 @@
       "image": "https://images.unsplash.com/photo-1517594422361-5eeb8ae275a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fGZpcmV8ZW58MHx8fHwxNzk4MDA1NjEwfDA&ixlib=rb-4.1.0&q=80&w=2000",
       "usefulness": 2,
       "relevance": 3,
-      "reason": "Commentary on AI capability overhang and safety worries; little concrete to use."
+      "reason": "Commentary on AI capability overhang and safety concerns, with little actionable."
     },
     {
       "title": "Ask HN: Future of AI?",
@@ -132,7 +132,7 @@
       "comments": "https://news.ycombinator.com/item?id=50977135",
       "usefulness": 2,
       "relevance": 2,
-      "reason": "Open-ended discussion about AI's future, with no stated concrete takeaway."
+      "reason": "Open discussion about AI's future; likely opinions rather than applicable lessons."
     },
     {
       "title": "The Prompt I Use When I Want AI to Actually Teach Me Something",
@@ -141,10 +141,10 @@
       "section": "Claude",
       "rank": 0,
       "summary": "Not a summary, not a lecture. A short way to learn a new topic properly, check you’ve got it, and find the bit you misunderstood.",
-      "usefulness": 7,
+      "usefulness": 6,
       "relevance": 6,
-      "reason": "A short prompt for learning topics, checking understanding and spotting misconceptions.",
-      "pick": 9
+      "reason": "A reusable prompt for learning topics, checking understanding and finding misconceptions.",
+      "pick": 12
     },
     {
       "title": "Claude Prompt Engineering & Structured Output: 10 Essential Concepts",
@@ -153,10 +153,10 @@
       "section": "Claude",
       "rank": 1,
       "summary": "What separates a prompt that works in a demo from one that works reliably in production?",
-      "usefulness": 7,
-      "relevance": 8,
-      "reason": "Ten concepts for making prompts and structured output reliable in production.",
-      "pick": 7
+      "usefulness": 6,
+      "relevance": 7,
+      "reason": "Concepts for making prompts and structured output reliable in production.",
+      "pick": 10
     },
     {
       "title": "I Used Claude AI and This One App to Try Making $500 in 14 Days",
@@ -167,7 +167,7 @@
       "summary": "What if you could turn a $5 piece of clothing into $25?",
       "usefulness": 1,
       "relevance": 1,
-      "reason": "A make-money-with-AI experiment reselling clothing; nothing for engineering work."
+      "reason": "A money-making experiment reselling clothing, not engineering material."
     },
     {
       "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
@@ -177,9 +177,9 @@
       "rank": 0,
       "image": "https://img.youtube.com/vi/Vv4sgzu250g/maxresdefault.jpg",
       "summary": "dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with …",
-      "usefulness": 5,
-      "relevance": 5,
-      "reason": "See how dbshare.town publishes and shares SQLite databases over AT Protocol."
+      "usefulness": 4,
+      "relevance": 4,
+      "reason": "See how to publish and share SQLite databases over the AT Protocol."
     },
     {
       "title": "Fetching and streaming user-provided URLs with safehttpx",
@@ -188,10 +188,10 @@
       "section": "AI",
       "rank": 1,
       "summary": "Testing safehttpx 0.2.3 found that its GET helpers validate and pin public IPs, mitigating DNS rebinding, but buffer entire responses and may send locally private hostnames to Google DNS when …",
-      "usefulness": 9,
+      "usefulness": 8,
       "relevance": 8,
-      "reason": "Concrete SSRF and DNS rebinding lessons, plus safehttpx caveats on buffering and DNS leaks.",
-      "pick": 3
+      "reason": "Learn SSRF and DNS rebinding defences, plus safehttpx's buffering and DNS leak caveats.",
+      "pick": 4
     },
     {
       "title": "datasette-import-from-url 0.1a1",
@@ -201,43 +201,44 @@
       "rank": 2,
       "summary": "Import CSV, TSV and JSON into Datasette from a URL",
       "usefulness": 4,
-      "relevance": 4,
-      "reason": "Early plugin release for importing CSV, TSV and JSON into Datasette from URLs."
+      "relevance": 3,
+      "reason": "An alpha plugin for importing CSV, TSV and JSON into Datasette by URL."
+    },
+    {
+      "title": "Five Layers Made Three Attempts Each. Why Could One Request Hit the Database 243 Times?",
+      "url": "https://medium.com/@theturtlecode/five-layers-made-three-attempts-each-why-could-one-request-hit-the-database-243-times-75ba546af69a",
+      "why_read": "System design · from medium.com",
+      "section": "System design",
+      "rank": 0,
+      "summary": "I created a small Java program representing five layers of a distributed backend system. Each layer was allowed to make three attempts…",
+      "usefulness": 9,
+      "relevance": 9,
+      "reason": "See how layered retries multiply database load, using a small Java example.",
+      "pick": 1
+    },
+    {
+      "title": "Why a Simple Trie Is Slowest on the First Letter of Autocomplete",
+      "url": "https://medium.com/@abhibhaiofficial/why-a-simple-trie-is-slowest-on-the-first-letter-of-autocomplete-b64359700a83",
+      "why_read": "System design · from medium.com",
+      "section": "System design",
+      "rank": 1,
+      "summary": "This is a concept I came across while learning about search autocomplete.",
+      "usefulness": 7,
+      "relevance": 7,
+      "reason": "Understand a trie performance pitfall in autocomplete design.",
+      "pick": 9
     },
     {
       "title": "One Configuration Change Took Down Every Server. Why Not Canary the Config?",
       "url": "https://medium.com/@theturtlecode/one-configuration-change-took-down-every-server-why-not-canary-the-config-d7177013f834",
       "why_read": "System design · from medium.com",
       "section": "System design",
-      "rank": 0,
+      "rank": 2,
       "summary": "Beyond the Stack — System design patterns you learn after production breaks.",
       "usefulness": 8,
-      "relevance": 9,
-      "reason": "Learn why config changes need canarying, through a fleet-wide outage pattern.",
-      "pick": 4
-    },
-    {
-      "title": "The Database Committed, but Kafka Never Received the Event.",
-      "url": "https://medium.com/@theturtlecode/the-database-committed-but-kafka-never-received-the-event-fdd86883453d",
-      "why_read": "System design · from medium.com",
-      "section": "System design",
-      "rank": 1,
-      "summary": "Beyond the Stack — System design patterns you learn after production breaks.",
-      "usefulness": 9,
-      "relevance": 9,
-      "reason": "Tackles the common dual-write failure where database commits succeed but Kafka events vanish.",
-      "pick": 2
-    },
-    {
-      "title": "What Is Software Architecture?",
-      "url": "https://vighneshsudhakar.medium.com/07-what-is-software-architecture-d243dc605696",
-      "why_read": "System design · from vighneshsudhakar.medium.com",
-      "section": "System design",
-      "rank": 2,
-      "summary": "It’s not just about drawing boxes and arrows. It’s about making the hard decisions that shape your product’s future.",
-      "usefulness": 4,
-      "relevance": 6,
-      "reason": "Introductory view of architecture as making hard, product-shaping decisions."
+      "relevance": 8,
+      "reason": "Learn why configuration changes need canary rollouts to avoid fleet-wide outages.",
+      "pick": 5
     },
     {
       "title": "The Different Database Shapes and Why They Exist",
@@ -247,10 +248,10 @@
       "rank": 0,
       "image": "https://substackcdn.com/image/fetch/$s_!llty!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5061:0!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f9932ff-43db-4d09-8f77-3f4e9ef30f51_2650x3068.png",
       "summary": "In this article, we’re going to look at how different types of databases handle this type of problem.",
-      "usefulness": 6,
-      "relevance": 7,
-      "reason": "Understand why different database types exist and which problems each handles.",
-      "pick": 10
+      "usefulness": 7,
+      "relevance": 8,
+      "reason": "Understand why different database types exist and which problems shape them.",
+      "pick": 8
     },
     {
       "title": "What if I told you Matrix can be 100% metadata private?",
@@ -260,32 +261,33 @@
       "rank": 0,
       "image": "https://matrix.org/blog/img/matrix-logo.png",
       "summary": "Matrix, the open protocol for secure decentralised communications",
-      "usefulness": 4,
-      "relevance": 4,
-      "reason": "Explores whether Matrix can achieve full metadata privacy; fairly niche protocol design."
+      "usefulness": 3,
+      "relevance": 3,
+      "reason": "A look at metadata privacy in the Matrix protocol; niche for most work."
+    },
+    {
+      "title": "The Profile Form Had Three Fields. The API Accepted a Fourth Called Role.",
+      "url": "https://medium.com/penetration-testing-hub/the-profile-form-had-three-fields-the-api-accepted-a-fourth-called-role-cc515bed1961",
+      "why_read": "Security · from medium.com",
+      "section": "Security",
+      "rank": 0,
+      "summary": "A mass assignment bug on a profile update, how to confirm it without touching anyone else’s account, and why the fix is an allow-list.",
+      "usefulness": 9,
+      "relevance": 9,
+      "reason": "Spot mass assignment bugs, test them safely and fix them with allow-lists.",
+      "pick": 2
     },
     {
       "title": "Building an AppSec Program for the AI Era — Part 1",
       "url": "https://medium.com/@byamitshah/building-an-appsec-program-for-the-ai-era-part-1-f2171de214e2",
       "why_read": "Security · from medium.com",
       "section": "Security",
-      "rank": 0,
+      "rank": 1,
       "summary": "Are our application security programs evolving as fast as the way we build software?",
       "usefulness": 6,
       "relevance": 7,
-      "reason": "Ideas for adapting application security programs to AI-era development; first in a series.",
+      "reason": "Ideas for adapting application security programmes to AI-era development.",
       "pick": 11
-    },
-    {
-      "title": "Trust the Key, Not the Callback: Android Biometric Auth Audited",
-      "url": "https://medium.com/@md.lost40/trust-the-key-not-the-callback-android-biometric-auth-audited-265555113f56",
-      "why_read": "Security · from medium.com",
-      "section": "Security",
-      "rank": 1,
-      "usefulness": 8,
-      "relevance": 6,
-      "reason": "Audit lesson on Android biometric auth: rely on keys, not callbacks.",
-      "pick": 8
     },
     {
       "title": "How Many Skills you can add to AI Agent Really without lost the accuracy?",
@@ -296,8 +298,8 @@
       "summary": "Your agent can start missing the right skills long before you notice a drop in its pass rate.",
       "usefulness": 8,
       "relevance": 8,
-      "reason": "Learn how adding skills can hurt agent skill selection before pass rates show it.",
-      "pick": 5
+      "reason": "Understand how adding many skills can hurt an agent's skill selection accuracy.",
+      "pick": 6
     },
     {
       "title": "Testing, evaluation, validation, and harnesses for AI agents",
@@ -308,8 +310,8 @@
       "summary": "What a passing test proves, what an evaluation measures, and who decides whether an agent can act.",
       "usefulness": 8,
       "relevance": 8,
-      "reason": "Clarifies testing versus evaluation versus validation for agents, and who authorises actions.",
-      "pick": 6
+      "reason": "Clarifies what tests and evaluations prove, and who decides whether agents act.",
+      "pick": 7
     },
     {
       "title": "Stop evaluating AI agents like chatbots.",
@@ -318,10 +320,9 @@
       "section": "Harness",
       "rank": 2,
       "summary": "What exactly is NVIDIA NeMo Gym?",
-      "usefulness": 6,
+      "usefulness": 5,
       "relevance": 6,
-      "reason": "Introduces NVIDIA NeMo Gym and evaluating agents differently from chatbots.",
-      "pick": 12
+      "reason": "Introduces NVIDIA NeMo Gym and why agent evaluation differs from chatbot evaluation."
     },
     {
       "title": "5 Things Good Developers Stop Doing as They Gain Experience",
@@ -330,9 +331,9 @@
       "section": "Dev experience",
       "rank": 0,
       "summary": "Junior developers often try to write more code.",
-      "usefulness": 3,
-      "relevance": 5,
-      "reason": "Listicle on habits experienced developers drop, such as writing more code."
+      "usefulness": 4,
+      "relevance": 6,
+      "reason": "General habits experienced developers drop; a light listicle."
     },
     {
       "title": "7 Signs Your Codebase Is Becoming a Nightmare to Maintain",
@@ -341,9 +342,10 @@
       "section": "Dev experience",
       "rank": 1,
       "summary": "The code works.",
-      "usefulness": 4,
-      "relevance": 6,
-      "reason": "Checklist of warning signs that working code is becoming hard to maintain."
+      "usefulness": 5,
+      "relevance": 7,
+      "reason": "A checklist of maintainability warning signs to compare against your codebase.",
+      "pick": 13
     }
   ]
 }
