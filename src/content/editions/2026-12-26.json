@@ -4,14 +4,14 @@
     {
       "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
       "url": "https://news.ycombinator.com/item?id=51050528",
-      "why_read": "Claude · 257 points on Hacker News",
+      "why_read": "Claude · 260 points on Hacker News",
       "section": "Claude",
-      "points": 257,
+      "points": 260,
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=51050528",
       "usefulness": 2,
       "relevance": 3,
-      "reason": "A question about opted-out data use; the title offers no answer or technique."
+      "reason": "A question about training use of opted-out data; little concrete to apply."
     },
     {
       "title": "\"Anthropic has officially started worshiping Claude\"",
@@ -23,7 +23,21 @@
       "comments": "https://news.ycombinator.com/item?id=51017772",
       "usefulness": 1,
       "relevance": 1,
-      "reason": "A provocative quoted claim with nothing concrete to apply."
+      "reason": "Opinion-style headline about Anthropic with nothing to apply."
+    },
+    {
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "why_read": "Claude · 31 points on Hacker News",
+      "section": "Claude",
+      "points": 31,
+      "rank": 2,
+      "comments": "https://news.ycombinator.com/item?id=51056347",
+      "summary": "Opus 5.6 (max) scores 65, up 10 points from Opus 5.5, and Opus 5.6 (xhigh) matches Claude Fable 5.2 (max) at ~10% of its Cost per Task and Sonnet 5.6 (max) scores 59, up 7 points from Sonnet 5.5",
+      "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8b221d9b841918cda4f74bb6df8fa6a1eae530c6-1254x1254.png?w=1200&auto=format",
+      "usefulness": 5,
+      "relevance": 6,
+      "reason": "Benchmark and cost-per-task comparisons to help choose Claude models and effort levels."
     },
     {
       "title": "Anthropic makes data retention mandatory on all Claude plans",
@@ -31,12 +45,12 @@
       "why_read": "Claude · 31 points on Hacker News",
       "section": "Claude",
       "points": 31,
-      "rank": 2,
+      "rank": 3,
       "comments": "https://news.ycombinator.com/item?id=51012824",
       "image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
       "usefulness": 5,
       "relevance": 6,
-      "reason": "A data retention policy change worth checking before using Claude on work code."
+      "reason": "Flags a data retention policy change worth checking before using Claude on work code."
     },
     {
       "title": "Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone",
@@ -44,26 +58,12 @@
       "why_read": "Claude · 28 points on Hacker News",
       "section": "Claude",
       "points": 28,
-      "rank": 3,
+      "rank": 4,
       "comments": "https://news.ycombinator.com/item?id=50980549",
       "usefulness": 6,
       "relevance": 6,
-      "reason": "Learn about the Bun 1.5 compiler and its claimed memory savings for Claude Code.",
-      "pick": 8
-    },
-    {
-      "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
-      "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
-      "why_read": "Claude · 24 points on Hacker News",
-      "section": "Claude",
-      "points": 24,
-      "rank": 4,
-      "comments": "https://news.ycombinator.com/item?id=51050900",
-      "summary": "A test of Claude Opus 5.6: a sunset from a C64 demo, remade in C++ and three.js, then in assembly for the Commodore 64, the 286 PC and the Atari STE.",
-      "image": "https://www.szymkowiak.fr/og.png",
-      "usefulness": 3,
-      "relevance": 3,
-      "reason": "A fun demonstration of Opus 5.6 writing graphics code across retro platforms."
+      "reason": "Learn about a compiler release credited with cutting Claude Code memory use by 40%.",
+      "pick": 7
     },
     {
       "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
@@ -75,9 +75,9 @@
       "comments": "https://news.ycombinator.com/item?id=51022204",
       "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
       "image": "https://media.wired.com/photos/6b25c9d3442f1ff617e83b35/191:100/w_1280,c_limit/Science_A%20Former%20Student%20Tricked%20Me%20for%20a%20New%20York%20Times%20Story.%20But%20He%20Missed%20the%20Point_v2.jpg",
-      "usefulness": 2,
+      "usefulness": 1,
       "relevance": 2,
-      "reason": "Opinion on AI in higher education, with little for daily engineering work."
+      "reason": "Debate on AI in higher education; nothing for daily engineering work."
     },
     {
       "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
@@ -89,7 +89,7 @@
       "comments": "https://news.ycombinator.com/item?id=51039208",
       "usefulness": 3,
       "relevance": 4,
-      "reason": "A discussion question on local hardware versus AI subscriptions for cost-minded developers."
+      "reason": "Discussion on local hardware versus AI subscriptions, possibly useful for cost decisions."
     },
     {
       "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
@@ -99,9 +99,9 @@
       "points": 109,
       "rank": 2,
       "comments": "https://news.ycombinator.com/item?id=50998800",
-      "usefulness": 3,
+      "usefulness": 2,
       "relevance": 3,
-      "reason": "An IACR position on AI and open cryptographic research, mainly of research interest."
+      "reason": "Cryptography body's stance on AI and open research; limited daily application."
     },
     {
       "title": "Anthropic's \"shadow company\" of AI agents",
@@ -113,10 +113,9 @@
       "comments": "https://news.ycombinator.com/item?id=51028795",
       "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent t...",
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_agents-1200x678.png",
-      "usefulness": 5,
-      "relevance": 7,
-      "reason": "A look at how Anthropic reportedly runs fleets of agents to do engineering work.",
-      "pick": 9
+      "usefulness": 4,
+      "relevance": 6,
+      "reason": "A glimpse of how Anthropic reportedly runs coding work through large agent fleets."
     },
     {
       "title": "Japan favoured by AI models when tested on open-ended cultural questions",
@@ -128,36 +127,36 @@
       "comments": "https://news.ycombinator.com/item?id=50993159",
       "usefulness": 2,
       "relevance": 2,
-      "reason": "A finding about cultural bias in AI models, with limited engineering application."
+      "reason": "Findings on cultural bias in AI answers; little engineering application."
     },
     {
       "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
       "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "why_read": "Security · 45 points on Hacker News",
+      "why_read": "Security · 53 points on Hacker News",
       "section": "Security",
-      "points": 45,
+      "points": 53,
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=51051727",
       "summary": "How Google built a governed data center supply chain AI platform using ADK, Gemini, Spanner, BigQuery, and Remote MCP for operators and IDE builders.",
       "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/meta_hydrogen_1200x630.2e16d0ba.fill-1200x600.jpg",
       "usefulness": 6,
       "relevance": 6,
-      "reason": "A real architecture example using ADK, MCP, Spanner and BigQuery with governance.",
-      "pick": 10
+      "reason": "A real architecture for a governed AI platform using agents, MCP and Google data services.",
+      "pick": 8
     },
     {
       "title": "Show HN: Open-source Pixel Art games harness",
       "url": "https://pixelart.studio/",
-      "why_read": "Harness · 75 points on Hacker News",
+      "why_read": "Harness · 77 points on Hacker News",
       "section": "Harness",
-      "points": 75,
+      "points": 77,
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=51048456",
       "summary": "Connect your coding agent and create consistent and beautiful pixel art games. Over MCP it gets a reference book to look things up in; how it builds is up to it.",
       "image": "https://pixelart.studio/media/og.png?v=1051a42daf4a",
       "usefulness": 4,
-      "relevance": 3,
-      "reason": "An MCP-based reference harness showing how to guide coding agents, focused on pixel games."
+      "relevance": 4,
+      "reason": "Example of an MCP harness giving coding agents reference material for pixel art games."
     },
     {
       "title": "Mistral Vibe harness update significantly boosts Mistral 5 benchmark scores",
@@ -167,58 +166,58 @@
       "points": 36,
       "rank": 1,
       "comments": "https://news.ycombinator.com/item?id=51050546",
-      "usefulness": 4,
-      "relevance": 5,
-      "reason": "Shows harness changes can lift benchmark scores; the title gives no technique."
+      "usefulness": 5,
+      "relevance": 6,
+      "reason": "Shows how harness changes can significantly shift model benchmark scores."
     },
     {
       "title": "Bash is the only tool a coding agent needs",
       "url": "https://ytimesy.com/blog/bash-only",
-      "why_read": "Harness · 41 points on Hacker News",
+      "why_read": "Harness · 71 points on Hacker News",
       "section": "Harness",
-      "points": 41,
+      "points": 71,
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=51055600",
       "summary": "I took read, write and edit away from GPT and Claude. All 240 runs passed, on up to 38% fewer input tokens. Opus 5.6 had already stopped using the edit tool.",
       "image": "https://ytimesy.com/blog/bash-only/banner.jpg",
       "usefulness": 8,
       "relevance": 9,
-      "reason": "Tested evidence on trimming coding agent tools to cut input tokens, applicable to harness design.",
-      "pick": 1
+      "reason": "Measured experiment on agent tool design and token savings you can test in your harness.",
+      "pick": 2
+    },
+    {
+      "title": "Claude Skill Vault Review: 25 AI Skills for Digital Products & Online Business",
+      "url": "https://medium.com/@iqratechaddress/claude-skill-vault-review-25-ai-skills-for-digital-products-online-business-f7b226099163",
+      "why_read": "Claude · from medium.com",
+      "section": "Claude",
+      "rank": 0,
+      "summary": "Discover Claude Skill Vault, a collection of 25 AI skills for creating ebooks, planners, Pinterest content, faceless videos, freelance…",
+      "usefulness": 1,
+      "relevance": 1,
+      "reason": "Promotes AI skills for online business content, not engineering."
+    },
+    {
+      "title": "15 Skills and Plugins You Must Know for Claude Video Editing",
+      "url": "https://medium.com/@slc168/15-skills-and-plugins-you-must-know-for-claude-video-editing-a1241ace40b1",
+      "why_read": "Claude · from medium.com",
+      "section": "Claude",
+      "rank": 1,
+      "summary": "Claude can’t natively scrub a timeline — until you wire it up. Here are the 15 skills, plugins, and MCP servers turning Claude and Claude…",
+      "usefulness": 2,
+      "relevance": 2,
+      "reason": "Listicle of video editing plugins and MCP servers; marginal for software work."
     },
     {
       "title": "Building AI agents and Learn Basics: AGENTS.md",
       "url": "https://medium.com/@pardeep.kumar558/building-ai-agents-and-learn-basics-agents-md-ec7f3a19538e",
       "why_read": "Claude · from medium.com",
       "section": "Claude",
-      "rank": 0,
-      "summary": "One small file that teaches your AI coding tool how your project works",
-      "usefulness": 7,
-      "relevance": 8,
-      "reason": "How to write an AGENTS.md so coding tools understand your project.",
-      "pick": 4
-    },
-    {
-      "title": "Claude vient de changer : 4 nouveautés bêta à activer",
-      "url": "https://medium.com/@ah7501704/claude-vient-de-changer-4-nouveaut%C3%A9s-b%C3%AAta-%C3%A0-activer-b7f0321d2691",
-      "why_read": "Claude · from medium.com",
-      "section": "Claude",
-      "rank": 1,
-      "summary": "Dicter, protéger, voir, relier : quatre réflexes à vérifier dans tes réglages.Claude vient de changer. 🧠",
-      "usefulness": 3,
-      "relevance": 3,
-      "reason": "A French rundown of four new Claude beta settings to check."
-    },
-    {
-      "title": "$1,685 from ONE Digital Product made with Claude. Here’s Exactly How I Sold It",
-      "url": "https://medium.com/@AnnaSabino/1-685-from-one-digital-product-made-with-claude-heres-exactly-how-i-sold-it-312209f8b962",
-      "why_read": "Claude · from medium.com",
-      "section": "Claude",
       "rank": 2,
-      "summary": "One product. One Skool group. Here are the 5 things I did to sell it. Copy me so you can sell your digital product too.",
-      "usefulness": 1,
-      "relevance": 1,
-      "reason": "A make-money-with-AI sales post, which you asked to see less of."
+      "summary": "One small file that teaches your AI coding tool how your project works",
+      "usefulness": 6,
+      "relevance": 8,
+      "reason": "Introductory guide to AGENTS.md for teaching coding tools your project's conventions.",
+      "pick": 4
     },
     {
       "title": "Pelican brass band Christmas carols",
@@ -230,7 +229,7 @@
       "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss …",
       "usefulness": 2,
       "relevance": 2,
-      "reason": "A festive Claude-generated animation; enjoyable, with little to apply."
+      "reason": "A festive Claude-generated animation; fun, with little to apply."
     },
     {
       "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
@@ -241,8 +240,8 @@
       "image": "https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg",
       "summary": "My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code. The plugin built …",
       "usefulness": 8,
-      "relevance": 8,
-      "reason": "A concrete plugin release workflow using cookiecutter, GitHub Actions and Claude Code.",
+      "relevance": 7,
+      "reason": "A concrete plugin build and release workflow with templates, GitHub Actions and Claude Code.",
       "pick": 3
     },
     {
@@ -254,7 +253,7 @@
       "summary": "How a candidate prepared for senior-level algorithmic problem-solving, distributed data processing, and production AI data engineering.",
       "usefulness": 4,
       "relevance": 4,
-      "reason": "Interview preparation covering Python coding and large data pipelines."
+      "reason": "Interview preparation covering Python and large data pipelines."
     },
     {
       "title": "AI Engineer vs. AI Architect: Who Owns the Outcome?",
@@ -263,9 +262,9 @@
       "section": "System design",
       "rank": 1,
       "summary": "A ₹799 payment, two refund requests and a decision that cannot be left to the model.",
-      "usefulness": 4,
+      "usefulness": 5,
       "relevance": 5,
-      "reason": "A refund scenario exploring which decisions should not be left to the model."
+      "reason": "Uses a refund scenario to examine which decisions should not be left to models."
     },
     {
       "title": "Figma to Code Is a Communication Problem",
@@ -276,31 +275,31 @@
       "summary": "How our AI product design team at POP narrowed the gap between what we designed and what engineers received.",
       "usefulness": 5,
       "relevance": 5,
-      "reason": "How one team narrowed the handoff gap between design and engineering."
+      "reason": "How one team narrowed the design-to-engineering handoff gap."
+    },
+    {
+      "title": "The Table Had a Sort Button. The Column Name Went Straight Into the SQL.",
+      "url": "https://medium.com/penetration-testing-hub/the-table-had-a-sort-button-the-column-name-went-straight-into-the-sql-02273ff0f645",
+      "why_read": "Security · from medium.com",
+      "section": "Security",
+      "rank": 0,
+      "summary": "An ORDER BY injection on an invoice list: why parameterised queries miss it, how to confirm it without pulling data, and the small map…",
+      "usefulness": 9,
+      "relevance": 9,
+      "reason": "Learn why parameterised queries miss ORDER BY injection and how to confirm and prevent it.",
+      "pick": 1
     },
     {
       "title": "Zero Clicks, Zero Permissions: Silent WebView Exploitation & Arbitrary File Write in React Native…",
       "url": "https://medium.com/@daoud_youssef/zero-clicks-zero-permissions-silent-webview-exploitation-arbitrary-file-write-in-react-native-6d8fb650dce4",
       "why_read": "Security · from medium.com",
       "section": "Security",
-      "rank": 0,
-      "summary": "This is Daoud Youssef a security researcher and application security team leader at Secsquad and part-time bug bounty hunter and this…",
-      "usefulness": 8,
-      "relevance": 7,
-      "reason": "A React Native WebView vulnerability allowing arbitrary file writes, useful for mobile security reviews.",
-      "pick": 5
-    },
-    {
-      "title": "The Login Redirect Sent People Back to Whatever next Said. Including Another Site.",
-      "url": "https://medium.com/penetration-testing-hub/the-login-redirect-sent-people-back-to-whatever-next-said-including-another-site-d7a71ff4fe8e",
-      "why_read": "Security · from medium.com",
-      "section": "Security",
       "rank": 1,
-      "summary": "A next parameter is a nice touch after login, until the handler redirects to whatever it holds. Here's the bug in a fictional Express…",
-      "usefulness": 8,
-      "relevance": 9,
-      "reason": "Spot and fix open redirects in login flows, shown with an Express example.",
-      "pick": 2
+      "summary": "This is Daoud Youssef a security researcher and application security team leader at Secsquad and part-time bug bounty hunter and this…",
+      "usefulness": 7,
+      "relevance": 7,
+      "reason": "Zero-click React Native WebView exploitation and file write; valuable for mobile app security.",
+      "pick": 5
     },
     {
       "title": "Harness, Graph, Loop: The Control Stack of Local AI Agents",
@@ -309,10 +308,10 @@
       "section": "Harness",
       "rank": 0,
       "summary": "Your local agent runs a loop, calls tools, and asks permission before it writes. Accepted: for one task on one machine, that is a genuine…",
-      "usefulness": 6,
+      "usefulness": 5,
       "relevance": 7,
-      "reason": "A framing of loops, graphs and harnesses for controlling local agents.",
-      "pick": 6
+      "reason": "Frames the control layers of local agents: loops, tool calls and write permissions.",
+      "pick": 9
     },
     {
       "title": "The Model Is Only Half the Story: Inside Modern AI Agent Harnesses",
@@ -322,8 +321,9 @@
       "rank": 1,
       "summary": "Understanding the architecture that turns a language model into an intelligent, reliable, and autonomous system.",
       "usefulness": 5,
-      "relevance": 6,
-      "reason": "An overview of the architecture inside modern agent harnesses."
+      "relevance": 7,
+      "reason": "Overview of the architecture inside modern AI agent harnesses.",
+      "pick": 10
     },
     {
       "title": "Beyond Prompt Engineering: AI Harness Engineering Is the Next Frontier of Agentic AI",
@@ -332,9 +332,9 @@
       "section": "Harness",
       "rank": 2,
       "summary": "Why building smarter AI agents is no longer just about better models, but about engineering the systems that enable them to think, act…",
-      "usefulness": 3,
-      "relevance": 5,
-      "reason": "A high-level case for harness engineering, apparently more framing than technique."
+      "usefulness": 4,
+      "relevance": 6,
+      "reason": "Conceptual case for harness engineering; likely light on practical detail."
     },
     {
       "title": "When the Error Isn’t the Cause: Root Cause Analysis with DevopsCan",
@@ -345,8 +345,8 @@
       "summary": "How DevopsCan traces a failed build back to its first failure, and how often it got the cause right.",
       "usefulness": 6,
       "relevance": 7,
-      "reason": "How a tool traces build failures to root cause, with reported accuracy.",
-      "pick": 7
+      "reason": "How a tool traces build failures to the first cause, with accuracy results.",
+      "pick": 6
     }
   ]
 }
