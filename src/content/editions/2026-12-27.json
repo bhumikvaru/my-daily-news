@@ -12,8 +12,8 @@
       "summary": "A test of Claude Opus 5.6: a sunset from a C64 demo, remade in C++ and three.js, then in assembly for the Commodore 64, the 286 PC and the Atari STE.",
       "image": "https://www.szymkowiak.fr/og.png",
       "usefulness": 3,
-      "relevance": 2,
-      "reason": "See how Claude Opus 5.6 handles porting a graphics demo across three.js and retro hardware assembly."
+      "relevance": 3,
+      "reason": "See how Claude Opus 5.6 handled graphics code across three.js and retro assembly targets."
     },
     {
       "title": "Anthropic announced Claude 5.6 kills guaranteed JSON outputs",
@@ -25,36 +25,50 @@
       "comments": "https://news.ycombinator.com/item?id=51019243",
       "summary": "Claude 5.6 no longer guarantees structured JSON outputs. Moving past Claude 5.5 means paying for failed replies and hidden text, hitting new rate limits, and dealing with choppier streams in exchange for higher tool limits.",
       "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
-      "usefulness": 7,
+      "usefulness": 8,
       "relevance": 8,
-      "reason": "Learn claimed Claude 5.6 migration risks: unguaranteed JSON, new rate limits, choppier streams. Verify against official documentation.",
-      "pick": 5
+      "reason": "Learn claimed structured-output, rate-limit and streaming changes to check before upgrading your Claude integration.",
+      "pick": 4
     },
     {
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "why_read": "AI · 755 points on Hacker News",
+      "why_read": "AI · 806 points on Hacker News",
       "section": "AI",
-      "points": 755,
+      "points": 806,
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=51062875",
       "summary": "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.",
       "image": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
-      "usefulness": 4,
+      "usefulness": 5,
       "relevance": 5,
-      "reason": "Gauge how soon frontier capability reaches laptop-sized open models, useful for planning local AI use."
+      "reason": "An estimate of how far open models lag frontier ones, useful for planning model choices."
     },
     {
       "title": "Ask HN: How are you hoping to build a business in the AI era?",
       "url": "https://news.ycombinator.com/item?id=51063812",
-      "why_read": "AI · 162 points on Hacker News",
+      "why_read": "AI · 163 points on Hacker News",
       "section": "AI",
-      "points": 162,
+      "points": 163,
       "rank": 1,
       "comments": "https://news.ycombinator.com/item?id=51063812",
       "usefulness": 2,
       "relevance": 2,
-      "reason": "Discussion prompt about AI business ideas, with no summary showing anything concrete to apply."
+      "reason": "Community discussion of AI business hopes, with little concrete to apply."
+    },
+    {
+      "title": "US bill would require identity checks to download certain AI models",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "why_read": "AI · 96 points on Hacker News",
+      "section": "AI",
+      "points": 96,
+      "rank": 2,
+      "comments": "https://news.ycombinator.com/item?id=51068225",
+      "summary": "The proposed TRACE Act would require AI distribution platforms to collect and retain identity information from users accessing certain AI models.",
+      "image": "https://d1sr9z1pdl3mb7.cloudfront.net/wp-content/uploads/2026/12/17151933/github-sign-in-idv.jpg",
+      "usefulness": 3,
+      "relevance": 4,
+      "reason": "Know a proposed law that could require identity checks to download some AI models."
     },
     {
       "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
@@ -62,13 +76,13 @@
       "why_read": "AI · 89 points on Hacker News",
       "section": "AI",
       "points": 89,
-      "rank": 2,
+      "rank": 3,
       "comments": "https://news.ycombinator.com/item?id=51008187",
       "summary": "Software that promised to streamline has delivered confusion, pressure and privacy concerns",
       "image": "https://i.guim.co.uk/img/media/807f20449a9b5c6201188506713d74cfb9f10c69/0_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c61b17ac21163c8c98c98508af3d703d",
       "usefulness": 2,
-      "relevance": 3,
-      "reason": "Cautionary view of hospital AI causing confusion, pressure and privacy concerns for nurses."
+      "relevance": 2,
+      "reason": "Nurses' complaints about hospital AI offer mild lessons on rollout pitfalls and privacy."
     },
     {
       "title": "Ask HN: AI Labs, are there adults in the room?",
@@ -76,59 +90,45 @@
       "why_read": "AI · 87 points on Hacker News",
       "section": "AI",
       "points": 87,
-      "rank": 3,
+      "rank": 4,
       "comments": "https://news.ycombinator.com/item?id=51017485",
       "usefulness": 1,
       "relevance": 2,
-      "reason": "Open question about AI lab maturity; the title suggests opinion with little to apply."
+      "reason": "A provocative question with no summary and nothing evident to apply."
     },
     {
-      "title": "Please Stop Talking to Me with AI",
-      "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
-      "why_read": "AI · 79 points on Hacker News",
-      "section": "AI",
-      "points": 79,
-      "rank": 4,
-      "comments": "https://news.ycombinator.com/item?id=51006986",
-      "summary": "Even my Signal account, an island away from AI, is now inundated with people using AI to talk to me.",
-      "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/curated-lifestyle-BSRUE4NDsgY-unsplash.jpg",
+      "title": "From Spotting Missing Helmets to Hiring a Room Full of AI Experts: My Decade in AI",
+      "url": "https://medium.com/@tiby.kuruvila/from-spotting-missing-helmets-to-hiring-a-room-full-of-ai-experts-my-decade-in-ai-b5dce41d3df2",
+      "why_read": "Claude · from medium.com",
+      "section": "Claude",
+      "rank": 0,
+      "summary": "Story 23 of 25: The pre-ChatGPT era, the November 2022 paradigm shift, and why deep learning is just parenting at machine scale.",
       "usefulness": 2,
-      "relevance": 3,
-      "reason": "A personal complaint about AI-written messages, offering perspective on communication etiquette."
+      "relevance": 2,
+      "reason": "A personal career retrospective on AI, with few practical takeaways indicated."
     },
     {
       "title": "Claude Context Management & AI Agent Reliability: 5 Architecture Patterns That Actually Matter",
       "url": "https://medium.com/@idea.luminate/claude-context-management-ai-agent-reliability-5-architecture-patterns-that-actually-matter-e5a162752bdf",
       "why_read": "Claude · from medium.com",
       "section": "Claude",
-      "rank": 0,
+      "rank": 1,
       "summary": "Imagine hiring a brilliant assistant who can read thousands of pages, analyze complex problems, and make decisions in seconds.",
-      "usefulness": 7,
-      "relevance": 8,
-      "reason": "Five architecture patterns for context management and agent reliability, relevant to building agent harnesses.",
-      "pick": 6
+      "usefulness": 6,
+      "relevance": 7,
+      "reason": "Five architecture patterns for context management and agent reliability you could apply to agent work.",
+      "pick": 7
     },
     {
       "title": "How to Turn a “Boring” Freebie into a Digital Product with Claude in 2027",
       "url": "https://medium.com/@AnnaSabino/how-to-turn-a-boring-freebie-into-a-digital-product-with-claude-in-2027-8268007b7e3c",
       "why_read": "Claude · from medium.com",
       "section": "Claude",
-      "rank": 1,
-      "summary": "A plain Google Sheet got me 1,300+ subscribers and 100+ members in 72 hours. Then I gave it a makeover with Claude, and here are the 5…",
-      "usefulness": 2,
-      "relevance": 1,
-      "reason": "Tips on turning freebies into digital products; marketing advice rather than engineering."
-    },
-    {
-      "title": "15 Claude Prompts for Small Business Owners (Copy and Paste)",
-      "url": "https://medium.com/@aitoolinsiderusa/15-claude-prompts-for-small-business-owners-copy-and-paste-061c0fbc6319",
-      "why_read": "Claude · from medium.com",
-      "section": "Claude",
       "rank": 2,
-      "summary": "Running a small business means wearing every hat at once. You answer customer emails in the morning, write social posts at lunch, chase…",
+      "summary": "A plain Google Sheet got me 1,300+ subscribers and 100+ members in 72 hours. Then I gave it a makeover with Claude, and here are the 5…",
       "usefulness": 1,
       "relevance": 1,
-      "reason": "Copy-paste prompts for small business chores, not aimed at software engineers."
+      "reason": "Digital product marketing with Claude, not engineering work."
     },
     {
       "title": "Quoting Sholto Douglas, Anthropic",
@@ -137,9 +137,9 @@
       "section": "AI",
       "rank": 0,
       "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back …",
-      "usefulness": 3,
-      "relevance": 4,
-      "reason": "A quoted Anthropic view that 5.6 is highly capable but overly cautious about rules."
+      "usefulness": 2,
+      "relevance": 3,
+      "reason": "A quoted opinion that Claude 5.6 is smart but overly cautious."
     },
     {
       "title": "datasette-sparklines 0.1",
@@ -150,18 +150,29 @@
       "summary": "Turn JSON arrays of numbers into little charts",
       "usefulness": 4,
       "relevance": 4,
-      "reason": "A small Datasette plugin that turns JSON number arrays into little charts."
+      "reason": "A small Datasette tool that turns JSON number arrays into sparkline charts."
+    },
+    {
+      "title": "The Customer Asked for AI. But Did They Really Need It?",
+      "url": "https://medium.com/@prachi.jun30/the-customer-asked-for-ai-but-did-they-really-need-it-a939856d8849",
+      "why_read": "System design · from medium.com",
+      "section": "System design",
+      "rank": 0,
+      "summary": "Why customer discovery is one of the most underrated skills in AI engineering.",
+      "usefulness": 5,
+      "relevance": 6,
+      "reason": "Why customer discovery matters before building AI features."
     },
     {
       "title": "System Design Bugs Masterclass Part 9: No Backpressure",
       "url": "https://medium.com/@zaydislam25/system-design-bugs-masterclass-part-9-no-backpressure-f1bb3e84fe98",
       "why_read": "System design · from medium.com",
       "section": "System design",
-      "rank": 0,
+      "rank": 1,
       "summary": "This is the finale. Eight parts taught us to fear the retry, the duplicate, the hot key, the split brain, the herd, the cascade, and the…",
       "usefulness": 8,
       "relevance": 9,
-      "reason": "Understand missing backpressure, a system design failure, as the finale of a bug series.",
+      "reason": "Understand missing backpressure, a common distributed-system failure, to design more resilient services.",
       "pick": 2
     },
     {
@@ -169,23 +180,23 @@
       "url": "https://medium.com/@abiby/7-ways-software-systems-can-break-when-their-owner-leaves-e67f4479202d",
       "why_read": "System design · from medium.com",
       "section": "System design",
-      "rank": 1,
+      "rank": 2,
       "summary": "The developer left the company on Friday. The application continued working until Monday morning, when the infrastructure began revealing…",
       "usefulness": 7,
-      "relevance": 8,
-      "reason": "Spot ownership gaps that break systems after a developer leaves, and check your own.",
-      "pick": 7
+      "relevance": 7,
+      "reason": "Spot ownership-handover failure modes in your systems before a colleague leaves.",
+      "pick": 6
     },
     {
-      "title": "System Design Bugs Masterclass Part 8: Clock Skew",
-      "url": "https://medium.com/@zaydislam25/system-design-bugs-masterclass-part-8-clock-skew-c85bafd8f8b5",
-      "why_read": "System design · from medium.com",
-      "section": "System design",
-      "rank": 2,
-      "summary": "Two servers can both be healthy, both be honest, and still disagree about what happened first. That is clock skew: the quiet gap between…",
+      "title": "The Password Field Expected a String. The Login Accepted an Object.",
+      "url": "https://medium.com/penetration-testing-hub/the-password-field-expected-a-string-the-login-accepted-an-object-ea37736560a8",
+      "why_read": "Security · from medium.com",
+      "section": "Security",
+      "rank": 0,
+      "summary": "401. As it should be.",
       "usefulness": 8,
-      "relevance": 8,
-      "reason": "Learn why healthy servers disagree on event order, a key distributed systems pitfall.",
+      "relevance": 9,
+      "reason": "Learn how login handlers accepting objects instead of strings create vulnerabilities, and check yours.",
       "pick": 3
     },
     {
@@ -193,24 +204,12 @@
       "url": "https://medium.com/penetration-testing-hub/the-settings-endpoint-merged-every-key-in-the-request-one-of-them-changed-who-was-an-admin-2a9c44a5ab3f",
       "why_read": "Security · from medium.com",
       "section": "Security",
-      "rank": 0,
+      "rank": 1,
       "summary": "A recursive merge is a tidy way to save partial settings, until the body carries a key called __proto__. Here's the bug in a fictional…",
       "usefulness": 9,
       "relevance": 9,
-      "reason": "See how recursive merges enable prototype pollution and admin escalation, so you can prevent it.",
+      "reason": "See how recursive merges enable prototype pollution and admin escalation, then audit your endpoints.",
       "pick": 1
-    },
-    {
-      "title": "Why Your Application Shouldn’t Store User Passwords",
-      "url": "https://ashfaq-riyaldeen.medium.com/why-your-application-shouldnt-store-user-passwords-dfc309d627d3",
-      "why_read": "Security · from ashfaq-riyaldeen.medium.com",
-      "section": "Security",
-      "rank": 1,
-      "summary": "Separating Authentication from Business Logic with WSO2 Identity Server, OpenID Connect, and React",
-      "usefulness": 6,
-      "relevance": 7,
-      "reason": "Learn to separate authentication from business logic using OpenID Connect, WSO2 and React.",
-      "pick": 8
     },
     {
       "title": "Your AI Model Just Talks. The Harness Makes It Fill In a Form.",
@@ -221,8 +220,8 @@
       "summary": "A practical guide to structured output in LangChain: schemas, retries, and what to do when a valid answer is still wrong.",
       "usefulness": 8,
       "relevance": 8,
-      "reason": "Practical LangChain structured output: schemas, retries, and handling valid but wrong answers.",
-      "pick": 4
+      "reason": "Practical structured output in LangChain: schemas, retries and handling valid but wrong answers.",
+      "pick": 5
     }
   ]
 }
