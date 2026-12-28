@@ -2,84 +2,96 @@
   "date": "2026-12-28",
   "stories": [
     {
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "why_read": "Claude · 92 points on Hacker News",
+      "section": "Claude",
+      "points": 92,
+      "rank": 0,
+      "comments": "https://news.ycombinator.com/item?id=51079241",
+      "usefulness": 1,
+      "relevance": 2,
+      "reason": "A controversial claim about Claude and lethal authority, with no engineering practice to apply."
+    },
+    {
       "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
       "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-      "why_read": "Claude · 73 points on Hacker News",
+      "why_read": "Claude · 91 points on Hacker News",
       "section": "Claude",
-      "points": 73,
-      "rank": 0,
+      "points": 91,
+      "rank": 1,
       "comments": "https://news.ycombinator.com/item?id=51080089",
       "summary": "One engineer at the major AI company is willing to toss out Asimov's most load-bearing law of robotics",
       "image": "https://kotaku.com/app/uploads/2026/07/terminator-2d-no-fate-1200x675.jpg",
       "usefulness": 1,
       "relevance": 2,
-      "reason": "A provocative AI ethics controversy; awareness of the debate, but nothing to apply at work."
-    },
-    {
-      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-      "why_read": "Claude · 71 points on Hacker News",
-      "section": "Claude",
-      "points": 71,
-      "rank": 1,
-      "comments": "https://news.ycombinator.com/item?id=51079241",
-      "usefulness": 1,
-      "relevance": 2,
-      "reason": "Same lethal-authority controversy, headline only; opinion with no engineering takeaway."
+      "reason": "Outrage-style coverage of an engineer's view on AI killing; nothing to apply at work."
     },
     {
       "title": "Anthropic engineer argues Claude should have conditional lethal authority",
       "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-      "why_read": "Claude · 23 points on Hacker News",
+      "why_read": "Claude · 77 points on Hacker News",
       "section": "Claude",
-      "points": 23,
+      "points": 77,
       "rank": 2,
       "comments": "https://news.ycombinator.com/item?id=51079731",
       "summary": "\"The elite who are in control do not need to be human...\"",
       "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/THREAT%20LEVEL%20DETECTED.jpeg",
       "usefulness": 1,
+      "relevance": 2,
+      "reason": "An AI ethics argument about conditional lethal authority, with little bearing on daily engineering."
+    },
+    {
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "url": "https://news.ycombinator.com/item?id=51080871",
+      "why_read": "Claude · 71 points on Hacker News",
+      "section": "Claude",
+      "points": 71,
+      "rank": 3,
+      "comments": "https://news.ycombinator.com/item?id=51080871",
+      "usefulness": 1,
       "relevance": 1,
-      "reason": "Another take on the lethal-authority argument; debate rather than practical engineering knowledge."
+      "reason": "An allegation about hidden Hacker News submissions; no technical lesson is indicated."
     },
     {
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
       "url": "https://www.nippon.com/en/articles/-/58275",
-      "why_read": "AI · 518 points on Hacker News",
+      "why_read": "AI · 525 points on Hacker News",
       "section": "AI",
-      "points": 518,
+      "points": 525,
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=51072023",
       "summary": "Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI.",
       "image": "https://nippon.ismcdn.jp/mwimgs/7/5/1200wm/img_75aa6ddbf4f1a92c8bc0b2d4735d5a3466906.jpg",
       "usefulness": 1,
-      "relevance": 2,
-      "reason": "A cultural snapshot of AI job anxiety in Japan, with nothing technical to use."
+      "relevance": 3,
+      "reason": "A cultural note on Japan's word for losing jobs to AI."
     },
     {
       "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "why_read": "AI · 355 points on Hacker News",
+      "why_read": "AI · 362 points on Hacker News",
       "section": "AI",
-      "points": 355,
+      "points": 362,
       "rank": 1,
       "comments": "https://news.ycombinator.com/item?id=51073598",
       "summary": "Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.",
       "image": "https://epoch.ai/assets/images/data-insights/nvidia-euv-capacity-share/t-nvidia-euv-capacity-share.png",
       "usefulness": 2,
       "relevance": 3,
-      "reason": "Data on Nvidia's growing share of EUV capacity; useful industry context, little day-to-day application."
+      "reason": "Estimated figures on Nvidia's share of EUV capacity; useful context on chip supply."
     },
     {
       "title": "AI debt insurance cost surges to record level",
       "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "why_read": "AI · 176 points on Hacker News",
+      "why_read": "AI · 190 points on Hacker News",
       "section": "AI",
-      "points": 176,
+      "points": 190,
       "rank": 2,
       "comments": "https://news.ycombinator.com/item?id=51077249",
       "usefulness": 1,
       "relevance": 2,
-      "reason": "A market signal about AI debt risk; financial news with no engineering application."
+      "reason": "A market signal about AI debt risk, with little to apply in engineering."
     },
     {
       "title": "Intel GPU D270: Software Ready for Evolving AI Models",
@@ -89,9 +101,9 @@
       "points": 143,
       "rank": 3,
       "comments": "https://news.ycombinator.com/item?id=51070459",
-      "usefulness": 3,
+      "usefulness": 2,
       "relevance": 3,
-      "reason": "Possibly shows Intel GPU software support for AI models; title gives little technical detail."
+      "reason": "News on Intel GPU software support for AI models; technical detail is unclear."
     },
     {
       "title": "Things AI won't do in 2027",
@@ -103,7 +115,7 @@
       "comments": "https://news.ycombinator.com/item?id=51077159",
       "usefulness": 2,
       "relevance": 3,
-      "reason": "Predictions about AI's limits in 2027; likely perspective rather than techniques to apply."
+      "reason": "Predictions about AI limits in 2027, likely more opinion than practice."
     },
     {
       "title": "The One Line I Add to the End of Every AI Request",
@@ -114,7 +126,7 @@
       "summary": "It got me nine questions on a plumbing quote and ten on a move across the world. It still didn’t stop every guess, and that part matters…",
       "usefulness": 5,
       "relevance": 5,
-      "reason": "A simple prompt line that draws clarifying questions and reduces guessing, though examples are non-engineering."
+      "reason": "A simple prompting line that gets the model to ask questions before guessing."
     },
     {
       "title": "In 60 Minuten zum produktisierten B2B-KI-Angebot im DACH-Mittelstand — ohne Stundensatz-Falle",
@@ -125,7 +137,7 @@
       "summary": "Von Miguel Rego · Rankswer KI-Business-Universum (Edition 2027)",
       "usefulness": 1,
       "relevance": 1,
-      "reason": "German pitch on productising B2B AI offers; business monetisation, not engineering."
+      "reason": "A German guide to selling AI services to mid-sized firms, not engineering."
     },
     {
       "title": "9 Claude Prompts to Start a Digital Product Business From Scratch in 2027",
@@ -136,7 +148,7 @@
       "summary": "Nine prompts to copy, in the order you’d use them, from “who would I sell to?” to the first 30-day review. With what to feed each one and…",
       "usefulness": 1,
       "relevance": 1,
-      "reason": "Prompt listicle for starting a digital product business; matches what you want less of."
+      "reason": "A prompt listicle for starting a digital product business."
     },
     {
       "title": "Publishing Git repos with a static site generator",
@@ -147,8 +159,8 @@
       "summary": "Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \"dumb protocol\", which supports serving a …",
       "usefulness": 7,
       "relevance": 7,
-      "reason": "Learn how to self-host public Git repositories on static hosting using Git's dumb protocol.",
-      "pick": 4
+      "reason": "How to self-host public Git repositories as static files using Git's dumb protocol.",
+      "pick": 6
     },
     {
       "title": "Endings and Beginnings",
@@ -159,8 +171,8 @@
       "summary": "Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern …",
       "usefulness": 7,
       "relevance": 9,
-      "reason": "Armin Ronacher's review of where agentic engineering stands and what needs to come next.",
-      "pick": 2
+      "reason": "Armin Ronacher's review of where agentic engineering stands and what it needs next.",
+      "pick": 3
     },
     {
       "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
@@ -171,7 +183,7 @@
       "summary": "You Can't Force People to Fix Things: An Interview with Colin Percival",
       "usefulness": 4,
       "relevance": 6,
-      "reason": "Colin Percival interview, apparently on getting problems fixed; may offer security and maintenance perspective."
+      "reason": "Colin Percival's perspective on getting people to fix things, likely relevant to security work."
     },
     {
       "title": "I let an AI architect design my app. The bugs showed up when I asked dumb questions.",
@@ -182,8 +194,8 @@
       "summary": "I’ve been building a side project for insurance brokers. It takes a customer’s info (an Excel sheet, a photo of a driver’s license, a…",
       "usefulness": 7,
       "relevance": 8,
-      "reason": "A real side project showing how simple questions expose bugs in AI-designed architecture.",
-      "pick": 3
+      "reason": "A real project showing how simple questions exposed bugs in an AI-designed architecture.",
+      "pick": 4
     },
     {
       "title": "How Does a 5-Node Cluster Stay Unified Even When a Server Crashes?",
@@ -193,8 +205,8 @@
       "rank": 1,
       "summary": "Disclosure: This article was drafted with the assistance of Gemini and refined against official standards and public technical…",
       "usefulness": 6,
-      "relevance": 6,
-      "reason": "Explains how five-node clusters stay consistent through server failure; AI-assisted draft, so verify.",
+      "relevance": 7,
+      "reason": "An explanation of how a five-node cluster stays consistent through server crashes.",
       "pick": 7
     },
     {
@@ -206,31 +218,31 @@
       "summary": "Why shared product context may become more valuable than the ability to turn a prompt into an interface.",
       "usefulness": 3,
       "relevance": 4,
-      "reason": "Argues shared product context matters more than screen generation in AI design tools."
+      "reason": "An argument that shared product context matters more than AI screen generation."
+    },
+    {
+      "title": "The Display Name Was a Placeholder. The Preview Ran It as Code.",
+      "url": "https://medium.com/penetration-testing-hub/the-display-name-was-a-placeholder-the-preview-ran-it-as-code-b07c2352b4cd",
+      "why_read": "Security · from medium.com",
+      "section": "Security",
+      "rank": 0,
+      "summary": "A server-side template injection in a notification preview: why output escaping doesn’t stop it, how to confirm it without going further…",
+      "usefulness": 9,
+      "relevance": 8,
+      "reason": "A server-side template injection case: why escaping fails and how to confirm it safely.",
+      "pick": 1
     },
     {
       "title": "AI Coding-Agent Indirect Prompt Injection",
       "url": "https://medium.com/@reblinecybersec/ai-coding-agent-indirect-prompt-injection-9946479340d5",
       "why_read": "Security · from medium.com",
       "section": "Security",
-      "rank": 0,
-      "summary": "Indirect Prompt Injection Against AI Coding Agents: How Hidden Instructions Can Threaten Developer Environments",
-      "usefulness": 9,
-      "relevance": 9,
-      "reason": "Understand how hidden instructions can hijack coding agents and threaten your development environment.",
-      "pick": 1
-    },
-    {
-      "title": "How to Store Passwords in PHP the Right Way: password_hash, Cost, and Migration",
-      "url": "https://medium.com/@annxsa/how-to-store-passwords-in-php-the-right-way-password-hash-cost-and-migration-6df1342211e1",
-      "why_read": "Security · from medium.com",
-      "section": "Security",
       "rank": 1,
-      "summary": "A complete guide to PHP password hashing: password_hash, password_verify, cost, needs_rehash, and the wrap trick for old md5 hashes.",
-      "usefulness": 7,
-      "relevance": 6,
-      "reason": "Concrete PHP password hashing guidance, including cost tuning, rehashing and migrating old md5 hashes.",
-      "pick": 5
+      "summary": "Indirect Prompt Injection Against AI Coding Agents: How Hidden Instructions Can Threaten Developer Environments",
+      "usefulness": 8,
+      "relevance": 9,
+      "reason": "How hidden instructions can attack coding agents and threaten your developer environment.",
+      "pick": 2
     },
     {
       "title": "My very expensive Tamagotchi passed 37 of 54 coding challenges",
@@ -241,7 +253,7 @@
       "summary": "The trouble with building an AI agent for an audience of one is that your entire customer base can change its mind over breakfast, as I…",
       "usefulness": 5,
       "relevance": 6,
-      "reason": "Experience building a personal AI agent and testing it on 54 coding challenges."
+      "reason": "Experience building a personal AI agent and testing it on coding challenges."
     },
     {
       "title": "Forget the Model Leaderboard: Why the Agent Harness Is the Real Product in 2027",
@@ -252,19 +264,31 @@
       "summary": "Every few weeks, a new benchmark chart makes the rounds on social media. One model leads coding by two points; another trims a few cents…",
       "usefulness": 5,
       "relevance": 8,
-      "reason": "Makes the case that the agent harness matters more than model benchmark rankings.",
-      "pick": 6
+      "reason": "A case that the agent harness matters more than model benchmark rankings.",
+      "pick": 8
+    },
+    {
+      "title": "AI-Generated Documentation: When It Helps and When It Hurts",
+      "url": "https://medium.com/@erwindev/ai-generated-documentation-when-it-helps-and-when-it-hurts-aba8c0e7aa4d",
+      "why_read": "Dev experience · from medium.com",
+      "section": "Dev experience",
+      "rank": 0,
+      "summary": "A few months back, one of my engineers opened a PR with a one-line diff and eleven lines of doc comment.",
+      "usefulness": 7,
+      "relevance": 8,
+      "reason": "Guidance on when AI-generated documentation helps or hurts, prompted by a real pull request.",
+      "pick": 5
     },
     {
       "title": "Hi, how happy are you?",
       "url": "https://medium.com/@shigerufw/hi-how-happy-are-you-94c91f133abe",
       "why_read": "Dev experience · from medium.com",
       "section": "Dev experience",
-      "rank": 0,
+      "rank": 1,
       "summary": "Everyone talked about AI in the 2026 Stack Overflow Developer Survey.",
-      "usefulness": 3,
+      "usefulness": 2,
       "relevance": 5,
-      "reason": "Appears to discuss 2026 Stack Overflow Developer Survey findings on developer happiness and AI."
+      "reason": "Takes on the 2026 Stack Overflow Developer Survey, where AI dominated discussion."
     }
   ]
 }
