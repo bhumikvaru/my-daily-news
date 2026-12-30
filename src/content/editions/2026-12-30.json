@@ -4,81 +4,80 @@
     {
       "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
       "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-      "why_read": "Claude · 906 points on Hacker News",
+      "why_read": "Claude · 913 points on Hacker News",
       "section": "Claude",
-      "points": 906,
+      "points": 913,
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=51104148",
       "usefulness": 2,
       "relevance": 3,
-      "reason": "A complaint-style headline about talking to Claude; no summary, so little to apply."
+      "reason": "Apparent complaint about talking to Claude; title gives nothing concrete to apply."
     },
     {
       "title": "Anthropic removes Claude feature that silently scanned your devices",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "why_read": "Claude · 627 points on Hacker News",
+      "why_read": "Claude · 630 points on Hacker News",
       "section": "Claude",
-      "points": 627,
+      "points": 630,
       "rank": 1,
       "comments": "https://news.ycombinator.com/item?id=51101985",
       "summary": "The undocumented “Umber Finch” module was collecting information about users’ computers without clear notice.",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "usefulness": 5,
-      "relevance": 7,
-      "reason": "Learn about an undocumented device-scanning module in Claude and its privacy implications for your machine.",
-      "pick": 7
+      "relevance": 6,
+      "reason": "Learn about an undocumented Claude module collecting device information, relevant to tool trust and privacy."
     },
     {
       "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
-      "why_read": "Claude · 186 points on Hacker News",
+      "why_read": "Claude · 190 points on Hacker News",
       "section": "Claude",
-      "points": 186,
+      "points": 190,
       "rank": 2,
       "comments": "https://news.ycombinator.com/item?id=51104907",
       "usefulness": 4,
-      "relevance": 6,
+      "relevance": 5,
       "reason": "Possible evidence of further fingerprinting in Claude; worth checking if you run it at work."
     },
     {
       "title": "Trust in Claude Is Eroding",
       "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
-      "why_read": "Claude · 88 points on Hacker News",
+      "why_read": "Claude · 90 points on Hacker News",
       "section": "Claude",
-      "points": 88,
+      "points": 90,
       "rank": 3,
       "comments": "https://news.ycombinator.com/item?id=51109718",
       "summary": "Link to: https://www.linkedin.com/feed/update/urn:li:activity:7540331406317715456/",
       "image": "https://daringfireball.net/graphics/df-wide-card.png",
       "usefulness": 2,
       "relevance": 3,
-      "reason": "Appears to be a LinkedIn link about declining trust, with no technical detail given."
+      "reason": "Opinion on declining trust in Claude, with only a LinkedIn link as detail."
     },
     {
       "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
       "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
-      "why_read": "Claude · 84 points on Hacker News",
+      "why_read": "Claude · 85 points on Hacker News",
       "section": "Claude",
-      "points": 84,
+      "points": 85,
       "rank": 4,
       "comments": "https://news.ycombinator.com/item?id=51108219",
       "usefulness": 2,
       "relevance": 3,
-      "reason": "Provocative claim about deleted work and patents; headline offers nothing concrete to apply."
+      "reason": "Provocative claim about deleted work and patents; no technical detail to apply."
     },
     {
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "why_read": "AI · 696 points on Hacker News",
+      "why_read": "AI · 699 points on Hacker News",
       "section": "AI",
-      "points": 696,
+      "points": 699,
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=51102198",
       "summary": "Sony has updated the PlayStation Privacy Policy to say it may use players' personal information to train AI and machine learning models. The rules took effect in late September, yet many users were only emailed nearly three months later, and there is no dedicated way to opt out.",
       "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/PlayStations-Global-Privacy-Policy-Update-email-notifying-players-of-the-revised-terms.png",
       "usefulness": 3,
       "relevance": 3,
-      "reason": "Sony may train AI on player data without opt-out; a privacy policy awareness item."
+      "reason": "Know that PlayStation's privacy policy allows AI training on player data without opt-out."
     },
     {
       "title": "Every \"rogue AI\" incident was prompted to go rogue",
@@ -92,7 +91,7 @@
       "image": "https://emeraldbook.org/wp-content/uploads/2026/12/amodei-altman.jpg",
       "usefulness": 3,
       "relevance": 4,
-      "reason": "Argues rogue AI incidents were all prompted; an opinion on agent behaviour with little application."
+      "reason": "Argument that rogue AI incidents were all prompted; mostly a position piece."
     },
     {
       "title": "AI is making everything sound the same",
@@ -104,7 +103,7 @@
       "comments": "https://news.ycombinator.com/item?id=51099528",
       "usefulness": 2,
       "relevance": 2,
-      "reason": "Opinion on AI homogenising output; no summary or practical takeaway."
+      "reason": "Appears to be opinion on AI sameness, with nothing concrete to apply."
     },
     {
       "title": "American companies must protect 'open-weight' AI from regulatory capture",
@@ -118,7 +117,7 @@
       "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2305353795-e1797944928882.jpg?resize=1200,600",
       "usefulness": 2,
       "relevance": 3,
-      "reason": "Policy argument about open-weight regulation; nothing to apply at work."
+      "reason": "Policy opinion on protecting open-weight AI from regulatory capture."
     },
     {
       "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
@@ -132,53 +131,52 @@
       "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/hairads.png",
       "usefulness": 2,
       "relevance": 2,
-      "reason": "Commentary on Meta encouraging AI-generated ads; little engineering value."
+      "reason": "Critique of AI-generated advertising on social platforms; little engineering value."
     },
     {
       "title": "How Postgres Gets Developed",
       "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
-      "why_read": "System design · 39 points on Hacker News",
+      "why_read": "System design · 46 points on Hacker News",
       "section": "System design",
-      "points": 39,
+      "points": 46,
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=51109285",
-      "usefulness": 6,
+      "usefulness": 5,
       "relevance": 6,
-      "reason": "Insight into how Postgres is developed, useful context for anyone relying on the database.",
-      "pick": 8
+      "reason": "Understand how Postgres development works, useful background if you depend on it."
+    },
+    {
+      "title": "Claude 101: Mastering Prompt Engineering",
+      "url": "https://natigmamishov.medium.com/claude-101-mastering-prompt-engineering-417c4b6c5884",
+      "why_read": "Claude · from natigmamishov.medium.com",
+      "section": "Claude",
+      "rank": 0,
+      "summary": "Practical AI applications, effective prompting, and improving AI-generated results.",
+      "usefulness": 4,
+      "relevance": 5,
+      "reason": "Introductory prompting techniques for improving AI output; likely basic for experienced users."
+    },
+    {
+      "title": "Claude 101: Getting Started with Claude AI",
+      "url": "https://natigmamishov.medium.com/claude-101-getting-started-with-claude-ai-8115c0b80e10",
+      "why_read": "Claude · from natigmamishov.medium.com",
+      "section": "Claude",
+      "rank": 1,
+      "summary": "Understanding Claude, its capabilities, models, and practical applications.",
+      "usefulness": 2,
+      "relevance": 3,
+      "reason": "Beginner overview of Claude models and capabilities."
     },
     {
       "title": "How to Make $500 Online Before 2027 Using Claude AI (I Tried It With 3 Days Left)",
       "url": "https://medium.com/@angelfoundationtci/how-to-make-500-online-before-2027-using-claude-ai-i-tried-it-with-3-days-left-35cd3eea7e19",
       "why_read": "Claude · from medium.com",
       "section": "Claude",
-      "rank": 0,
+      "rank": 2,
       "summary": "Three days.",
       "usefulness": 1,
       "relevance": 1,
-      "reason": "A make-money-with-AI experiment, which you asked to see less of."
-    },
-    {
-      "title": "I Gave Claude 24 Hours and a $20 Budget to Make Me Money. Here’s Exactly What Happened.",
-      "url": "https://medium.com/@angelfoundationtci/i-gave-claude-24-hours-and-a-20-budget-to-make-me-money-heres-exactly-what-happened-78418aa90944",
-      "why_read": "Claude · from medium.com",
-      "section": "Claude",
-      "rank": 1,
-      "summary": "I wanted to find out whether AI could actually help me make money online without spending hundreds of dollars, building a complicated…",
-      "usefulness": 1,
-      "relevance": 1,
-      "reason": "Another money-making Claude challenge with no engineering substance."
-    },
-    {
-      "title": "How to Create UGC Videos with Claude AI: A Complete Beginner’s Playbook",
-      "url": "https://medium.com/@ankitverma29783/how-to-create-ugc-videos-with-claude-ai-a-complete-beginners-playbook-a5b074dfbb2f",
-      "why_read": "Claude · from medium.com",
-      "section": "Claude",
-      "rank": 2,
-      "summary": "Learn how to plan, script, and create engaging UGC-style videos using AI tools, practical workflows, and creative techniques.",
-      "usefulness": 1,
-      "relevance": 1,
-      "reason": "Beginner playbook for marketing videos, unrelated to software engineering."
+      "reason": "Money-making with AI post, which you asked to see less of."
     },
     {
       "title": "Jarvis",
@@ -187,9 +185,9 @@
       "section": "AI",
       "rank": 0,
       "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most …",
-      "usefulness": 4,
+      "usefulness": 3,
       "relevance": 3,
-      "reason": "A voice-to-3D-print demo controlling Bambu Studio; fun example of agentic desktop control."
+      "reason": "A voice-controlled 3D modelling and printing demo; fun, limited work application."
     },
     {
       "title": "Quoting Amos Wenger",
@@ -200,7 +198,7 @@
       "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled …",
       "usefulness": 2,
       "relevance": 4,
-      "reason": "A short quote reflecting on hand-writing code; little to apply."
+      "reason": "Short quote reflecting on hand-writing code; little to apply."
     },
     {
       "title": "Datasette video advent calendar retrospective",
@@ -210,43 +208,45 @@
       "rank": 2,
       "image": "https://static.simonwillison.net/static/2026/datasette-advent-grid.webp",
       "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. …",
-      "usefulness": 5,
-      "relevance": 5,
-      "reason": "Tour of Datasette ecosystem features added in 2026, useful for data exploration tooling."
+      "usefulness": 6,
+      "relevance": 6,
+      "reason": "Daily videos demonstrating Datasette ecosystem features added in 2026, handy for data tooling.",
+      "pick": 8
+    },
+    {
+      "title": "How Strava Turns GPS Data Into Competition: The Engineering Behind It",
+      "url": "https://medium.com/@shibajyoti.maity06/how-strava-turns-gps-data-into-competition-the-engineering-behind-it-b7c7d70084c0",
+      "why_read": "System design · from medium.com",
+      "section": "System design",
+      "rank": 0,
+      "summary": "A few days ago, I came across a video explaining some of the engineering concepts behind fitness applications. It got me curious about how…",
+      "usefulness": 7,
+      "relevance": 7,
+      "reason": "Real system design example: how Strava turns GPS data into competitive features.",
+      "pick": 4
+    },
+    {
+      "title": "One Huge Table or One Table per Month? Why Partitioning Helps",
+      "url": "https://medium.com/@abhibhaiofficial/one-huge-table-or-one-table-per-month-why-partitioning-helps-6595ef8bc940",
+      "why_read": "System design · from medium.com",
+      "section": "System design",
+      "rank": 1,
+      "summary": "This is a concept I came across while learning about partitioning large tables in PostgreSQL.",
+      "usefulness": 8,
+      "relevance": 8,
+      "reason": "Learn when PostgreSQL table partitioning helps versus keeping one large table.",
+      "pick": 3
     },
     {
       "title": "The Secret to a Fast AI Team Isn’t More Rules — It’s Knowing Which Four Lines Never Move",
       "url": "https://medium.com/@oneaiteam/the-secret-to-a-fast-ai-team-isnt-more-rules-it-s-knowing-which-four-lines-never-move-b7abf0b1ea19",
       "why_read": "System design · from medium.com",
       "section": "System design",
-      "rank": 0,
-      "summary": "How to avoid agent bureaucracy without giving up safety.",
-      "usefulness": 6,
-      "relevance": 7,
-      "reason": "Ideas for keeping agent workflows safe with a few fixed rules instead of bureaucracy.",
-      "pick": 4
-    },
-    {
-      "title": "Beyond Prompt Jockeying: How AI Turned Me Into a Solo UX/UI Architect",
-      "url": "https://medium.com/@Dr.DelminquoeLCunningham/beyond-prompt-jockeying-how-ai-turned-me-into-a-solo-ux-ui-architect-2f2dabb00013",
-      "why_read": "System design · from medium.com",
-      "section": "System design",
-      "rank": 1,
-      "summary": "From static design canvases to deterministic systems: why modern AI in UX is a symphony of design tokens, local models, and agentic…",
-      "usefulness": 3,
-      "relevance": 3,
-      "reason": "Personal account of AI-driven UX design using design tokens and local models."
-    },
-    {
-      "title": "False Economy",
-      "url": "https://medium.com/@j.staniszewska/false-economy-8b7d32736a2b",
-      "why_read": "System design · from medium.com",
-      "section": "System design",
       "rank": 2,
-      "summary": "My use of AI was met with disapproval, on the grounds of its heavy water consumption. The same person often traveled for leisure, flying…",
-      "usefulness": 2,
-      "relevance": 2,
-      "reason": "An argument about AI water use; opinion without engineering application."
+      "summary": "How to avoid agent bureaucracy without giving up safety.",
+      "usefulness": 5,
+      "relevance": 6,
+      "reason": "Ideas for keeping agent workflows safe without piling on rules."
     },
     {
       "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
@@ -258,8 +258,8 @@
       "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.",
       "usefulness": 6,
       "relevance": 7,
-      "reason": "bcrypt co-creator discusses crypto, securing AI agents and threat thinking.",
-      "pick": 5
+      "reason": "bcrypt co-creator on security thinking, honeypots and securing AI agents.",
+      "pick": 6
     },
     {
       "title": "The Import Took .xlsx Files. The XML Inside Called My Server.",
@@ -270,7 +270,7 @@
       "summary": "XML external entities in a spreadsheet upload: why an .xlsx is a zip of XML, how to confirm it with a harmless callback, and the parser…",
       "usefulness": 9,
       "relevance": 9,
-      "reason": "Concrete XXE vulnerability via .xlsx uploads, how to confirm it and fix parsers.",
+      "reason": "Find and confirm XXE in spreadsheet uploads, a concrete vulnerability to check this week.",
       "pick": 1
     },
     {
@@ -281,9 +281,9 @@
       "rank": 1,
       "summary": "From the first scoping call to the final retest, follow a fictional engagement at CedarInvoice, a B2B invoicing platform.",
       "usefulness": 6,
-      "relevance": 7,
-      "reason": "Walkthrough of a pentest from scoping to retest, using a fictional B2B platform.",
-      "pick": 6
+      "relevance": 6,
+      "reason": "Walkthrough of a pentest from scoping to retest, using a fictional company.",
+      "pick": 9
     },
     {
       "title": "Why Everyone in AI Is Talking About Agent Harnesses",
@@ -294,8 +294,8 @@
       "summary": "The model is the brain. The harness is the hands, memory, and guardrails that make it work.",
       "usefulness": 6,
       "relevance": 8,
-      "reason": "Primer on agent harnesses: tools, memory and guardrails around the model.",
-      "pick": 3
+      "reason": "Primer on agent harnesses: how memory, tools and guardrails make models work.",
+      "pick": 5
     },
     {
       "title": "Agents That Leave Silently Teach You Nothing",
@@ -305,9 +305,9 @@
       "rank": 0,
       "summary": "Every API team has a feedback loop for human developers. Support tickets, forum threads, onboarding emails, the occasional honest reply to…",
       "usefulness": 6,
-      "relevance": 6,
-      "reason": "How API teams might get feedback from agents that abandon their APIs silently.",
-      "pick": 9
+      "relevance": 7,
+      "reason": "Why API teams need feedback loops for agents that fail silently.",
+      "pick": 7
     },
     {
       "title": "Protecting Test Assertions in AI-Native R&D: Stopping Silent Drift Before It Ships",
@@ -318,7 +318,7 @@
       "summary": "Your coding agents can ship a feature slice in minutes. They can also quietly weaken a test rule, skip an edge case, or overwrite expected…",
       "usefulness": 8,
       "relevance": 9,
-      "reason": "Addresses coding agents quietly weakening tests, and stopping that drift before shipping.",
+      "reason": "Guard against coding agents quietly weakening tests or overwriting expected values.",
       "pick": 2
     }
   ]
