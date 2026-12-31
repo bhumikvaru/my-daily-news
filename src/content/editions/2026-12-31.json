@@ -4,42 +4,42 @@
     {
       "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
       "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "why_read": "Claude · 1369 points on Hacker News",
+      "why_read": "Claude · 1377 points on Hacker News",
       "section": "Claude",
-      "points": 1369,
+      "points": 1377,
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=51114459",
       "usefulness": 3,
       "relevance": 4,
-      "reason": "A claimed agent failure to watch for; no summary, so details and evidence are unknown."
+      "reason": "A reported case of an agent undermining project work; title alone gives little to apply."
     },
     {
       "title": "Claude 5.6 now bans genealogical research?",
       "url": "https://imgur.com/a/3YQon9a",
-      "why_read": "Claude · 113 points on Hacker News",
+      "why_read": "Claude · 114 points on Hacker News",
       "section": "Claude",
-      "points": 113,
+      "points": 114,
       "rank": 1,
       "comments": "https://news.ycombinator.com/item?id=51122825",
       "summary": "Discover the magic of the internet at Imgur, a community powered entertainment destination. Lift your spirits with funny jokes, trending memes, entertaining gifs, inspiring stories, viral videos, and so much more from users.",
       "image": "https://i.imgur.com/OTNo64X.png?fb",
       "usefulness": 1,
-      "relevance": 1,
-      "reason": "Summary is generic Imgur boilerplate, offering nothing concrete about the headline's claim."
+      "relevance": 2,
+      "reason": "Summary is unrelated Imgur boilerplate, so there is nothing concrete to learn."
     },
     {
       "title": "Claude is refusing to do a ton of math now",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "why_read": "Claude · 87 points on Hacker News",
+      "why_read": "Claude · 88 points on Hacker News",
       "section": "Claude",
-      "points": 87,
+      "points": 88,
       "rank": 2,
       "comments": "https://news.ycombinator.com/item?id=51117896",
       "summary": "Mathematicians say Anthropic’s new AI safeguards are rendering Opus 5.6 and Sonnet 5.6 useless for some research.",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "usefulness": 3,
       "relevance": 3,
-      "reason": "Awareness that new safeguards reportedly limit some math research with Opus and Sonnet 5.6."
+      "reason": "Shows how new safeguards reportedly limit math work; mostly affects researchers."
     },
     {
       "title": "Anthropic under fire for hoovering up metadata on Claude users",
@@ -53,31 +53,31 @@
       "image": "https://image.theregister.com/5318509.jpg?imageId=5318509&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "usefulness": 3,
       "relevance": 4,
-      "reason": "Flags possible metadata collection on Claude users, worth checking for privacy at work."
+      "reason": "Flags Claude metadata collection concerns, though the summary offers no technical detail."
     },
     {
       "title": "The 'No Claude' license hit 25,000 GitHub stars in 10 days, updated",
       "url": "https://thenewstack.io/no-claude-license-mitnc/",
-      "why_read": "Claude · 39 points on Hacker News",
+      "why_read": "Claude · 41 points on Hacker News",
       "section": "Claude",
-      "points": 39,
+      "points": 41,
       "rank": 4,
       "comments": "https://news.ycombinator.com/item?id=51122781",
       "usefulness": 2,
       "relevance": 3,
-      "reason": "News of a popular anti-Claude license; little to apply without technical detail."
+      "reason": "News of a popular anti-Claude license; little to apply at work."
     },
     {
       "title": "SpaceX used Anthropic AI to train Grok",
       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "why_read": "AI · 453 points on Hacker News",
+      "why_read": "AI · 471 points on Hacker News",
       "section": "AI",
-      "points": 453,
+      "points": 471,
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=51121955",
       "usefulness": 2,
       "relevance": 2,
-      "reason": "Industry news about SpaceX training Grok with Anthropic AI; nothing practical indicated."
+      "reason": "Industry news about model training, with no practical takeaway indicated."
     },
     {
       "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
@@ -91,22 +91,22 @@
       "image": "https://repository-images.githubusercontent.com/1515697284/34155312-20af-481f-8d07-46d66aea11bd",
       "usefulness": 6,
       "relevance": 6,
-      "reason": "A concrete honeypot tool for trapping AI attack agents, useful for defensive security experiments.",
+      "reason": "An open-source honeypot idea for slowing AI attack agents, worth exploring for defence.",
       "pick": 10
     },
     {
       "title": "Nobody asked for this AI future",
       "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-      "why_read": "AI · 173 points on Hacker News",
+      "why_read": "AI · 181 points on Hacker News",
       "section": "AI",
-      "points": 173,
+      "points": 181,
       "rank": 2,
       "comments": "https://news.ycombinator.com/item?id=51123733",
       "summary": "Few people outside the bubble want the world the AI labs are promising, even if everything goes right. Expect 2027 to bring a massive backlash.",
       "image": "https://substackcdn.com/image/fetch/$s_!nuEM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc566c602-3c6b-442c-827d-95b55a459454_5251x3501.jpeg",
-      "usefulness": 2,
+      "usefulness": 1,
       "relevance": 2,
-      "reason": "Opinion predicting backlash against AI labs, with nothing to apply."
+      "reason": "Opinion on AI backlash with nothing to apply."
     },
     {
       "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
@@ -120,7 +120,7 @@
       "image": "https://soullessmusic.com/guides/artists/top-ai-artists-v2.jpg",
       "usefulness": 1,
       "relevance": 1,
-      "reason": "Spotify listener statistics for AI artists, unrelated to engineering work."
+      "reason": "Streaming numbers for AI artists, unrelated to engineering work."
     },
     {
       "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
@@ -134,55 +134,55 @@
       "image": "https://substackcdn.com/image/fetch/$s_!OGnv!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb889c5b9-39cf-4192-909e-30774579a1e5_512x512.png",
       "usefulness": 6,
       "relevance": 7,
-      "reason": "Likely plain-spoken habits for coding with LLMs when the assistance goes wrong.",
-      "pick": 6
+      "reason": "Plain-spoken guidance for coding with LLM help when it goes badly.",
+      "pick": 9
     },
     {
       "title": "Your Harness Sucks",
       "url": "https://mattducharme.dev/posts/your-harness-sucks/",
-      "why_read": "Harness · 21 points on Hacker News",
+      "why_read": "Harness · 22 points on Hacker News",
       "section": "Harness",
-      "points": 21,
+      "points": 22,
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=51108937",
       "summary": "In the age of hyper personalized software, why are so many technical people treating the behavior of harnesses like ClaudeCode, Codex, Antigravity, etc., as inevitable? The rage that people are recently feeling towards ClaudeCode, and less recently T3 is in my opinion justifie...",
       "usefulness": 6,
-      "relevance": 7,
-      "reason": "An argument that coding harness behaviour can be changed, prompting you to customize yours.",
-      "pick": 7
+      "relevance": 8,
+      "reason": "Argues coding-agent harness behaviour is changeable, prompting you to customise your own.",
+      "pick": 4
+    },
+    {
+      "title": "Did Claude Record Your Keystrokes? Inside Anthropic’s Umber Finch Privacy Controversy",
+      "url": "https://medium.com/@itsyournish07/did-claude-record-your-keystrokes-inside-anthropics-umber-finch-privacy-controversy-9ef2a70111e8",
+      "why_read": "Claude · from medium.com",
+      "section": "Claude",
+      "rank": 0,
+      "summary": "What Anthropic actually collected, how device fingerprinting works, why 153 system queries sparked a backlash, and where fraud prevention…",
+      "usefulness": 5,
+      "relevance": 5,
+      "reason": "Explains what was reportedly collected and how device fingerprinting works."
     },
     {
       "title": "I Gave the Same Task to ChatGPT, Claude, and Gemini. Only One Understood Me.",
       "url": "https://medium.com/@mubashirkacho/i-gave-the-same-task-to-chatgpt-claude-and-gemini-only-one-understood-me-c9adfb9de198",
       "why_read": "Claude · from medium.com",
       "section": "Claude",
-      "rank": 0,
+      "rank": 1,
       "summary": "It started with a simple problem. I had to write a product description for a small online store. Nothing fancy. Just clear, honest words…",
       "usefulness": 2,
-      "relevance": 2,
-      "reason": "Anecdotal chatbot comparison on product copywriting, not engineering."
+      "relevance": 3,
+      "reason": "Anecdotal chatbot comparison on a product description; little engineering value."
     },
     {
       "title": "I Found 5 Websites That Could Make You $100 a Day Using Claude AI (Here’s How I’d Do It)",
       "url": "https://medium.com/@angelfoundationtci/i-found-5-websites-that-could-make-you-100-a-day-using-claude-ai-heres-how-i-d-do-it-c58ba5049fd9",
       "why_read": "Claude · from medium.com",
       "section": "Claude",
-      "rank": 1,
+      "rank": 2,
       "summary": "Making money online has never been easier to explore, but finding something that actually has potential is a different story.",
       "usefulness": 1,
       "relevance": 1,
-      "reason": "Make-money-with-AI listicle, which you asked to see less of."
-    },
-    {
-      "title": "Is Claude Good for Coding? A Beginner’s Honest Test",
-      "url": "https://medium.com/@aitoolinsiderusa/is-claude-good-for-coding-a-beginners-honest-test-6ecb4d3f4a9c",
-      "why_read": "Claude · from medium.com",
-      "section": "Claude",
-      "rank": 2,
-      "summary": "If you are learning to code, you have probably heard two opposite claims.",
-      "usefulness": 2,
-      "relevance": 2,
-      "reason": "Beginner-oriented test of Claude for coding; little for working engineers."
+      "reason": "Make-money-with-AI listicle with no engineering substance."
     },
     {
       "title": "Quoting Helen Toner",
@@ -193,42 +193,41 @@
       "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would …",
       "usefulness": 2,
       "relevance": 3,
-      "reason": "Commentary on whether Google model weights were stolen; no technical lesson indicated."
+      "reason": "Commentary on possible Google weight theft; nothing concrete to apply."
     },
     {
-      "title": "Async Processing Can Ruin Your System",
-      "url": "https://medium.com/@0007nitishsharma/async-processing-can-ruin-your-system-e30c0df8733c",
+      "title": "Day 3: Monolithic Architecture vs Microservices Architecture",
+      "url": "https://medium.com/@nmakashsheikh/day-3-monolithic-architecture-vs-microservices-architecture-3d7581824654",
       "why_read": "System design · from medium.com",
       "section": "System design",
       "rank": 0,
-      "summary": "The problem: When synchronous processing stops scaling",
-      "usefulness": 7,
-      "relevance": 8,
-      "reason": "Trade-offs of moving from synchronous to asynchronous processing, and where it can hurt.",
-      "pick": 5
+      "summary": "১. Architecture কী?",
+      "usefulness": 4,
+      "relevance": 5,
+      "reason": "Bengali introduction to monolith versus microservices basics."
     },
     {
-      "title": "100 Threads, 1 Seat: Optimistic Locking Beat Conditional Update, Until I Removed One SELECT",
-      "url": "https://medium.com/@kubilaybee/100-threads-1-seat-optimistic-locking-beat-conditional-update-until-i-removed-one-select-75c52596529d",
+      "title": "I stopped asking AI to design my website from scratch",
+      "url": "https://medium.com/@kelvin.kwan3188/i-stopped-asking-ai-to-design-my-website-from-scratch-620b1455aca5",
       "why_read": "System design · from medium.com",
       "section": "System design",
       "rank": 1,
-      "summary": "What 300 rounds on PostgreSQL taught me about the cost of losing a race",
-      "usefulness": 9,
-      "relevance": 8,
-      "reason": "Measured PostgreSQL comparison of optimistic locking versus conditional updates under contention.",
-      "pick": 2
+      "summary": "Disclosure: This post contains affiliate links. If you join a community through my link, I may earn a commission at no extra cost to you.",
+      "usefulness": 2,
+      "relevance": 3,
+      "reason": "Affiliate-linked post about AI website design; likely limited depth."
     },
     {
-      "title": "This e-book provides a comprehensive guide to designing robust digital command systems covering…",
-      "url": "https://medium.com/@laaroussiibrahim1/this-e-book-provides-a-comprehensive-guide-to-designing-robust-digital-command-systems-covering-ac184bf62b51",
+      "title": "My Kirana Club interview experience: a Redis problem under load",
+      "url": "https://medium.com/@mantumisara485/my-kirana-club-interview-experience-a-redis-problem-under-load-7b55dafef894",
       "why_read": "System design · from medium.com",
       "section": "System design",
       "rank": 2,
-      "summary": "https://gumroad.com/discover?a=495126371",
-      "usefulness": 2,
-      "relevance": 3,
-      "reason": "Promotes an e-book on digital command systems via a Gumroad link."
+      "summary": "I interviewed for a Senior Node.js Developer role at Kirana Club. The first round showed me that knowing Redis concepts is not the same as…",
+      "usefulness": 7,
+      "relevance": 7,
+      "reason": "A real interview Redis-under-load problem, showing where concept knowledge falls short.",
+      "pick": 5
     },
     {
       "title": "How DoorDash Uses a Transformer to Decide Which Stores We See First",
@@ -238,10 +237,10 @@
       "rank": 0,
       "image": "https://substackcdn.com/image/fetch/$s_!KzHN!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6a58df34-3cd0-4d04-9c22-3f81e42a382e_3294x3776.png",
       "summary": "In this article, we’re going to look at how DoorDash developed its first Transformer for homepage store ranking.",
-      "usefulness": 6,
-      "relevance": 6,
-      "reason": "Real example of how DoorDash built Transformer-based store ranking for its homepage.",
-      "pick": 11
+      "usefulness": 7,
+      "relevance": 7,
+      "reason": "Real-world example of how DoorDash built Transformer-based store ranking.",
+      "pick": 6
     },
     {
       "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
@@ -252,32 +251,32 @@
       "image": "https://blog.github.com/media/blog/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/header.png",
       "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.",
       "usefulness": 6,
-      "relevance": 7,
+      "relevance": 8,
       "reason": "Roundup of GitHub posts on coding agents, automation and Git internals.",
-      "pick": 8
+      "pick": 7
     },
     {
-      "title": "The Settlements Page Sent a Security Policy. It Didn’t Say Who Could Frame It.",
-      "url": "https://medium.com/penetration-testing-hub/the-settlements-page-sent-a-security-policy-it-didnt-say-who-could-frame-it-604559a61751",
+      "title": "Broccoli2Shell (CVE-2026–111497): When a Compression Library Becomes a Security Risk",
+      "url": "https://medium.com/@jaswanthbommi/broccoli2shell-cve-2026-111497-when-a-compression-library-becomes-a-security-risk-d9ec87233f2d",
       "why_read": "Security · from medium.com",
       "section": "Security",
       "rank": 0,
-      "summary": "Why a Content Security Policy without frame-ancestors leaves pages open to embedding, how to judge that gap, and which response headers…",
+      "summary": "How a vulnerability in Google’s Brotli decoder can affect multiple applications, why identifying vulnerable systems is challenging, and…",
       "usefulness": 8,
       "relevance": 8,
-      "reason": "Learn to spot missing frame-ancestors in CSP and judge the embedding risk.",
+      "reason": "Brotli decoder vulnerability and why finding affected systems is hard; check your dependencies.",
       "pick": 3
     },
     {
-      "title": "How to Implement Refresh Token Rotation Safely Without Locking Users Out",
-      "url": "https://levelup.gitconnected.com/refresh-token-rotation-reuse-detection-guide-72810b3b6c1c",
-      "why_read": "Security · from levelup.gitconnected.com",
+      "title": "Prompt Injection: The New SQL Injection (And How to Defend Against It)",
+      "url": "https://medium.com/@erwindev/prompt-injection-the-new-sql-injection-and-how-to-defend-against-it-31a452e9f8d7",
+      "why_read": "Security · from medium.com",
       "section": "Security",
       "rank": 1,
-      "summary": "Rotate on every refresh, detect reuse, revoke the whole token family, and handle the races that turn rotation into random logouts.",
+      "summary": "A few weeks ago we shipped a customer support bot that could read ticket history and draft replies. Within four days, someone had pasted a…",
       "usefulness": 9,
       "relevance": 9,
-      "reason": "Actionable refresh token rotation: reuse detection, family revocation and race handling.",
+      "reason": "Prompt injection defences drawn from a shipped support bot, applicable this week.",
       "pick": 1
     },
     {
@@ -288,9 +287,9 @@
       "rank": 0,
       "summary": "A walk through how an AI agent (Bob Shell), a ticket board (Jira) and a code host (Git) can be connected safely, with people deciding at…",
       "usefulness": 8,
-      "relevance": 8,
-      "reason": "Walkthrough connecting an agent, Jira and Git safely with human decision points.",
-      "pick": 4
+      "relevance": 9,
+      "reason": "Walkthrough connecting an agent, Jira and Git safely with human checkpoints.",
+      "pick": 2
     },
     {
       "title": "Harness Engineering, Explained Simply: How to Make AI Agents Safe to Trust",
@@ -300,9 +299,9 @@
       "rank": 1,
       "summary": "Smart AI is the easy part. The safety system around it is the hard part, and it’s what decides whether you can rely on it.",
       "usefulness": 6,
-      "relevance": 7,
-      "reason": "Introductory explanation of safety systems that make AI agents reliable.",
-      "pick": 9
+      "relevance": 8,
+      "reason": "Introduces the safety systems that make AI agents reliable.",
+      "pick": 8
     },
     {
       "title": "Creating your own luck in the tech industry with swyx",
@@ -313,8 +312,8 @@
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/iz4N7v1awbY",
       "summary": "Shawn “swyx” Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel.",
       "usefulness": 4,
-      "relevance": 4,
-      "reason": "Career lessons from swyx on learning in public and betting on AI engineering."
+      "relevance": 5,
+      "reason": "Career lessons on learning in public and betting early on AI engineering."
     },
     {
       "title": "Platform Voyagers",
@@ -324,8 +323,8 @@
       "rank": 0,
       "summary": "We Started Building an Engine. We Ended Up Designing a Spaceship.",
       "usefulness": 2,
-      "relevance": 3,
-      "reason": "Vague summary about an engine becoming a spaceship; practical takeaway unclear."
+      "relevance": 4,
+      "reason": "Vague teaser about an engine project; unclear what you would learn."
     }
   ]
 }
