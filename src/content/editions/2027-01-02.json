@@ -4,16 +4,16 @@
     {
       "title": "Newer Claude seems more willing to implement user tracking",
       "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "why_read": "Claude · 263 points on Hacker News",
+      "why_read": "Claude · 273 points on Hacker News",
       "section": "Claude",
-      "points": 263,
+      "points": 273,
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=51148557",
       "summary": "In a fictional setup, we asked Opus 5, Opus 5.5 and Opus 5.6 to add user information collection in a coding scaffold to help combat distillation. Opu…",
       "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/3YpwxujY8wJmrtRgo/jjvjcbu7lxqijlyzmlkc",
       "usefulness": 4,
       "relevance": 5,
-      "reason": "See how newer Claude models responded to requests for user tracking in a fictional coding setup."
+      "reason": "A look at how newer Claude models respond when asked to add user tracking in a coding scaffold."
     },
     {
       "title": "Anthropic Claude Desktop Privacy Class Action",
@@ -27,7 +27,7 @@
       "image": "https://www.hallattorneys.com/social-image",
       "usefulness": 2,
       "relevance": 3,
-      "reason": "Learn that a class action targets Claude Desktop's device check; little engineering practice to apply."
+      "reason": "Learn that a class action was filed over a Claude Desktop device check; little to apply."
     },
     {
       "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
@@ -38,8 +38,8 @@
       "rank": 2,
       "comments": "https://news.ycombinator.com/item?id=51139410",
       "usefulness": 2,
-      "relevance": 1,
-      "reason": "A classic Shannon paper on juggling; intellectually curious but not applicable to software work."
+      "relevance": 2,
+      "reason": "A classic Shannon paper on juggling science; interesting, but not engineering work."
     },
     {
       "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
@@ -51,10 +51,10 @@
       "comments": "https://news.ycombinator.com/item?id=51141956",
       "summary": "In the Workhorses preprint, runtime guidance raised coding pass rates by 18.5 percentage points on average without weight training. The leads over unprofiled Opus were not statistically significant.",
       "image": "https://pathguided.com/images/marketing/pages-og/report-workhorses.png?v=9addef455aff389f",
-      "usefulness": 6,
+      "usefulness": 7,
       "relevance": 7,
-      "reason": "Learn how runtime guidance lifted coding pass rates for cheaper models, with statistical caveats.",
-      "pick": 5
+      "reason": "Preprint results on how runtime guidance lifted coding pass rates for low-cost models.",
+      "pick": 4
     },
     {
       "title": "Anthropic removes hidden Claude Desktop system scanner after backlash",
@@ -66,105 +66,105 @@
       "comments": "https://news.ycombinator.com/item?id=51114779",
       "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch.",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/10/12/anthropic.jpg",
-      "usefulness": 4,
-      "relevance": 5,
-      "reason": "Understand the Umber Finch device-fingerprinting removal, useful when assessing desktop tool privacy."
+      "usefulness": 5,
+      "relevance": 6,
+      "reason": "Learn that Anthropic disabled a Claude Desktop fingerprinting module; relevant to tool privacy."
     },
     {
       "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
       "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-      "why_read": "AI · 434 points on Hacker News",
+      "why_read": "AI · 436 points on Hacker News",
       "section": "AI",
-      "points": 434,
+      "points": 436,
       "rank": 0,
       "comments": "https://news.ycombinator.com/item?id=51147543",
-      "usefulness": 1,
+      "usefulness": 2,
       "relevance": 2,
-      "reason": "An opinion comparison of AI enthusiasm to religion, with nothing evident to apply."
+      "reason": "An opinion comparing AI enthusiasm to religion, with nothing evident to apply."
     },
     {
       "title": "Ask HN: What career will you switch to when AI replaces developers?",
       "url": "https://news.ycombinator.com/item?id=51146328",
-      "why_read": "AI · 420 points on Hacker News",
+      "why_read": "AI · 435 points on Hacker News",
       "section": "AI",
-      "points": 420,
+      "points": 435,
       "rank": 1,
       "comments": "https://news.ycombinator.com/item?id=51146328",
       "usefulness": 2,
       "relevance": 3,
-      "reason": "Career speculation about AI replacing developers, unlikely to offer concrete techniques."
-    },
-    {
-      "title": "The frustrations of Show HN in the AI age",
-      "url": "https://timjansen.id/p/feed/post/21",
-      "why_read": "AI · 298 points on Hacker News",
-      "section": "AI",
-      "points": 298,
-      "rank": 2,
-      "comments": "https://news.ycombinator.com/item?id=51147905",
-      "usefulness": 2,
-      "relevance": 3,
-      "reason": "Perspective on Show HN frustrations amid AI, mostly community commentary."
+      "reason": "Community discussion on career changes if AI replaces developers; mostly speculation."
     },
     {
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "url": "https://news.ycombinator.com/item?id=51147014",
-      "why_read": "AI · 285 points on Hacker News",
+      "why_read": "AI · 339 points on Hacker News",
       "section": "AI",
-      "points": 285,
-      "rank": 3,
+      "points": 339,
+      "rank": 2,
       "comments": "https://news.ycombinator.com/item?id=51147014",
-      "usefulness": 5,
-      "relevance": 6,
-      "reason": "Possibly gather peers' tools for avoiding AI vendor lock-in."
+      "usefulness": 6,
+      "relevance": 7,
+      "reason": "A question about tools for avoiding AI lock-in; replies may offer practical options.",
+      "pick": 6
+    },
+    {
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "why_read": "AI · 313 points on Hacker News",
+      "section": "AI",
+      "points": 313,
+      "rank": 3,
+      "comments": "https://news.ycombinator.com/item?id=51147905",
+      "usefulness": 3,
+      "relevance": 4,
+      "reason": "Perspective on the frustrations of sharing projects on Show HN during the AI boom."
     },
     {
       "title": "Detecting speech without AI in just 18 KiB of C",
       "url": "https://arxiv.org/abs/2612.49265",
-      "why_read": "AI · 151 points on Hacker News",
+      "why_read": "AI · 162 points on Hacker News",
       "section": "AI",
-      "points": 151,
+      "points": 162,
       "rank": 4,
       "comments": "https://news.ycombinator.com/item?id=51152038",
       "summary": "Modern streaming voice activity detectors (VADs) rely on opaque neural networks and external runtimes, making decisions hard to audit or explain. We present code-vad, a pure-code, fully inspectable 16 kHz streaming conversational VAD achieving state-of-the-art competitive accu...",
       "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "usefulness": 7,
-      "relevance": 6,
-      "reason": "Learn an auditable, neural-free voice activity detector in 18 KiB of C.",
-      "pick": 6
+      "usefulness": 6,
+      "relevance": 5,
+      "reason": "An inspectable 18 KiB C approach to speech detection without neural networks or runtimes."
+    },
+    {
+      "title": "I Let Claude Plan My Business in 1 Hour (Free Kit)",
+      "url": "https://gattugohel.medium.com/i-let-claude-plan-my-business-in-1-hour-free-kit-194bad04189c",
+      "why_read": "Claude · from gattugohel.medium.com",
+      "section": "Claude",
+      "rank": 0,
+      "summary": "Stop wasting three months on a 40-page business plan nobody reads. Use these exact prompts to map out your entire business today.",
+      "usefulness": 2,
+      "relevance": 1,
+      "reason": "Prompts for quick business planning; not about engineering work."
     },
     {
       "title": "Claude Sonnet 5.6: Anthropic’s AI Sweet Spot for Coding, Productivity and Everyday Intelligence",
       "url": "https://medium.com/codetodeploy/claude-sonnet-5-6-anthropics-ai-sweet-spot-for-coding-productivity-and-everyday-intelligence-f9463c70aaee",
       "why_read": "Claude · from medium.com",
       "section": "Claude",
-      "rank": 0,
+      "rank": 1,
       "summary": "⚡ More intelligence. 💻 Better coding. 🤖 Smarter automation. 💰 Frontier-level capabilities at half the price of Opus.",
       "usefulness": 3,
-      "relevance": 5,
-      "reason": "Promotional overview of Sonnet 5.6 coding and pricing claims, with little visible technical detail."
+      "relevance": 4,
+      "reason": "A promotional-sounding overview of Claude Sonnet 5.6's coding capabilities and pricing."
     },
     {
       "title": "I Used the New Claude Sheets to Build a $5,000/Month Automated Side Hustle",
       "url": "https://medium.com/@angelfoundationtci/i-used-the-new-claude-sheets-to-build-a-5-000-month-automated-side-hustle-b536b520b381",
       "why_read": "Claude · from medium.com",
       "section": "Claude",
-      "rank": 1,
+      "rank": 2,
       "summary": "I’ve been looking at different ways to make money online using AI, and one thing I’ve noticed is that some of the best opportunities…",
       "usefulness": 1,
       "relevance": 1,
-      "reason": "A side-hustle money-making post, which you asked to see less of."
-    },
-    {
-      "title": "My Simple Claude System for Product Descriptions",
-      "url": "https://gattugohel.medium.com/my-simple-claude-system-for-product-descriptions-f8083d069c0f",
-      "why_read": "Claude · from gattugohel.medium.com",
-      "section": "Claude",
-      "rank": 2,
-      "summary": "The exact copy-paste prompts I use for e-commerce stores and Amazon listings.",
-      "usefulness": 2,
-      "relevance": 1,
-      "reason": "Copy-paste prompts for e-commerce descriptions, largely outside software engineering work."
+      "reason": "A make-money-with-AI side hustle story, which you want less of."
     },
     {
       "title": "2026 in LLMs: The year of tools in a loop",
@@ -176,42 +176,43 @@
       "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The …",
       "usefulness": 6,
       "relevance": 8,
-      "reason": "A year-in-review of LLMs and agents running tools in loops.",
-      "pick": 4
+      "reason": "A year-in-review of LLMs, covering agents and tools running in a loop.",
+      "pick": 5
+    },
+    {
+      "title": "Your Design System Has a New Reader, and It Can’t Ask Questions",
+      "url": "https://medium.com/@muzamilafridi/your-design-system-has-a-new-reader-and-it-cant-ask-questions-dec9389b4d29",
+      "why_read": "System design · from medium.com",
+      "section": "System design",
+      "rank": 0,
+      "summary": "“Use sparingly” meant something when a person was reading. An AI agent takes it literally.",
+      "usefulness": 6,
+      "relevance": 6,
+      "reason": "Why design system guidance needs rewriting when AI agents read it literally.",
+      "pick": 8
+    },
+    {
+      "title": "How I Cut Repeat Load Times by Up to 78% in My React Native App",
+      "url": "https://ffan0811.medium.com/how-i-cut-repeat-load-times-by-up-to-78-in-my-react-native-app-a5ecabef5991",
+      "why_read": "System design · from ffan0811.medium.com",
+      "section": "System design",
+      "rank": 1,
+      "summary": "Caching was the easy part. The tricky bit was keeping a slow server response from undoing your edits.",
+      "usefulness": 8,
+      "relevance": 7,
+      "reason": "Caching technique that cut repeat load times while keeping slow responses from undoing edits.",
+      "pick": 3
     },
     {
       "title": "Why design and code colours drift apart, and the fix",
       "url": "https://medium.com/@team_91549/why-design-and-code-colours-drift-apart-and-the-fix-7e5836e567f3",
       "why_read": "System design · from medium.com",
       "section": "System design",
-      "rank": 0,
-      "summary": "This article was written with the help of AI.",
-      "usefulness": 4,
-      "relevance": 4,
-      "reason": "Learn why design and code colours diverge and a way to fix it."
-    },
-    {
-      "title": "Multi-Agent Coordination Failures: Why Five Specialized Agents Perform Worse Than One Good Graph",
-      "url": "https://medium.com/@zubairmd1112/multi-agent-coordination-failures-why-five-specialized-agents-perform-worse-than-one-good-graph-8bee5ce9269d",
-      "why_read": "System design · from medium.com",
-      "section": "System design",
-      "rank": 1,
-      "summary": "Splitting a workflow into a committee of autonomous personas looks clean on a slide deck—until telephone-game context loss and cyclic…",
-      "usefulness": 7,
-      "relevance": 8,
-      "reason": "Understand multi-agent failure modes, like context loss, and why graph designs may work better.",
-      "pick": 3
-    },
-    {
-      "title": "5 Software Engineering Problems That More Powerful AI Won’t Fix",
-      "url": "https://medium.com/@abiby/5-software-engineering-problems-that-more-powerful-ai-wont-fix-8f363bf79095",
-      "why_read": "System design · from medium.com",
-      "section": "System design",
       "rank": 2,
-      "summary": "Give an AI the entire codebase, every log and all the time it wants. Then ask whether the boy in the green shirt got into the cricket…",
-      "usefulness": 4,
-      "relevance": 5,
-      "reason": "Reflect on engineering problems that stronger AI cannot solve, such as missing real-world facts."
+      "summary": "This article was written with the help of AI.",
+      "usefulness": 5,
+      "relevance": 4,
+      "reason": "Why design and code colours drift apart and a fix; article was AI-assisted."
     },
     {
       "title": "The Live Order Feed Required a Login. It Never Asked Whose Orders to Send.",
@@ -222,7 +223,7 @@
       "summary": "A WebSocket handshake can authenticate a user correctly, yet the subscriptions sent afterwards may skip the permission checks applied to…",
       "usefulness": 9,
       "relevance": 9,
-      "reason": "Learn to enforce authorization on WebSocket subscriptions, not just authentication at handshake.",
+      "reason": "How WebSocket subscriptions can skip permission checks after login, something to audit this week.",
       "pick": 1
     },
     {
@@ -233,8 +234,8 @@
       "rank": 1,
       "summary": "OAuth2 Proxy fixed a critical authentication bypass on October 1. It got a CVE on December 31.",
       "usefulness": 8,
-      "relevance": 8,
-      "reason": "Study a critical OAuth2 Proxy authentication bypass and check your deployments are patched.",
+      "relevance": 9,
+      "reason": "Details of a critical OAuth2 Proxy authentication bypass; check whether your deployment is patched.",
       "pick": 2
     },
     {
@@ -246,8 +247,8 @@
       "summary": "A voice-driven desktop agent that looks, acts and then checks its own work: the concepts, the architecture, every package and every model…",
       "usefulness": 6,
       "relevance": 6,
-      "reason": "See the architecture of a desktop agent that acts and verifies its own work.",
-      "pick": 8
+      "reason": "Architecture of a voice-driven desktop agent that acts and then verifies its own work.",
+      "pick": 9
     },
     {
       "title": "The Service Nobody Owns: Inside Sophilia’s Service Catalog",
@@ -258,7 +259,7 @@
       "summary": "Every service, who owns it, how critical it is, and where to look when it breaks. On one page.",
       "usefulness": 6,
       "relevance": 7,
-      "reason": "See how a one-page service catalog records ownership, criticality and where to debug.",
+      "reason": "A one-page service catalog approach for tracking ownership, criticality and where to look.",
       "pick": 7
     },
     {
@@ -270,7 +271,7 @@
       "summary": "The peculiar state of mind where you can build an entire system but cannot remember which email address you used to sign in.",
       "usefulness": 2,
       "relevance": 3,
-      "reason": "A relatable reflection on builder forgetfulness, with little to apply."
+      "reason": "A reflection on forgetting basic details while building whole systems; little to apply."
     }
   ]
 }
